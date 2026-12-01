@@ -36,6 +36,7 @@ Proyecto<br>
 
 <br><br>
 <strong>Período 202620</strong><br>
+Diciembre de 2026<br>
 
 </div>
 
@@ -43,36 +44,77 @@ Proyecto<br>
 
 # Project Report Collaboration Insights
 
+El informe se elabora de forma colaborativa en Markdown en el repositorio público de la organización del equipo en GitHub, aplicando GitFlow (ramas `main`, `develop` y `feature/*`) y Conventional Commits. A partir de la rama `develop` se generan las exportaciones en PDF de cada entrega.
+
+URL del repositorio del informe: https://github.com/PrimeCoreGroup/report-SafeCore
+
+La siguiente tabla resume los commits realizados en el repositorio del informe por cada integrante y por entrega (conteo obtenido del historial de GitHub; los cortes corresponden a las fechas de cada entrega).
+
+| Integrante | GitHub Username | AV1 (hasta 20/09) | TB1 (21/09 – 10/10) | AV2 (11/10 – 20/11) | TB2 (21/11 – 01/12) | Total |
+|---|---|---|---|---|---|---|
+| Lagos Rivera, Kael Valentino | Kaellagos | 10 | 27 | 1 | [COMPLETAR] | 38 |
+| Huaman De La Cruz, Jean Pool | JeanXP404x / charlie404x | 28 | 4 | 6 | [COMPLETAR] | 38 |
+| Taquiri Calderón, Jhunior Giussepe | GiussepeTC0410 | 22 | 4 | 9 | [COMPLETAR] | 35 |
+| Gonzalez Custodio, Carlos Alberto | CarlosGC31 | 17 | 10 | 0 | [COMPLETAR] | 27 |
+| Tasayco Osorio, Raúl Hiroshi | u202319415 | 7 | 2 | 1 | [COMPLETAR] | 10 |
+| Inga Hernandez, Ayrton Damian | DamianIH | 3 | 3 | 0 | 2 | 8 |
+| Tasayco Almonacid, Rafael Augusto | Rfaleltsy | 4 | 1 | 0 | [COMPLETAR] | 5 |
+
+*Conteo al 30/11/2026. Actualizar la columna TB2 y el total con los commits de la consolidación final antes de exportar el PDF.*
+
 ## AV1. GitHub Collaboration Analytics
 
-La siguiente captura presenta los analíticos de colaboración del repositorio de GitHub durante el periodo del 12 al 19 de septiembre de 2026. Se evidencian las contribuciones realizadas por los integrantes del equipo mediante commits y pull requests.
+Durante AV1 el equipo distribuyó los capítulos I a IV en ramas `feature/Chapter-1` a `feature/Chapter-4` y `feature/competitors-needfinding`, que se integraron en `develop`. La siguiente captura presenta los analíticos de colaboración del repositorio durante el periodo del 12 al 19 de septiembre de 2026.
 
 **AV1:** *Analíticos de colaboración y commits realizados en GitHub.*
 
 ![Analíticos de colaboración del proyecto](assets/ProjectCollaboration/av1.png)
 
+## TB1. GitHub Collaboration Analytics
+
+Durante TB1 se corrigieron las observaciones de AV1 y se agregaron el Capítulo V (UI/UX Design) y el Capítulo VI con la configuración del proyecto y el Sprint 1. La mayor parte de los commits correspondió a la incorporación de entrevistas, style guidelines, wireframes, mock-ups, user flows y la sección de Software Configuration Management.
+
+![contributors-tb1](assets/TFimg/github-contributors-informe-completo.png)
+
+**GitHub Insights del repositorio report-SafeCore: contribuciones por integrante en la rama main durante los últimos tres meses, periodo que incluye TB1.**
+
+
 ## AV2. GitHub Collaboration Analytics
 
-La siguiente captura muestra las contribuciones por integrante registradas en GitHub durante el periodo de los últimos tres meses. Esta evidencia complementa el reporte de AV2 al mostrar la participación del equipo mediante commits en los repositorios del proyecto.
+Durante AV2 se incorporaron el Sprint 2, las entrevistas de validación y los diagramas de arquitectura C4 actualizados. La siguiente captura muestra las contribuciones por integrante registradas en GitHub durante los últimos tres meses.
 
 **AV2:** *Contribuciones por integrante y actividad de commits en GitHub.*
 
 ![Contribuciones por integrante en GitHub para AV2](assets/ProjectCollaboration/av2-contributors.png)
 
+## TB2. GitHub Collaboration Analytics
+
+Durante TB2 se incorporaron el Sprint 3, la evaluación heurística, los videos About-the-Product y About-the-Team, las conclusiones finales, la versión final del Tactical-Level Domain-Driven Design de todos los bounded contexts y la actualización del Lean UX Process, Student Outcome y anexos.
+
+![contributors-informe](assets/TFimg/github-contributors-informe.png)
+
+**Contribuciones por integrante en la rama main del repositorio del informe (últimos tres meses).**
+
+
 # Registro de Versiones del Informe
 
 | Versión | Fecha | Autor | Descripción de modificación |
 |---------|-------|-------|-------------------------------|
-| 1.0 | 19/09/2026 | PrimeCore Group | Desarrollo y consolidación del informe del proyecto SafeCore, incluyendo la presentación de la Startup y Solution Profile, análisis de la problemática, Lean UX, segmentos objetivo, investigación mediante entrevistas, Needfinding, User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping, requisitos, User Stories, Impact Mapping, Product Backlog, Big Picture EventStorming, Ubiquitous Language, Strategic-Level Domain-Driven Design, Bounded Contexts, Context Mapping, Domain Message Flows, arquitectura de software, diagramas de arquitectura y diagramas de clases de dominio. Se integraron además los aportes y documentación desarrollados por los integrantes del equipo. |
-| 2.0 | 19/09/2026 | PrimeCore Group | Actualización y consolidación del informe para la entrega TP1 del proyecto SafeCore. Se revisaron y organizaron los artefactos de análisis del problema, investigación de usuarios y especificación de requisitos; se integraron los resultados de Lean UX y UX Research, los User Personas y los mapas de experiencia, así como las User Stories, los criterios de aceptación, el Impact Map y el Product Backlog. Asimismo, se revisaron los artefactos de Domain-Driven Design, el modelado del dominio y la propuesta de arquitectura de software, consolidando la documentación disponible. |
-| 3.0 | 14/11/2026 | PrimeCore Group | Actualización y consolidación del informe del proyecto SafeCore para la entrega AV2. Se revisaron, corrigieron y mejoraron los artefactos presentados en entregas anteriores. Se incorporó la documentación del Sprint 2, incluyendo Sprint Planning, Aspect Leader and Collaborators, Sprint Backlog, evidencias de desarrollo, pruebas, ejecución, documentación de servicios, despliegue y colaboración del equipo. Asimismo, se actualizaron los avances de implementación y despliegue del Landing Page, las Frontend Web Applications, Mobile y Embedded Applications, junto con los demás componentes de la solución IoT. Se incorporaron las secciones de Validation Interviews, incluyendo diseño de entrevistas, registro de entrevistas y evaluaciones según heurísticas, así como la documentación de los videos About-the-Product y About-the-Team. Finalmente, se actualizaron las secciones Project Report Collaboration Insights y Student Outcome, además de los avances de conclusiones, bibliografía y anexos. |
-
+| 1.0 | 19/09/2026 | Taquiri Calderón, Jhunior Giussepe | Primera versión del informe para AV1: Startup y Solution Profile, Lean UX, segmentos objetivo, entrevistas, Needfinding, Big Picture EventStorming, Ubiquitous Language, User Stories, Impact Mapping, Product Backlog, Strategic-Level Domain-Driven Design, arquitectura de software y diagramas de clases de dominio. |
+| 2.0 | [COMPLETAR: fecha de TB1] | Taquiri Calderón, Jhunior Giussepe | Versión para TB1: corrección de las observaciones de AV1, Capítulo V (Solution UI/UX Design) y Capítulo VI con Software Configuration Management y Sprint 1. |
+| 3.0 | 14/11/2026 | Taquiri Calderón, Jhunior Giussepe | Versión para AV2: Sprint 2, Validation Interviews, actualización de Project Report Collaboration Insights y Student Outcome. |
+| 3.1 | 30/11/2026 | Inga Hernandez, Ayrton Damian | Reescritura del Sprint 2 y de los anexos; incorporación del Sprint 3 con story points y velocity de los Sprints 2 y 3. |
+| 4.0 | 01/12/2026 | [COMPLETAR: integrante que consolida TB2] | Versión final para TB2: Lean UX Problem Statement, Assumptions e Hypothesis Statements según las plantillas de Lean UX; Tactical-Level DDD completo para los siete bounded contexts; Sprint 3 con LACX, Sprint Goal, pruebas BDD, documentación de servicios y despliegue; evaluación heurística; Video About-the-Product; capítulo de Conclusiones con Video About-the-Team; bibliografía en APA 7; anexos de videos, productos desplegados y términos y condiciones; actualización de Collaboration Insights y Student Outcome; corrección de la jerarquía de encabezados y de la tabla de contenidos. |
 
 <div style="page-break-after: always;"></div>
 
-## Contenido
+# Contenido
 
 - [Project Report Collaboration Insights](#project-report-collaboration-insights)
+  - [AV1. GitHub Collaboration Analytics](#av1-github-collaboration-analytics)
+  - [TB1. GitHub Collaboration Analytics](#tb1-github-collaboration-analytics)
+  - [AV2. GitHub Collaboration Analytics](#av2-github-collaboration-analytics)
+  - [TB2. GitHub Collaboration Analytics](#tb2-github-collaboration-analytics)
 - [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
 - [Contenido](#contenido)
 - [Student Outcome](#student-outcome)
@@ -118,7 +160,8 @@ La siguiente captura muestra las contribuciones por integrante registradas en Gi
       - [4.1.3.1. Software Architecture System Landscape Diagram](#4131-software-architecture-system-landscape-diagram)
       - [4.1.3.2. Software Architecture Context Level Diagrams](#4132-software-architecture-context-level-diagrams)
       - [4.1.3.3. Software Architecture Container Level Diagrams](#4133-software-architecture-container-level-diagrams)
-      - [4.1.3.4. Software Architecture Deployment Diagrams](#4134-software-architecture-deployment-diagrams)
+      - [4.1.3.4. Software Architecture Component Level Diagrams](#4134-software-architecture-component-level-diagrams)
+      - [4.1.3.5. Software Architecture Deployment Diagrams](#4135-software-architecture-deployment-diagrams)
   - [4.2. Tactical-Level Domain-Driven Design](#42-tactical-level-domain-driven-design)
     - [4.2.1. Bounded Context: Emergency Response](#421-bounded-context-emergency-response)
       - [4.2.1.1. Domain Layer](#4211-domain-layer)
@@ -127,35 +170,48 @@ La siguiente captura muestra las contribuciones por integrante registradas en Gi
       - [4.2.1.4. Infrastructure Layer](#4214-infrastructure-layer)
       - [4.2.1.5. Bounded Context Software Architecture Component Level Diagrams](#4215-bounded-context-software-architecture-component-level-diagrams)
       - [4.2.1.6. Bounded Context Software Architecture Code Level Diagrams](#4216-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.1.6.1. Bounded Context Domain Layer Class Diagrams](#42161-bounded-context-domain-layer-class-diagrams)
-        - [4.2.1.6.2. Bounded Context Database Design Diagram](#42162-bounded-context-database-design-diagram)
+    - [4.2.2. Bounded Context: Identity & Access](#422-bounded-context-identity--access)
+      - [4.2.2.1. Domain Layer](#4221-domain-layer)
+      - [4.2.2.2. Interface Layer](#4222-interface-layer)
+      - [4.2.2.3. Application Layer](#4223-application-layer)
+      - [4.2.2.4. Infrastructure Layer](#4224-infrastructure-layer)
+      - [4.2.2.5. Bounded Context Software Architecture Component Level Diagrams](#4225-bounded-context-software-architecture-component-level-diagrams)
       - [4.2.2.6. Bounded Context Software Architecture Code Level Diagrams](#4226-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.2.6.1. Bounded Context Domain Layer Class Diagrams](#42261-bounded-context-domain-layer-class-diagrams)
-        - [4.2.2.6.2. Bounded Context Database Design Diagram](#42262-bounded-context-database-design-diagram)
+    - [4.2.3. Bounded Context: Device Management](#423-bounded-context-device-management)
+      - [4.2.3.1. Domain Layer](#4231-domain-layer)
+      - [4.2.3.2. Interface Layer](#4232-interface-layer)
+      - [4.2.3.3. Application Layer](#4233-application-layer)
+      - [4.2.3.4. Infrastructure Layer](#4234-infrastructure-layer)
+      - [4.2.3.5. Bounded Context Software Architecture Component Level Diagrams](#4235-bounded-context-software-architecture-component-level-diagrams)
       - [4.2.3.6. Bounded Context Software Architecture Code Level Diagrams](#4236-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.3.6.1. Bounded Context Domain Layer Class Diagrams](#42361-bounded-context-domain-layer-class-diagrams)
-        - [4.2.3.6.2. Bounded Context Database Design Diagram](#42362-bounded-context-database-design-diagram)
+    - [4.2.4. Bounded Context: Sensor Data Ingestion](#424-bounded-context-sensor-data-ingestion)
+      - [4.2.4.1. Domain Layer](#4241-domain-layer)
+      - [4.2.4.2. Interface Layer](#4242-interface-layer)
+      - [4.2.4.3. Application Layer](#4243-application-layer)
+      - [4.2.4.4. Infrastructure Layer](#4244-infrastructure-layer)
+      - [4.2.4.5. Bounded Context Software Architecture Component Level Diagrams](#4245-bounded-context-software-architecture-component-level-diagrams)
       - [4.2.4.6. Bounded Context Software Architecture Code Level Diagrams](#4246-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.4.6.1. Bounded Context Domain Layer Class Diagrams](#42461-bounded-context-domain-layer-class-diagrams)
-        - [4.2.4.6.2. Bounded Context Database Design Diagram](#42462-bounded-context-database-design-diagram)
+    - [4.2.5. Bounded Context: Risk Detection](#425-bounded-context-risk-detection)
+      - [4.2.5.1. Domain Layer](#4251-domain-layer)
+      - [4.2.5.2. Interface Layer](#4252-interface-layer)
+      - [4.2.5.3. Application Layer](#4253-application-layer)
+      - [4.2.5.4. Infrastructure Layer](#4254-infrastructure-layer)
+      - [4.2.5.5. Bounded Context Software Architecture Component Level Diagrams](#4255-bounded-context-software-architecture-component-level-diagrams)
       - [4.2.5.6. Bounded Context Software Architecture Code Level Diagrams](#4256-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.5.6.1. Bounded Context Domain Layer Class Diagrams](#42561-bounded-context-domain-layer-class-diagrams)
-        - [4.2.5.6.2. Bounded Context Database Design Diagram](#42562-bounded-context-database-design-diagram)
+    - [4.2.6. Bounded Context: Notification](#426-bounded-context-notification)
+      - [4.2.6.1. Domain Layer](#4261-domain-layer)
+      - [4.2.6.2. Interface Layer](#4262-interface-layer)
+      - [4.2.6.3. Application Layer](#4263-application-layer)
+      - [4.2.6.4. Infrastructure Layer](#4264-infrastructure-layer)
+      - [4.2.6.5. Bounded Context Software Architecture Component Level Diagrams](#4265-bounded-context-software-architecture-component-level-diagrams)
       - [4.2.6.6. Bounded Context Software Architecture Code Level Diagrams](#4266-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.6.6.1. Bounded Context Domain Layer Class Diagrams](#42661-bounded-context-domain-layer-class-diagrams)
-        - [4.2.6.6.2. Bounded Context Database Design Diagram](#42662-bounded-context-database-design-diagram)
-      - [4.2.7.6. Bounded Context Software Architecture Code Level Diagrams](#4276-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.7.6.1. Bounded Context Domain Layer Class Diagrams](#42761-bounded-context-domain-layer-class-diagrams)
-        - [4.2.7.6.2. Bounded Context Database Design Diagram](#42762-bounded-context-database-design-diagram)
-    - [4.2.7. Bounded Context: Nombre del contexto 7](#427-bounded-context-nombre-del-contexto-7)
+    - [4.2.7. Bounded Context: Monitoring & Configuration](#427-bounded-context-monitoring--configuration)
       - [4.2.7.1. Domain Layer](#4271-domain-layer)
       - [4.2.7.2. Interface Layer](#4272-interface-layer)
       - [4.2.7.3. Application Layer](#4273-application-layer)
       - [4.2.7.4. Infrastructure Layer](#4274-infrastructure-layer)
       - [4.2.7.5. Bounded Context Software Architecture Component Level Diagrams](#4275-bounded-context-software-architecture-component-level-diagrams)
       - [4.2.7.6. Bounded Context Software Architecture Code Level Diagrams](#4276-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.7.6.1. Bounded Context Domain Layer Class Diagrams](#42761-bounded-context-domain-layer-class-diagrams)
-        - [4.2.7.6.2. Bounded Context Database Design Diagram](#42762-bounded-context-database-design-diagram)
 - [Capítulo V: Solution UI/UX Design](#capítulo-v-solution-uiux-design)
   - [5.1. Style Guidelines](#51-style-guidelines)
     - [5.1.1. General Style Guidelines](#511-general-style-guidelines)
@@ -176,7 +232,7 @@ La siguiente captura muestra las contribuciones por integrante registradas en Gi
     - [5.4.4. Applications User Flow Diagrams](#544-applications-user-flow-diagrams)
   - [5.5. Applications Prototyping](#55-applications-prototyping)
   - [5.6. IoT Device Design](#56-iot-device-design)
-- [Capítulo VI: Product Implementation, Validation & Deployment](#capítulo-vi-product-implementation-validation--deployment)       
+- [Capítulo VI: Product Implementation, Validation & Deployment](#capítulo-vi-product-implementation-validation--deployment)
   - [6.1. Software Configuration Management](#61-software-configuration-management)
     - [6.1.1. Software Development Environment Configuration](#611-software-development-environment-configuration)
     - [6.1.2. Source Code Management](#612-source-code-management)
@@ -216,24 +272,33 @@ La siguiente captura muestra las contribuciones por integrante registradas en Gi
   - [6.3. Validation Interviews](#63-validation-interviews)
     - [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
     - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
+    - [6.3.3. Evaluaciones según heurísticas](#633-evaluaciones-según-heurísticas)
+  - [6.4. Video About-the-Product](#64-video-about-the-product)
 - [Conclusiones](#conclusiones)
+  - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+  - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
+  - [Anexo A: Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
+  - [Anexo B: Productos desplegados y repositorios](#anexo-b-productos-desplegados-y-repositorios)
+  - [Anexo C: Términos y condiciones de servicio](#anexo-c-términos-y-condiciones-de-servicio)
 
 <div style="page-break-after: always;"></div>
 
-## Student Outcome
+# Student Outcome
 
-El curso contribuye al cumplimiento del Student Outcome ABET: **ABET – EAC - Student Outcome 5**
+El curso contribuye al cumplimiento del Student Outcome ABET:
+
+**ABET – EAC - Student Outcome 5**
 
 **Criterio:** La capacidad de funcionar efectivamente en un equipo cuyos miembros juntos proporcionan liderazgo, crean un entorno de colaboración e inclusivo, establecen objetivos, planifican tareas y cumplen objetivos.
 
-En el siguiente cuadro se describen las acciones realizadas y las conclusiones formuladas por parte del grupo, que permiten sustentar el logro del **ABET – EAC - Student Outcome 5**.
+En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 5.
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| **Trabaja en equipo para proporcionar liderazgo en forma conjunta.** | **Taquiri, Giuseppe**<br>AV1: Desarrolló y documentó el diseño estratégico de la solución, trabajando en EventStorming, Candidate Context Discovery, Domain Message Flows Modeling, incorporando Domain Storytelling, Bounded Context Canvases con sus 6 pasos de elaboración y Context Mapping mediante las Opciones 1, 2 y 3.<br>TB1: Contribuí a la actualización y consolidación del informe del proyecto SafeCore, revisando y organizando los artefactos de diseño estratégico del dominio, incluyendo EventStorming, Domain Storytelling, Bounded Context Canvases y Context Mapping. Asimismo, participé en la integración de la documentación del equipo y en la organización de los cambios realizados para la entrega.<br>AV2: Coordinó la consolidación del informe y registró la evidencia de validación de SafeCore, articulando los avances de Landing Page, Aplicación Web, Backend y Gateway.<br><br>**Lagos Rivera, Kael Valentino**<br>AV1: Participó en el desarrollo y documentación de los artefactos asignados al equipo, coordinando sus actividades con los demás integrantes y contribuyendo a la integración de los resultados en el informe del proyecto.<br>TB1: Corrigió los puntos que se encontraban en observación de la anterior entrega, agregó una nueva entrevista para el segmento 2, identificó los insights de su entrevista para el desarrollo del proyecto, incorporó los puntos correspondientes al capítulo 5 y agregó nuevos enlaces a la bibliografía del informe.<br>AV2: Apoyó la consolidación de la evidencia de despliegue y documentación, manteniendo la trazabilidad entre los avances del sprint y sus entregables.<br><br>**Gonzalez Custodio, Carlos Alberto**<br>AV1: Participó en la elaboración y documentación de los artefactos correspondientes a la entrega, coordinando sus actividades con los integrantes del equipo y contribuyendo al avance conjunto del proyecto.<br>TB1: Colaboró en el desarrollo y documentación de los entregables del Sprint 1, participando en la revisión e integración de los aportes del equipo y coordinando sus actividades con los demás integrantes para contribuir al cumplimiento de los objetivos establecidos.<br>AV2: Implementó e integró el Gateway Edge y el firmware con los servicios backend, incluyendo comunicación local, persistencia de eventos y sincronización HTTPS.<br><br>**Tasayco Almonacid, Rafael Augusto**<br>AV1: Participó en el desarrollo de los artefactos asignados para la entrega y coordinó sus actividades con los demás integrantes para integrar los resultados en una propuesta común.<br>TB1: Apoyó en la coordinación, planificación y revisión de las tareas de la entrega TB1, colaborando con los integrantes del equipo para integrar los avances y contribuir al cumplimiento de los objetivos del Sprint 1.<br>AV2: Colaboró en la revisión técnica de Backend Services y en la integración de los entregables del sprint junto con el responsable de backend.<br><br>**Tasayco Osorio, Raúl Hiroshi**<br>AV1: Participó en la elaboración de los artefactos del proyecto correspondientes a su responsabilidad, colaborando con los demás integrantes para cumplir las actividades planificadas para AV1.<br>TB1: Participó en la revisión y documentación de los artefactos de TB1, apoyando la integración de los aportes del equipo y el cumplimiento de los objetivos del Sprint 1.<br>AV2: Lideró la ampliación de Backend Services, extendiendo endpoints de dispositivos, usuarios, propiedades, zonas, configuración, riesgos, analítica y emergencias, con sus migraciones.<br><br>**Inga Hernandez, Ayrton Damian**<br>AV1: Participó en las actividades de desarrollo y documentación del proyecto, coordinando sus aportes con los demás integrantes y contribuyendo al cumplimiento de los objetivos establecidos para la entrega.<br>TB1: Lideró el desarrollo de la aplicación web con Vue 3 y TypeScript, definiendo su estructura por módulos y coordinando con backend la integración de los endpoints disponibles. Configuró su despliegue en Vercel.<br>AV2: Integró la Aplicación Web con la API para los flujos de autenticación, usuarios con roles, nodos, ubicaciones, alertas, configuración y analítica.<br><br>**Huaman De La Cruz, Jean Pool**<br>AV1: Participó en la elaboración y documentación de los artefactos del proyecto, coordinando sus actividades con el equipo y contribuyendo a la integración de los diferentes aportes en el informe de AV1.<br>TB1: Lideró la implementación de la Landing Page, asegurando su despliegue y la comunicación de la propuesta de valor, y coordinó con el equipo de diseño para mantener la consistencia visual.<br>AV2: Contribuyó a la revisión y alineamiento de la Landing Page con la propuesta de valor y los flujos de la aplicación, manteniendo consistencia de cara a la validación. | La participación conjunta de los integrantes permitió distribuir responsabilidades y desarrollar diferentes actividades del trabajo final. La coordinación entre los miembros permitió integrar los aportes individuales dentro de una estructura común y avanzar en la elaboración de los artefactos correspondientes a AV1. La participación en las actividades de análisis, diseño y documentación permitió establecer una base común para la evolución posterior de la solución IoT.<br><br>Durante TB1, el equipo distribuyó responsabilidades por aspectos, incluyendo backend, frontend, Landing Page, diseño UI/UX en Figma y documentación. Esta organización permitió avanzar en paralelo y coordinar la integración de los productos digitales y la documentación correspondiente al Sprint 1.<br><br>Durante AV2, el liderazgo fue distribuido entre los responsables de Landing Page, Aplicación Web, Backend Services, Gateway Edge, despliegue y documentación, permitiendo consolidar una solución integrada para la validación. |
-| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Taquiri, Giuseppe**<br>AV1: Participó en la elaboración y documentación del diseño estratégico de la solución, contribuyendo al desarrollo de EventStorming, Domain Storytelling, Bounded Context Canvases y Context Mapping. Coordinó sus actividades con los integrantes del equipo para integrar los resultados en el informe.<br>TB1: Coordiné e integré los avances de la documentación del proyecto SafeCore, contribuyendo a la organización del informe y al cumplimiento de los objetivos establecidos para la entrega. Además, colaboré en la revisión de los artefactos de análisis, diseño y arquitectura, procurando mantener la coherencia entre las contribuciones de los integrantes del equipo.<br>AV2: Coordinó la organización del informe y la incorporación de la evidencia de validación.<br><br>**Lagos Rivera, Kael Valentino**<br>AV1: Participó en las actividades asignadas, coordinando avances con el equipo y contribuyendo a la elaboración e integración de los artefactos requeridos para la entrega.<br>TB1: Colaboró en Figma, estableciendo metas de diseño y coordinando con los responsables de frontend y Landing Page para cumplir con los entregables visuales.<br>AV2: Apoyó la trazabilidad entre la documentación, el despliegue y los entregables del sprint.<br><br>**Gonzalez Custodio, Carlos Alberto**<br>AV1: Participó en las actividades planificadas para AV1 y colaboró con los integrantes del equipo en la elaboración, revisión e integración de los artefactos del proyecto.<br>TB1: Colaboró en Figma, planificando tareas de diseño y revisando que los mockups cumplieran con los requisitos del Sprint 1.<br>AV2: Coordinó la integración técnica del Gateway Edge con los servicios backend.<br><br>**Tasayco Almonacid, Rafael Augusto**<br>AV1: Participó en las tareas asignadas para la entrega, manteniendo coordinación con los integrantes del equipo y contribuyendo al cumplimiento de los objetivos establecidos para AV1.<br>TB1: Apoyó en la planificación y revisión de las tareas de TB1, manteniendo la coordinación con los integrantes del equipo y contribuyendo al cumplimiento de los objetivos establecidos para la entrega.<br>AV2: Participó en la revisión técnica e integración de los avances de Backend Services.<br><br>**Tasayco Osorio, Raúl Hiroshi**<br>AV1: Participó en las actividades de elaboración y revisión de los artefactos correspondientes a AV1, colaborando con el equipo para organizar y completar las tareas planificadas.<br>TB1: Participó en la implementación del backend mediante el desarrollo de distintos endpoints y la configuración de la base de datos, integrando ambos componentes y apoyando el despliegue en la nube.<br>AV2: Planificó y ejecutó la ampliación de los servicios y migraciones requeridos por el backend.<br><br>**Inga Hernandez, Ayrton Damian**<br>AV1: Participó en las actividades planificadas para la entrega, coordinando sus avances con el equipo y contribuyendo a la elaboración y revisión de los artefactos incluidos en el informe.<br>TB1: Participó en el Sprint Planning y asumió tareas de la aplicación web relacionadas con los módulos de Sensores IoT, Alertas y Panel principal. Documentó qué módulos utilizan la API y cuáles todavía emplean datos de ejemplo.<br>AV2: Priorizó la conexión de los módulos web con la API para completar los flujos principales de la aplicación.<br><br>**Huaman De La Cruz, Jean Pool**<br>AV1: Participó en la elaboración y revisión de los artefactos correspondientes a AV1, coordinando sus actividades con el equipo y contribuyendo al cumplimiento de las tareas planificadas.<br>TB1: Planificó e implementó la Landing Page, coordinando las actividades de diseño y despliegue para contribuir al cumplimiento de los objetivos del Sprint 1.<br>AV2: Alineó la Landing Page con la propuesta de valor y los flujos validados de la solución. | El trabajo realizado de manera colaborativa permitió organizar las actividades del equipo y contribuir al cumplimiento de los objetivos establecidos para AV1. La coordinación entre los integrantes facilitó la integración de los diferentes artefactos y permitió mantener una estructura común en el desarrollo del proyecto. Los aportes individuales se incorporaron progresivamente al informe y permitieron establecer una base para las siguientes etapas del ciclo de vida de SafeCore.<br><br>Durante TB1, el equipo estableció metas por sprint, planificó tareas por aspecto y distribuyó responsabilidades para avanzar en los entregables. La comunicación y coordinación entre los integrantes facilitaron la integración de los componentes digitales, las actividades de diseño y la documentación del proyecto.<br><br>Durante AV2, la división de responsabilidades permitió avanzar en paralelo en interfaz, backend, gateway, despliegue y documentación. La coordinación entre los integrantes permitió consolidar evidencia técnica y realizar la validación de SafeCore con un usuario potencial. |
+| **Trabaja en equipo para proporcionar liderazgo en forma conjunta.** | **Taquiri Calderón, Jhunior Giussepe**<br>AV1: Desarrolló y documentó el diseño estratégico de la solución, trabajando en EventStorming, Candidate Context Discovery, Domain Message Flows Modeling, incorporando Domain Storytelling, Bounded Context Canvases con sus 6 pasos de elaboración y Context Mapping mediante las Opciones 1, 2 y 3.<br>TB1: Contribuí a la actualización y consolidación del informe del proyecto SafeCore, revisando y organizando los artefactos de diseño estratégico del dominio, incluyendo EventStorming, Domain Storytelling, Bounded Context Canvases y Context Mapping. Asimismo, participé en la integración de la documentación del equipo y en la organización de los cambios realizados para la entrega.<br>AV2: Coordinó la consolidación del informe y registró la evidencia de validación de SafeCore, articulando los avances de Landing Page, Aplicación Web, Backend y Gateway.<br>TB2: Lideró la construcción de la maqueta y las conexiones del ESP32 y coordinó la consolidación del informe final, distribuyendo las secciones de TB2 entre los integrantes.<br><br>**Lagos Rivera, Kael Valentino**<br>AV1: Participó en el desarrollo y documentación de los artefactos asignados al equipo, coordinando sus actividades con los demás integrantes y contribuyendo a la integración de los resultados en el informe del proyecto.<br>TB1: Corrigió los puntos que se encontraban en observación de la anterior entrega, agregó una nueva entrevista para el segmento 2, identificó los insights de su entrevista para el desarrollo del proyecto, incorporó los puntos correspondientes al capítulo 5 y agregó nuevos enlaces a la bibliografía del informe.<br>AV2: Apoyó la consolidación de la evidencia de despliegue y documentación, manteniendo la trazabilidad entre los avances del sprint y sus entregables.<br>TB2: Colaboró en la construcción de la maqueta y en la documentación del informe final, incluyendo la evidencia de validación con usuarios.<br><br>**Gonzalez Custodio, Carlos Alberto**<br>AV1: Participó en la elaboración y documentación de los artefactos correspondientes a la entrega, coordinando sus actividades con los integrantes del equipo y contribuyendo al avance conjunto del proyecto.<br>TB1: Colaboró en el desarrollo y documentación de los entregables del Sprint 1, participando en la revisión e integración de los aportes del equipo y coordinando sus actividades con los demás integrantes para contribuir al cumplimiento de los objetivos establecidos.<br>AV2: Implementó e integró el Gateway Edge y el firmware con los servicios backend, incluyendo comunicación local, persistencia de eventos y sincronización HTTPS.<br>TB2: Lideró la versión final del gateway Edge y colaboró en la conexión del Edge con la Aplicación Web y en la aplicación embebida del ESP32.<br><br>**Tasayco Almonacid, Rafael Augusto**<br>AV1: Participó en el desarrollo de los artefactos asignados para la entrega y coordinó sus actividades con los demás integrantes para integrar los resultados en una propuesta común.<br>TB1: Apoyó en la coordinación, planificación y revisión de las tareas de la entrega TB1, colaborando con los integrantes del equipo para integrar los avances y contribuir al cumplimiento de los objetivos del Sprint 1.<br>AV2: Colaboró en la revisión técnica de Backend Services y en la integración de los entregables del sprint junto con el responsable de backend.<br>TB2: Colaboró en la construcción de la maqueta de la casa y en las conexiones del ESP32 con los sensores y actuadores.<br><br>**Tasayco Osorio, Raúl Hiroshi**<br>AV1: Participó en la elaboración de los artefactos del proyecto correspondientes a su responsabilidad, colaborando con los demás integrantes para cumplir las actividades planificadas para AV1.<br>TB1: Participó en la revisión y documentación de los artefactos de TB1, apoyando la integración de los aportes del equipo y el cumplimiento de los objetivos del Sprint 1.<br>AV2: Lideró la ampliación de Backend Services, extendiendo endpoints de dispositivos, usuarios, propiedades, zonas, configuración, riesgos, analítica y emergencias, con sus migraciones.<br>TB2: Lideró la aplicación embebida del ESP32 (acelerómetro, relé, LED, buzzer y servomotores) y los ajustes del Backend para la conexión con el Edge y los clientes.<br><br>**Inga Hernandez, Ayrton Damian**<br>AV1: Participó en las actividades de desarrollo y documentación del proyecto, coordinando sus aportes con los demás integrantes y contribuyendo al cumplimiento de los objetivos establecidos para la entrega.<br>TB1: Lideró el desarrollo de la aplicación web con Vue 3 y TypeScript, definiendo su estructura por módulos y coordinando con backend la integración de los endpoints disponibles. Configuró su despliegue en Vercel.<br>AV2: Integró la Aplicación Web con la API para los flujos de autenticación, usuarios con roles, nodos, ubicaciones, alertas, configuración y analítica.<br>TB2: Lideró la versión final de la Aplicación Web y su conexión con el Edge, y documentó el Sprint 3 con sus story points y velocity.<br><br>**Huaman De La Cruz, Jean Pool**<br>AV1: Participó en la elaboración y documentación de los artefactos del proyecto, coordinando sus actividades con el equipo y contribuyendo a la integración de los diferentes aportes en el informe de AV1.<br>TB1: Lideró la implementación de la Landing Page, asegurando su despliegue y la comunicación de la propuesta de valor, y coordinó con el equipo de diseño para mantener la consistencia visual.<br>AV2: Contribuyó a la revisión y alineamiento de la Landing Page con la propuesta de valor y los flujos de la aplicación, manteniendo consistencia de cara a la validación.<br>TB2: Lideró la versión final de la aplicación móvil por roles. | La participación conjunta de los integrantes permitió distribuir responsabilidades y desarrollar diferentes actividades del trabajo final. La coordinación entre los miembros permitió integrar los aportes individuales dentro de una estructura común y avanzar en la elaboración de los artefactos correspondientes a AV1. La participación en las actividades de análisis, diseño y documentación permitió establecer una base común para la evolución posterior de la solución IoT.<br><br>Durante TB1, el equipo distribuyó responsabilidades por aspectos, incluyendo backend, frontend, Landing Page, diseño UI/UX en Figma y documentación. Esta organización permitió avanzar en paralelo y coordinar la integración de los productos digitales y la documentación correspondiente al Sprint 1.<br><br>Durante AV2, el liderazgo fue distribuido entre los responsables de Landing Page, Aplicación Web, Backend Services, Gateway Edge, despliegue y documentación, permitiendo consolidar una solución integrada para la validación.<br><br>Durante TB2, cada componente de la solución tuvo un líder definido en la matriz de Aspect Leaders and Collaborators del Sprint 3, y el liderazgo se compartió entre el desarrollo de software (web, móvil, Edge, firmware y backend) y la construcción de la maqueta física, lo que permitió cerrar la solución como un sistema completo. |
+| **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Taquiri Calderón, Jhunior Giussepe**<br>AV1: Participó en la elaboración y documentación del diseño estratégico de la solución, contribuyendo al desarrollo de EventStorming, Domain Storytelling, Bounded Context Canvases y Context Mapping. Coordinó sus actividades con los integrantes del equipo para integrar los resultados en el informe.<br>TB1: Coordiné e integré los avances de la documentación del proyecto SafeCore, contribuyendo a la organización del informe y al cumplimiento de los objetivos establecidos para la entrega. Además, colaboré en la revisión de los artefactos de análisis, diseño y arquitectura, procurando mantener la coherencia entre las contribuciones de los integrantes del equipo.<br>AV2: Coordinó la organización del informe y la incorporación de la evidencia de validación.<br>TB2: Preparó la reunión de Sprint Planning 3, estableció junto al equipo el objetivo del sprint y dio seguimiento al cumplimiento de las tareas de la maqueta y del informe.<br><br>**Lagos Rivera, Kael Valentino**<br>AV1: Participó en las actividades asignadas, coordinando avances con el equipo y contribuyendo a la elaboración e integración de los artefactos requeridos para la entrega.<br>TB1: Colaboró en Figma, estableciendo metas de diseño y coordinando con los responsables de frontend y Landing Page para cumplir con los entregables visuales.<br>AV2: Apoyó la trazabilidad entre la documentación, el despliegue y los entregables del sprint.<br>TB2: Coordinó con los responsables de la maqueta y del informe para cumplir las tareas asignadas en el Sprint 3.<br><br>**Gonzalez Custodio, Carlos Alberto**<br>AV1: Participó en las actividades planificadas para AV1 y colaboró con los integrantes del equipo en la elaboración, revisión e integración de los artefactos del proyecto.<br>TB1: Colaboró en Figma, planificando tareas de diseño y revisando que los mockups cumplieran con los requisitos del Sprint 1.<br>AV2: Coordinó la integración técnica del Gateway Edge con los servicios backend.<br>TB2: Planificó con los responsables de backend, web y firmware la integración del reporte de salud de componentes para que la web muestre el estado real de cada sensor.<br><br>**Tasayco Almonacid, Rafael Augusto**<br>AV1: Participó en las tareas asignadas para la entrega, manteniendo coordinación con los integrantes del equipo y contribuyendo al cumplimiento de los objetivos establecidos para AV1.<br>TB1: Apoyó en la planificación y revisión de las tareas de TB1, manteniendo la coordinación con los integrantes del equipo y contribuyendo al cumplimiento de los objetivos establecidos para la entrega.<br>AV2: Participó en la revisión técnica e integración de los avances de Backend Services.<br>TB2: Cumplió las tareas de soporte asignadas en el Sprint 3 en coordinación con el responsable de la maqueta.<br><br>**Tasayco Osorio, Raúl Hiroshi**<br>AV1: Participó en las actividades de elaboración y revisión de los artefactos correspondientes a AV1, colaborando con el equipo para organizar y completar las tareas planificadas.<br>TB1: Participó en la implementación del backend mediante el desarrollo de distintos endpoints y la configuración de la base de datos, integrando ambos componentes y apoyando el despliegue en la nube.<br>AV2: Planificó y ejecutó la ampliación de los servicios y migraciones requeridos por el backend.<br>TB2: Coordinó con el responsable del gateway Edge la integración del firmware y del backend para cumplir el objetivo del Sprint 3.<br><br>**Inga Hernandez, Ayrton Damian**<br>AV1: Participó en las actividades planificadas para la entrega, coordinando sus avances con el equipo y contribuyendo a la elaboración y revisión de los artefactos incluidos en el informe.<br>TB1: Participó en el Sprint Planning y asumió tareas de la aplicación web relacionadas con los módulos de Sensores IoT, Alertas y Panel principal. Documentó qué módulos utilizan la API y cuáles todavía emplean datos de ejemplo.<br>AV2: Priorizó la conexión de los módulos web con la API para completar los flujos principales de la aplicación.<br>TB2: Planificó las tareas finales de la Aplicación Web (contraseñas, configuración y servomotores) y las completó dentro del sprint.<br><br>**Huaman De La Cruz, Jean Pool**<br>AV1: Participó en la elaboración y revisión de los artefactos correspondientes a AV1, coordinando sus actividades con el equipo y contribuyendo al cumplimiento de las tareas planificadas.<br>TB1: Planificó e implementó la Landing Page, coordinando las actividades de diseño y despliegue para contribuir al cumplimiento de los objetivos del Sprint 1.<br>AV2: Alineó la Landing Page con la propuesta de valor y los flujos validados de la solución.<br>TB2: Coordinó con el responsable del backend los contratos de la API para cerrar los flujos de la aplicación móvil. | El trabajo realizado de manera colaborativa permitió organizar las actividades del equipo y contribuir al cumplimiento de los objetivos establecidos para AV1. La coordinación entre los integrantes facilitó la integración de los diferentes artefactos y permitió mantener una estructura común en el desarrollo del proyecto. Los aportes individuales se incorporaron progresivamente al informe y permitieron establecer una base para las siguientes etapas del ciclo de vida de SafeCore.<br><br>Durante TB1, el equipo estableció metas por sprint, planificó tareas por aspecto y distribuyó responsabilidades para avanzar en los entregables. La comunicación y coordinación entre los integrantes facilitaron la integración de los componentes digitales, las actividades de diseño y la documentación del proyecto.<br><br>Durante AV2, la división de responsabilidades permitió avanzar en paralelo en interfaz, backend, gateway, despliegue y documentación. La coordinación entre los integrantes permitió consolidar evidencia técnica y realizar la validación de SafeCore con un usuario potencial.<br><br>Durante TB2, el equipo estableció en una sola reunión de planificación un objetivo de sprint común y medible, distribuyó las tareas por componente y cumplió las historias US4, US5, US6 y US7 (21 story points). La maqueta física se convirtió en un espacio de trabajo compartido en el que integrantes de perfiles distintos colaboraron para validar la solución completa. |
 
 
 <div style="page-break-after: always;"></div>
@@ -322,31 +387,73 @@ En términos económicos y sociales, el impacto de no contar con prevención aut
 
 #### 1.2.2.1. Lean UX Problem Statements
 
-Nuestro proyecto ataca la vulnerabilidad física y la falta de respuesta inmediata en infraestructuras urbanas frente a sismos e incendios en el Perú y la región andina, enfocándose en complejos residenciales, edificios comerciales y oficinas que sufren el impacto de pérdidas materiales y riesgos humanos debido a instalaciones obsoletas y la falta de mitigación autónoma. Hemos detectado que el principal punto de dolor es la dependencia de la reacción humana en momentos de pánico: las alarmas tradicionales notifican el peligro, pero no actúan para proteger el entorno ni habilitar la evacuación en los segundos críticos posteriores a un evento.
+El problem statement se elaboró con la plantilla *Brand new initiative* de Lean UX, considerando en un solo enunciado los dos segmentos objetivo.
 
-Existe una brecha crítica en el mercado local por la ausencia de sistemas integrados que combinen la Detección Temprana con la Actuación Autónoma In situ (Edge Computing). Nuestra estrategia consiste en transformar las edificaciones en entornos resilientes mediante la integración de un ecosistema IoT (SafeCore) que libera rutas de evacuación, interrumpe el suministro eléctrico para prevenir cortocircuitos y contiene amagos de incendio de forma automática sin depender de la conectividad a Internet ni de la red de energía comercial.
+> The current state of **la seguridad ante sismos e incendios en edificaciones urbanas de Lima** has focused mainly on **administradores de edificios de empresas inmobiliarias y propietarios de vivienda unifamiliar, quienes dependen de alarmas sonoras, extintores, señalización y simulacros que exigen una reacción humana inmediata en momentos de pánico, con instalaciones eléctricas antiguas y sin forma de saber qué ocurre en el inmueble cuando no están presentes**.
+>
+> What existing products/services fail to address is **la actuación autónoma en el propio inmueble durante los segundos críticos posteriores a un evento: las soluciones actuales notifican el peligro, pero no liberan rutas de evacuación, no cortan la energía para evitar incendios secundarios ni encienden iluminación de guía, y dejan de funcionar cuando se pierde Internet o la energía comercial**.
+>
+> Our product/service will address this gap by **un ecosistema IoT (SafeCore) que combina detección temprana con actuación autónoma local (Edge Computing): nodos con sensores sísmicos, de gas y temperatura ejecutan protocolos de emergencia sin depender de la nube, mientras una aplicación web y una aplicación móvil permiten monitorear el estado de los dispositivos, recibir alertas contextualizadas y revisar el historial y la analítica de eventos**.
+>
+> Our initial focus will be **administradores de edificios multifamiliares y de oficinas en Lima Metropolitana, y propietarios de viviendas de dos o más pisos en distritos de alta exposición sísmica**.
+>
+> We’ll know we are successful when we see **que al menos el 70 % de los administradores piloto consulta el panel semanalmente, que el 60 % de los usuarios activos ejecuta una prueba de actuadores al mes, que el tiempo de evacuación en simulacros se reduce en 30 % y que el 25 % de los visitantes de la landing page solicita una demo o accede a la plataforma**.
+
+**Contexto del problema.** Nuestro proyecto ataca la vulnerabilidad física y la falta de respuesta inmediata en infraestructuras urbanas frente a sismos e incendios en el Perú y la región andina, enfocándose en complejos residenciales, edificios comerciales y oficinas que sufren el impacto de pérdidas materiales y riesgos humanos debido a instalaciones obsoletas y la falta de mitigación autónoma. El principal punto de dolor es la dependencia de la reacción humana en momentos de pánico: las alarmas tradicionales notifican el peligro, pero no actúan para proteger el entorno ni habilitar la evacuación en los segundos críticos posteriores a un evento.
 
 #### 1.2.2.2. Lean UX Assumptions
 
-Al iniciar este proyecto, hemos definido las siguientes hipótesis críticas que requieren validación mediante experimentación y trabajo de campo:
+Las siguientes creencias resultan de la discusión del equipo sobre el modelo de negocio y fueron organizadas en los cinco tipos de assumptions de Lean UX.
 
-- Valoración de la respuesta autónoma: Postulamos que los administradores de edificaciones y propietarios valoran más una solución que ejecute acciones físicas automáticas de mitigación (desbloqueo de accesos, corte eléctrico) que un sistema pasivo que únicamente emita señales sonoras o alertas en el celular.
+**Business Assumptions**
 
-- Viabilidad económica de la inversión en resiliencia: Suponemos una disposición de compra y pago de suscripción/mantenimiento hacia el hardware y software IoT, condicionada a la reducción directa del riesgo de pérdidas patrimoniales y al cumplimiento de normativas de seguridad de Defensa Civil (INDECI).
+- Los administradores de edificaciones y los propietarios valoran más una solución que ejecuta acciones físicas automáticas (desbloqueo de accesos, corte eléctrico, iluminación) que un sistema pasivo que solo emite señales sonoras o alertas en el celular.
+- Existe disposición de pago por el hardware y por una suscripción de monitoreo y mantenimiento, condicionada a la reducción del riesgo de pérdidas patrimoniales y al cumplimiento de las normas de seguridad de INDECI.
+- Para las empresas inmobiliarias, la prevención de riesgos secundarios (incendios derivados de sismos) forma parte de su plan de continuidad del negocio y puede reducir el costo de sus primas de seguro.
+- Un modelo B2B (empresas inmobiliarias) y B2C (viviendas) puede compartir la misma plataforma tecnológica con planes diferenciados.
 
-- Priorización de la continuidad operativa en empresas: Asumimos que para los administradores de edificios comerciales e industriales, la prevención de riesgos secundarios (como incendios derivados de sismos) es un pilar fundamental en su plan de continuidad del negocio y en la reducción de costos de primas de seguros.
+**Business Outcome Assumptions**
 
-- Confianza en la ejecución offline (Edge Computing): Creemos que la adopción tecnológica se ve favorecida por la garantía de que el sistema opere de forma local y autónoma con baterías de respaldo, liberando al usuario del temor a fallas de red o cortes de energía durante una emergencia real.
+- La tasa de conversión de visitantes de la landing page a solicitudes de demo o acceso a la plataforma alcanzará el 25 %.
+- Al menos el 70 % de los administradores piloto consultará el panel semanalmente.
+- La retención de suscripciones superará el 85 % al cabo de seis meses gracias a los reportes de mantenimiento y salud del sistema.
+- Se reducirá en 30 % el tiempo de evacuación medido en simulacros de los edificios piloto.
+
+**User Assumptions**
+
+- El usuario principal B2B es un administrador de edificio de 30 a 55 años, responsable de la seguridad de varios pisos, que usa principalmente laptop en la oficina y celular fuera de ella.
+- El usuario principal B2C es un propietario de vivienda de dos o más pisos, preocupado por evacuar a su familia a oscuras, que usa sobre todo el celular.
+- Los residentes y ocupantes no administran el sistema; solo necesitan recibir alertas claras y saber qué hacer.
+- Los usuarios no son técnicos y necesitan estados sencillos (Normal, Precaución, Alerta) en lugar de valores de sensores.
+
+**User Outcome and Benefit Assumptions**
+
+- Los usuarios quieren sentir tranquilidad porque el inmueble se protege solo aunque no estén presentes.
+- Los administradores quieren demostrar ante propietarios e inspectores que los dispositivos funcionan y reciben mantenimiento.
+- Los usuarios quieren saber en segundos qué ocurrió, dónde ocurrió, qué hizo el sistema y qué deben hacer.
+- Los usuarios confían más en un sistema que sigue operando sin Internet ni energía comercial.
+
+**Feature Assumptions**
+
+- **FA1.** Un protocolo de emergencia autónomo en el nodo Edge que libera accesos, corta la energía y enciende la iluminación de guía.
+- **FA2.** Un dashboard web con el estado de nodos, sensores, batería y conectividad, más alertas preventivas.
+- **FA3.** Un módulo de pruebas de actuadores y simulacros desde la aplicación web y móvil.
+- **FA4.** Alertas contextualizadas con tipo de evento, zona, severidad, acciones ejecutadas y pasos recomendados, recibidas en la aplicación móvil.
+- **FA5.** Operación offline del gateway Edge con cola local y sincronización posterior con la nube.
+- **FA6.** Analítica e historial de eventos por periodo para el seguimiento preventivo.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-A partir de la base de nuestros supuestos iniciales, hemos definido las siguientes hipótesis experimentales que orientarán las fases de prueba:
+Se formuló un hypothesis statement por cada feature assumption, con la plantilla de Lean UX.
 
-- Impacto en los Tiempos de Evacuación y Mitigación: Postulamos que la automatización de apertura de rutas de evacuación e iluminación auxiliar permitirá a las edificaciones reducir los tiempos de evacuación segura en un 30%. Validaremos esta hipótesis si, tras realizar simulación de simulacros en un piloto con 5 edificios, el 80% de los ocupantes logra despejar las zonas de riesgo en menos de 90 segundos.
-  
-- Engagement y Confianza en el Dashboard de Gestión: Proponemos que la visualización del estado de los sensores (batería, integridad de circuito, estado de relés) y las alertas preventivas es el principal motor de uso para los administradores de infraestructura. El éxito se medirá cuando el 70% de los administradores piloto consulte el panel de control semanalmente y realice las pruebas de diagnóstico del sistema.
-
-- Adopción de Funcionalidades de Control y Prueba Preventiva: Sostenemos que el uso recurrente y la percepción de seguridad por parte de los usuarios depende de herramientas de prueba directa, como el simulador de corte eléctrico y la apertura manual/remota de accesos desde la aplicación móvil. Consideraremos validada esta premisa si más del 60% de los usuarios activos interactúa con el módulo de pruebas de emergencia al menos una vez al mes.
+| ID | Hypothesis Statement |
+|---|---|
+| H1 | **We believe we will achieve** una reducción de 30 % en el tiempo de evacuación en los edificios piloto **if** los administradores de edificio y propietarios de vivienda **attain** una evacuación ordenada con puertas liberadas e iluminación de guía en los primeros segundos **with** el protocolo de emergencia autónomo en el nodo Edge (FA1). |
+| H2 | **We believe we will achieve** que el 70 % de los administradores piloto consulte el panel semanalmente **if** los administradores de edificio **attain** visibilidad inmediata del estado de cada nodo, sensor y batería **with** el dashboard web de monitoreo y alertas preventivas (FA2). |
+| H3 | **We believe we will achieve** que el 60 % de los usuarios activos ejecute una prueba de emergencia al mes **if** los administradores y propietarios **attain** la certeza de que los actuadores responden **with** el módulo de pruebas de actuadores y simulacros (FA3). |
+| H4 | **We believe we will achieve** una satisfacción (CSAT) de 4 sobre 5 en la atención de alertas **if** los residentes, propietarios y responsables **attain** saber qué ocurrió, dónde y qué hacer en menos de 10 segundos **with** las alertas contextualizadas en la aplicación móvil (FA4). |
+| H5 | **We believe we will achieve** una retención de suscripciones superior al 85 % **if** los propietarios y administradores **attain** confianza en que el sistema protege el inmueble aunque falle Internet **with** la operación offline del gateway Edge y su sincronización posterior (FA5). |
+| H6 | **We believe we will achieve** que el 50 % de los administradores descargue o revise un reporte mensual **if** los administradores de edificio **attain** evidencia del funcionamiento y mantenimiento del sistema ante propietarios e inspectores **with** la analítica e historial de eventos (FA6). |
 
 #### 1.2.2.4. Lean UX Canvas
 
@@ -543,9 +650,9 @@ Tácticas:
 
 ### 2.2.1. Diseño de entrevistas
 
-## Preguntas de entrevista
+#### Preguntas de entrevista
 
-## Segmento 1: Empresas inmobiliarias en Lima
+#### Segmento 1: Empresas inmobiliarias en Lima
 
 1. ¿Cómo gestionan actualmente la seguridad y prevención de emergencias en sus proyectos inmobiliarios?
 
@@ -568,7 +675,7 @@ Tácticas:
 10. ¿Qué características debería tener una solución tecnológica para que consideren implementarla en sus proyectos?
 
 
-## Segmento 2: Dueños de vivienda unifamiliar en Lima
+#### Segmento 2: Dueños de vivienda unifamiliar en Lima
 
 1. ¿Qué medidas de seguridad tienes actualmente en tu vivienda ante un sismo o incendio?
 
@@ -592,9 +699,9 @@ Tácticas:
 
 ### 2.2.2. Registro de entrevistas
 
-## Segmento 1: Empresas inmobiliarias en Lima
+#### Segmento 1: Empresas inmobiliarias en Lima
 
-## Entrevista 1 — Yvon Cerrón
+##### Entrevista 1 — Yvon Cerrón
 
 | **Campo** | **Información** |
 |:---|:---|
@@ -607,10 +714,11 @@ Tácticas:
 | **Duración** | 08:35 min |
 | **Inicio en el video** | 00:00:00 |
 | **Video de la entrevista** | [Ver entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221c576_upc_edu_pe/IQA37F65nFIyQoD-wc-ZtlgWASaHUFS3H6D11fz56Ao4oi0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=WpBl7h) |
+| **Captura del video** | <p align="center"><img src="assets/TFimg/entrevista-nf-yvon-cerron.png" alt="Captura de la entrevista a Yvon Cerrón" width="420"></p> |
 
 
 
-### Entrevista 2
+##### Entrevista 2
 
 | Campo | Información |
 |---|---|
@@ -623,13 +731,30 @@ Tácticas:
 | Duración | 10:10 min |
 | Inicio en el video | 00:00 |
 | Link del video | [Ver entrevista](https://www.youtube.com/watch?v=LSnkTj_Xj1Q) |
+| **Captura del video** | [COMPLETAR: captura del video de la entrevista a Freddy Torre] |
 
 
-## Segmento 2: Dueños de vivienda unifamiliar en Lima
+##### Entrevista 3
 
-### Entrevista 1
+| Campo | Registro |
+|---|---|
+| Nombres y apellidos | [COMPLETAR] |
+| Edad | [COMPLETAR] |
+| Distrito | [COMPLETAR] |
+| Segmento | Empresas inmobiliarias en Lima |
+| Inicio en el video | [COMPLETAR: hh:mm:ss] |
+| Duración | [COMPLETAR] |
+| Link del video | [COMPLETAR: URL de Microsoft Stream] |
 
- Campo | Información |
+[COMPLETAR: captura del video de la entrevista]
+
+**Resumen:** [COMPLETAR: resumen descriptivo de las respuestas del entrevistado, incluyendo características demográficas, personalidad, marcas e influencias, dispositivos, canales digitales, objetivos y frustraciones.]
+
+#### Segmento 2: Dueños de vivienda unifamiliar en Lima
+
+##### Entrevista 1
+
+| Campo | Información |
 |---|---|
 | **Fotografía** | <p align="center"><img src="assets/Entrevistas/Entrevista 1 (Segmento 2).png" alt="Foto de Roberto Lagos Figueroa" width="280"></p> |
 | Entrevistado | Roberto Lagos Figueroa |
@@ -640,12 +765,13 @@ Tácticas:
 | Duración | 07:22 min |
 | Inicio en el video | 00:00 |
 | Link del video | [Ver entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202210104_upc_edu_pe/IQCcCptgMNKHQoaWOOvSXQ4aAc70Js77iu3o5Wp3NhigJoU?e=WhkJOZ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| **Captura del video** | <p align="center"><img src="assets/TFimg/entrevista-nf-roberto-lagos.png" alt="Captura de la entrevista a Roberto Lagos Figueroa" width="420"></p> |
 
-### Entrevista 2
+##### Entrevista 2
 
 | Campo | Información |
 |---|---|
-| **Fotografía** | <p align="center"><img src="assets/Fotos/Entrevista_Nicol.png" alt="Foto de Yvon Cerrón" width="280"></p> |
+| **Fotografía** | <p align="center"><img src="assets/Fotos/Entrevista_Nicol.png" alt="Foto de Nicol Fernández Quispe" width="280"></p> |
 | Entrevistado | Nicol Fernández Quispe |
 | Edad | 26 |
 | Distrito | Comas |
@@ -654,9 +780,10 @@ Tácticas:
 | Duración | 05:23 min |
 | Inicio en el video | 00:00 |
 | Link del video | [Ver entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202020230_upc_edu_pe/IQAMiALSVBD2ToSk2_OyQghBAdWTTDU2Zpr9GbpsPVucuq4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SQIJFe) |
+| **Captura del video** | <p align="center"><img src="assets/TFimg/entrevista-nf-nicol-fernandez.png" alt="Captura de la entrevista a Nicol Fernández Quispe" width="420"></p> |
 
 
-### Entrevista 3
+##### Entrevista 3
 
 | Campo | Información |
 |---|---|
@@ -669,15 +796,16 @@ Tácticas:
 | Duración | 02:02 min |
 | Inicio en el video | 00:00 |
 | Link del video | [Ver entrevista](https://youtu.be/8lDVH4N4oEI) |
+| **Captura del video** | <p align="center"><img src="assets/TFimg/entrevista-nf-antonella-silva.png" alt="Captura de la entrevista a Antonella Silva" width="420"></p> |
 
 
 
 
-### **2.2.3. Análisis de entrevistas**
+### 2.2.3. Análisis de entrevistas
 
-## **Segmento 1: Empresas inmobiliarias en Lima**
+#### Segmento 1: Empresas inmobiliarias en Lima
 
-### **Entrevistado 1: Yvon Cerrón (Enfoque en seguridad y prevención de emergencias)**
+##### Entrevistado 1: Yvon Cerrón (Enfoque en seguridad y prevención de emergencias)
 
 * **Perfil**
 
@@ -730,7 +858,7 @@ Tácticas:
 
 **Segmento 2: Dueños de vivienda unifamiliar en Lima**
 
-#### **Entrevistado 1: Roberto Lagos Figueroa (Enfoque en vulnerabilidad en la evacuación multinivel y resiliencia ante cortes de suministro)**
+##### Entrevistado 1: Roberto Lagos Figueroa (Enfoque en vulnerabilidad en la evacuación multinivel y resiliencia ante cortes de suministro)
 
 * **Perfil**
 
@@ -762,7 +890,7 @@ Tácticas:
 
 ---
 
-#### **Entrevistado 2: Nicol Fernández Quispe (Enfoque en dueños de vivienda unifamiliar en Lima)**
+##### Entrevistado 2: Nicol Fernández Quispe (Enfoque en dueños de vivienda unifamiliar en Lima)
 
 * **Perfil**
 
@@ -794,7 +922,7 @@ Tácticas:
 
 ---
 
-#### **Entrevistado 3: Antonella Silva (Enfoque en falta de preparación y simplicidad de uso en el hogar)**
+##### Entrevistado 3: Antonella Silva (Enfoque en falta de preparación y simplicidad de uso en el hogar)
 
 * **Perfil**
 
@@ -1113,7 +1241,7 @@ por los usuarios.
 
 ## 3.1. User Stories
 
-## Tabla de Epics
+### Tabla de Epics
 
 | Epic ID | Título                              | Descripción                                                                                                                  |
 | ------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
@@ -1127,7 +1255,7 @@ por los usuarios.
 | E8      | Landing Page e Información Comercial| Presentación de la propuesta de valor de SafeCore, beneficios, casos de uso y canales de contacto/compra.                    |
 | E9      | Infraestructura Técnica Base        | Configuración de arquitectura móvil, backend, comunicación con nodos Edge y seguridad de la plataforma.                      |
 
-## Tabla de User Stories
+### Tabla de User Stories
 
 | US ID | Título                              | Descripción                                                                                                                                                                                       | Criterios de Aceptación (Gherkin)                                                                                                                                                                                                                                                                                                                                                                                          | Epic Relacionada |
 | ----- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
@@ -1184,6 +1312,14 @@ por los usuarios.
 | 20    | US18  | API de eventos de emergencia        | Como developer, quiero consumir un endpoint para registrar y consultar eventos de emergencia detectados por los nodos Edge.                           | 5            |
 | 21    | US21  | Notificación de mantenimiento       | Como administrador, quiero recibir recordatorios cuando un componente del sistema requiera mantenimiento preventivo.                                  | 2            |
 
+El Product Backlog se gestiona también en la herramienta de control del proyecto, donde los User Stories conservan el orden y la estimación de esta tabla.
+
+URL pública del Product Backlog: [COMPLETAR]
+
+![product-backlog](assets/TFimg/product-backlog.png)
+
+**Product Backlog de SafeCore: orden, User Stories, story points, sprint en que se trabajaron y estado.**
+
 <div style="page-break-after: always;"></div>
 
 # Capítulo IV: Solution Software Design
@@ -1204,8 +1340,6 @@ El resultado de este EventStorming constituye la base para las siguientes activi
 ![SafeCore - Design-Level EventStorming](assets/Chapter-4/Design/EventStorming.jpg)
 
 **Figura 4.1. Design-Level EventStorming de SafeCore.**
-
-#### 4.1.1.1. Candidate Context Discovery
 
 #### 4.1.1.1. Candidate Context Discovery
 
@@ -1600,7 +1734,7 @@ La autonomía energética, los tiempos de respuesta y la recuperación de comuni
 
 ## 4.2. Tactical-Level Domain-Driven Design
 
-#### 4.2.1. Bounded Context: Emergency Response
+### 4.2.1. Bounded Context: Emergency Response
 
 El **Emergency Response Bounded Context** es responsable de ejecutar y coordinar las acciones definidas por los protocolos de emergencia de SafeCore. Este contexto recibe las situaciones de riesgo previamente identificadas por el Risk Detection Bounded Context y coordina la ejecución de las acciones de respuesta mediante los actuadores IoT disponibles.
 
@@ -1875,7 +2009,7 @@ Esta estructura asegura que la Application Layer sea modular, reutilizable y fá
 
 La **Infrastructure Layer** del **Emergency Response Bounded Context** proporciona las implementaciones técnicas necesarias para soportar las operaciones del sistema. Esta capa incluye repositorios para la persistencia de datos y componentes relacionados con la comunicación hacia los actuadores IoT y la publicación de eventos de dominio hacia otros Bounded Contexts. Su objetivo principal es conectar la lógica de negocio con los recursos externos, como la base de datos, los dispositivos IoT y los servicios de mensajería.
 
-**Persistencia (JPA Repositories)**
+**Persistencia (Entity Framework Core Repositories)**
 
 1. **EmergencyResponseRepository**
    - **Propósito**: Proporciona métodos para interactuar con la base de datos de respuestas de emergencia.
@@ -1938,11 +2072,11 @@ El **Emergency Response Bounded Context** está compuesto por los siguientes mó
 
 ```mermaid
 graph TD
-    IL["Interface Layer<br/>Emergency Response<br/>[Component: Spring Boot]"]
-    AL["Application Layer<br/>Emergency Response<br/>[Component: Spring Boot]"]
-    INFRA["Infrastructure Layer<br/>Emergency Response<br/>[Component: Spring Boot]"]
-    DL["Domain Layer<br/>Emergency Response<br/>[Component: Spring Boot]"]
-    DB[("Database<br/>[Container: PostgreSQL]")]
+    IL["Interface Layer<br/>Emergency Response<br/>[Component: ASP.NET Core]"]
+    AL["Application Layer<br/>Emergency Response<br/>[Component: ASP.NET Core]"]
+    INFRA["Infrastructure Layer<br/>Emergency Response<br/>[Component: ASP.NET Core]"]
+    DL["Domain Layer<br/>Emergency Response<br/>[Component: ASP.NET Core]"]
+    DB[("Database<br/>[Container: MySQL]")]
 
     IL -->|calls| AL
     AL -->|uses| INFRA
@@ -1971,6 +2105,139 @@ The database design diagram represents the persistence structure of the Emergenc
 
 ---
 
+### 4.2.2. Bounded Context: Identity & Access
+
+El **Identity & Access Bounded Context** es responsable de la identidad de los usuarios de SafeCore, su autenticación, la asignación de roles y permisos, y el registro de las propiedades (edificios o viviendas) con sus miembros. Es un contexto de soporte del que dependen todos los demás: cada operación protegida del sistema valida el token emitido por este contexto y los permisos asociados al rol del usuario.
+
+Dentro de este contexto se modelan los perfiles definidos en los segmentos objetivo: el **administrador de edificio** (empresas inmobiliarias), el **propietario de vivienda** y el **residente u ocupante**, quien solo recibe alertas y consulta el estado de su propiedad.
+
+#### 4.2.2.1. Domain Layer
+
+**Aggregates**
+
+1. **User**
+   - **Propósito**: Representa una cuenta de usuario de la plataforma y concentra las reglas de autenticación, estado de cuenta y autorización.
+   - **Atributos**: `email` (`EmailAddress`), `phoneNumber` (`PhoneNumber`), `name` (`PersonName`), `passwordHash`, `status` (`AccountStatus`), `roles` (`Set<Role>`), `lastLoginAt`.
+   - **Métodos**: `assignRoles(roles)`, `addRole(role)`, `hasRole(role)`, `hasPermission(permission)`, `recordSuccessfulLogin()`, `changePassword(newPasswordHash)`, `activate()`, `suspend()`, `isActive()`.
+   - **Características**: Extiende `AuditableAbstractAggregateRoot`. Publica los eventos `UserRegistered`, `UserAuthenticated` y `PermissionsAssigned`. Un usuario suspendido no puede autenticarse.
+
+2. **Property**
+   - **Propósito**: Representa el inmueble protegido por SafeCore (edificio residencial, comercial, de oficinas o vivienda unifamiliar) y la relación de sus miembros.
+   - **Atributos**: `ownerUserId`, `name`, `propertyType` (`PropertyType`), `address` (`Address`), `floors`, `members` (`List<PropertyMember>`).
+   - **Métodos**: `linkMember(userId, relation)`, `unlinkMember(userId)`, `isOwnedBy(userId)`, `getMemberUserIds()`.
+   - **Características**: Garantiza que un usuario no se vincule dos veces a la misma propiedad (`ensureMemberNotLinked`). Publica `PropertyRegistered`.
+
+**Entities**
+
+1. **Role**: Agrupa los permisos de un tipo de usuario. Métodos `grant(permission)`, `revoke(permission)`, `includes(permission)` y `getDefaultRole()`.
+2. **PropertyMember**: Vincula un usuario con una propiedad, indicando su relación (`MemberRelation`) y la fecha de incorporación. Método `isAdministrator()`.
+
+**Value Objects**
+
+| Value Object | Descripción |
+|---|---|
+| `EmailAddress` | Correo electrónico validado; identifica al usuario de forma única. |
+| `PhoneNumber` | Número de contacto usado para alertas SMS. |
+| `PersonName` | Nombres y apellidos; expone `getFullName()`. |
+| `Address` | Calle, distrito, ciudad y país de la propiedad. |
+| `Roles` | `ROLE_BUILDING_ADMINISTRATOR`, `ROLE_HOMEOWNER`, `ROLE_RESIDENT`. |
+| `Permissions` | `MANAGE_PROPERTIES`, `MANAGE_DEVICES`, `CONFIGURE_THRESHOLDS`, `RUN_DRILLS`, `VIEW_DASHBOARD`, `RECEIVE_ALERTS`. |
+| `AccountStatus` | `PENDING_VERIFICATION`, `ACTIVE`, `SUSPENDED`. |
+| `PropertyType` | `RESIDENTIAL_BUILDING`, `COMMERCIAL_BUILDING`, `OFFICE_BUILDING`, `SINGLE_FAMILY_HOME`. |
+| `MemberRelation` | `ADMINISTRATOR`, `RESIDENT`, `OCCUPANT`. |
+
+**Domain Events**: `UserRegistered`, `UserAuthenticated`, `PermissionsAssigned`, `PropertyRegistered`.
+
+**Domain Services**: `PropertyQuotaPolicy`, que determina si un propietario puede registrar más propiedades según su plan (`canRegisterProperty`, `maxPropertiesFor`).
+
+**Repositories (interfaces)**: `UserRepository`, `RoleRepository`, `PropertyRepository`.
+
+#### 4.2.2.2. Interface Layer
+
+La Interface Layer expone los endpoints REST de autenticación, usuarios y ubicaciones. Todos, excepto `login`, requieren un token JWT válido en la cabecera `Authorization: Bearer`.
+
+**Controllers**
+
+1. **AuthController** (`/api/iam/auth`)
+   - `POST /api/iam/auth/login`: Autentica al usuario y devuelve el token de acceso.
+   - `GET /api/iam/auth/me`: Devuelve los datos del usuario autenticado.
+   - `POST /api/iam/auth/change-password`: Cambia la contraseña (incluye el cambio obligatorio del primer ingreso).
+   - `POST /api/iam/auth/device-token`: Emite un token para que un nodo IoT (gateway Edge) se autentique ante el backend.
+
+2. **UsersController** (`/api/users`)
+   - `GET /api/users`, `GET /api/users/{id}`: Lista y detalle de usuarios.
+   - `POST /api/users`: Crea un usuario con su rol.
+   - `PUT /api/users/{id}`, `DELETE /api/users/{id}`: Actualiza o elimina un usuario.
+   - `GET /api/users/{id}/assignments`, `PUT /api/users/{id}/assignments`: Consulta y reemplaza las propiedades asignadas al usuario.
+   - `POST /api/users/{id}/reset-password`: Restablece la contraseña de un usuario.
+
+3. **PropertiesController** (`/api/properties`) y **ZonesController** (`/api/zones`)
+   - `GET/POST /api/properties`, `GET/PUT/DELETE /api/properties/{id}`: Gestión de propiedades.
+   - `GET/POST /api/properties/{propertyId}/zones`: Zonas (pisos, áreas) de una propiedad.
+   - `GET/PUT/DELETE /api/zones/{id}`: Gestión de una zona.
+
+**Resources**: `LoginRequest`, `LoginResponse`, `AuthenticatedUserResponse`, `ChangePasswordRequest`, `DeviceTokenRequest`, `TokenResponse`, `CreateUserRequest`, `UpdateUserRequest`, `UserResponse`, `ResetPasswordRequest`, `UserAssignmentsDto`, `PropertyDto`, `ZoneDto`.
+
+**Assemblers**: `UserResourceFromEntityAssembler`, `CreateUserCommandFromResourceAssembler`, `SignInCommandFromResourceAssembler`, `PropertyResourceFromEntityAssembler`.
+
+#### 4.2.2.3. Application Layer
+
+**Command Services**
+
+1. **AuthenticationCommandService**
+   - `handle(SignInCommand)`: Verifica credenciales, rechaza cuentas suspendidas, registra el ingreso (`recordSuccessfulLogin`) y genera el token mediante `ITokenService`.
+   - `handle(ChangePasswordCommand)`: Valida la contraseña actual y aplica la nueva.
+   - `handle(IssueDeviceTokenCommand)`: Valida el secreto del nodo y emite un token de dispositivo.
+2. **UserCommandService**
+   - `handle(CreateUserCommand)`: Valida que el correo y el teléfono no existan y crea el usuario con su rol.
+   - `handle(UpdateUserCommand)`, `handle(DeleteUserCommand)`, `handle(ResetPasswordCommand)`, `handle(ReplaceUserAssignmentsCommand)`.
+3. **PropertyCommandService**
+   - `handle(RegisterPropertyCommand)`: Aplica `PropertyQuotaPolicy` y registra la propiedad.
+   - `handle(CreateZoneCommand)`, `handle(LinkMemberCommand)`.
+
+**Query Services**: `UserQueryService` (`GetAllUsersQuery`, `GetUserByIdQuery`, `GetUserByEmailQuery`), `PropertyQueryService` (`GetPropertiesByUserQuery`, `GetZonesByPropertyQuery`).
+
+**Application Services de soporte**: `LocationAccessService`, que resuelve qué propiedades, zonas y dispositivos puede ver un usuario según sus asignaciones (`PropertyIdsAsync`, `ZoneIdsAsync`, `CanViewPropertyAsync`, `DeviceIdsAsync`).
+
+**Event Handlers**: `UserRegisteredEventHandler`, que crea las preferencias de notificación por defecto en el Notification Bounded Context.
+
+#### 4.2.2.4. Infrastructure Layer
+
+- **Persistencia**: `EfRepository<User>`, `EfRepository<PropertySite>`, `EfRepository<Zone>` y `EfRepository<UserAssignment>` sobre Entity Framework Core y MySQL, a través de `SafeCoreDbContext`. La gestión de contraseñas y roles se apoya en ASP.NET Core Identity (`UserManager<User>`).
+- **JwtTokenService**: Implementa `ITokenService`. Firma los tokens con una clave de al menos 32 bytes y una vigencia configurable entre 5 y 60 minutos.
+- **IdentitySeeder**: Crea los roles base y el usuario administrador inicial al iniciar la aplicación.
+
+#### 4.2.2.5. Bounded Context Software Architecture Component Level Diagrams
+
+```mermaid
+graph TD
+    WEB["Web Application<br/>[Container: Vue 3]"]
+    MOB["Mobile Application<br/>[Container: Flutter]"]
+    EDGE["Edge Gateway<br/>[Container: Flask]"]
+    subgraph IAM["Identity & Access - Backend [Container: ASP.NET Core 9]"]
+        AC["AuthController<br/>[Component: ASP.NET Core Controller]"]
+        UC["UsersController<br/>[Component: ASP.NET Core Controller]"]
+        PC["Properties / Zones Controllers<br/>[Component: ASP.NET Core Controller]"]
+        ACS["Authentication & User Command Services<br/>[Component: Application Service]"]
+        LAS["LocationAccessService<br/>[Component: Application Service]"]
+        JWT["JwtTokenService<br/>[Component: Infrastructure]"]
+        REPO["EF Core Repositories<br/>[Component: Infrastructure]"]
+    end
+    DB[("SafeCore Database<br/>[Container: MySQL]")]
+    WEB -->|HTTPS/JSON| AC
+    WEB -->|HTTPS/JSON| UC
+    WEB -->|HTTPS/JSON| PC
+    MOB -->|HTTPS/JSON| AC
+    EDGE -->|device-token| AC
+    AC --> ACS
+    UC --> ACS
+    PC --> LAS
+    ACS --> JWT
+    ACS --> REPO
+    LAS --> REPO
+    REPO -->|EF Core| DB
+```
+
 #### 4.2.2.6. Bounded Context Software Architecture Code Level Diagrams
 
 ##### 4.2.2.6.1. Bounded Context Domain Layer Class Diagrams
@@ -1990,6 +2257,116 @@ The database design diagram represents the persistence structure of the Identity
 **Figura 4.2.2.6.2. Bounded Context Database Design Diagram - Identity and Access.**
 
 ---
+
+### 4.2.3. Bounded Context: Device Management
+
+El **Device Management Bounded Context** gestiona el ciclo de vida de los dispositivos físicos de SafeCore: los **nodos Edge** (gateways ESP32 instalados en la propiedad) y los **componentes** conectados a ellos, ya sean sensores (sísmico, humo, llama, gas, temperatura) o actuadores (cerradura magnética, relé de energía, luces de emergencia, alarma sonora, válvula de gas). Registra su aprovisionamiento, conectividad, batería y mantenimiento, y entrega a los nodos los comandos pendientes.
+
+#### 4.2.3.1. Domain Layer
+
+**Aggregates**
+
+1. **EdgeNode**
+   - **Propósito**: Representa el gateway instalado en la propiedad que agrupa los componentes y se comunica con el backend.
+   - **Atributos**: `propertyId`, `serialNumber`, `name`, `firmwareVersion`, `cloudIdentity` (`CloudThingIdentity`), `lifecycleStatus`, `connectivity`, `lastSeenAt`.
+   - **Métodos**: `provision(identity)`, `reportHeartbeat(at)`, `markAsOffline()`, `updateFirmware(version)`, `isOnline()`.
+
+2. **Device**
+   - **Propósito**: Representa un sensor o actuador individual instalado en una ubicación de la propiedad.
+   - **Atributos**: `propertyId`, `edgeNodeId`, `serialNumber`, `name`, `category`, `deviceType`, `location` (`InstallationLocation`), `cloudIdentity`, `lifecycleStatus`, `connectivity`, `battery` (`BatteryLevel`), `lifespan` (`ServiceLifespan`), `lastSeenAt`, `maintenanceRecords`.
+   - **Métodos**: `provision`, `connect`, `disconnect`, `reportHeartbeat(battery, at)`, `registerMaintenance(record)`, `requiresMaintenance(today)`, `decommission`, `isSensor`, `isActuator`.
+   - **Características**: Publica `DeviceBatteryLow` cuando la batería baja de 20 % y `DeviceMaintenanceDue` cuando vence su vida útil.
+
+**Entities**: `MaintenanceRecord` (tipo, fecha, responsable y notas de un mantenimiento; `resetsLifespan()` indica si reinicia la vida útil).
+
+**Value Objects**
+
+| Value Object | Descripción |
+|---|---|
+| `PropertyId` | Referencia a la propiedad del Identity & Access Bounded Context. |
+| `SerialNumber` | Número de serie único del equipo. |
+| `CloudThingIdentity` | Identidad del dispositivo ante la nube (nombre, certificado, fecha de aprovisionamiento). |
+| `InstallationLocation` | Piso, zona y descripción de la ubicación física. |
+| `BatteryLevel` | Porcentaje de batería; `isLow()` usa el umbral de 20 %. |
+| `ServiceLifespan` | Fecha de instalación, vida útil en meses y último mantenimiento. |
+| `DeviceCategory` | `SENSOR`, `ACTUATOR`. |
+| `DeviceType` | `SEISMIC_SENSOR`, `SMOKE_SENSOR`, `FLAME_SENSOR`, `GAS_SENSOR`, `TEMPERATURE_SENSOR`, `MAGNETIC_LOCK`, `POWER_RELAY`, `EMERGENCY_LIGHTING`, `SPRINKLER`, `SOUND_ALARM`, `VENTILATION`, `GAS_VALVE`. |
+| `DeviceLifecycleStatus` | `REGISTERED`, `PROVISIONED`, `CONNECTED`, `DECOMMISSIONED`. |
+| `ConnectivityStatus` | `ONLINE`, `OFFLINE`, `UNKNOWN`. |
+| `MaintenanceType` | `PREVENTIVE`, `CORRECTIVE`, `BATTERY_REPLACEMENT`. |
+
+**Domain Events**: `DeviceRegistered`, `DeviceProvisioned`, `DeviceConnected`, `ConnectivityStatusChanged`, `DeviceBatteryLow`, `DeviceMaintenanceDue`.
+
+**Domain Services**: `MaintenanceSchedulingService` (`findDevicesDueForMaintenance`).
+
+**Repositories (interfaces)**: `DeviceRepository`, `EdgeNodeRepository`.
+
+#### 4.2.3.2. Interface Layer
+
+**DevicesController** (`/api/devices`)
+
+| Verbo | Endpoint | Descripción |
+|---|---|---|
+| GET | `/api/devices` | Lista los nodos visibles para el usuario (paginado). |
+| GET | `/api/devices/{id}` | Detalle de un nodo. |
+| POST | `/api/devices` | Registra un nodo y devuelve su secreto de aprovisionamiento. |
+| PUT / DELETE | `/api/devices/{id}` | Actualiza o elimina un nodo. |
+| POST | `/api/devices/{id}/rotate-secret` | Genera un nuevo secreto para el nodo. |
+| PUT | `/api/devices/{id}/zone` | Asigna el nodo a una zona de la propiedad. |
+| GET / POST | `/api/devices/{id}/components` | Lista o crea componentes (sensores y actuadores) del nodo. |
+| GET / PUT / DELETE | `/api/devices/{id}/components/{componentId}` | Gestiona un componente. |
+| PUT | `/api/devices/{id}/manifest` | Aplica el manifiesto de componentes reportado por el gateway. |
+| POST | `/api/devices/{id}/health` | Recibe el reporte de salud de los componentes enviado por el gateway Edge. |
+| POST | `/api/devices/{id}/components/{componentId}/test` | Solicita una prueba de un componente (genera un comando). |
+| GET | `/api/devices/{id}/commands/pending` | El gateway consulta sus comandos pendientes. |
+| POST | `/api/devices/{id}/commands/{commandId}/result` | El gateway reporta el resultado de un comando. |
+| GET | `/api/devices/{id}/commands/{commandId}` | Consulta el estado de un comando. |
+
+**Resources**: `DeviceDto`, `DeviceResponse`, `ProvisionedDeviceResponse`, `DeviceZoneDto`, `DeviceComponentDto`, `DeviceManifestDto`, `DeviceHealthDto`, `DeviceCommandResultDto`.
+
+**Assemblers**: `DeviceResourceFromEntityAssembler`, `DeviceComponentResourceFromEntityAssembler`, `RegisterDeviceCommandFromResourceAssembler`.
+
+#### 4.2.3.3. Application Layer
+
+**Command Services**
+
+1. **DeviceCommandService**: `handle(RegisterDeviceCommand)` (valida número de serie único y genera el secreto), `handle(RotateSecretCommand)`, `handle(AssignZoneCommand)`, `handle(DecommissionDeviceCommand)`.
+2. **DeviceComponentCommandService**: `handle(CreateComponentCommand)`, `handle(ApplyManifestCommand)` (sincroniza los componentes declarados por el gateway), `handle(ReportHealthCommand)` (actualiza conectividad y estado de cada componente).
+3. **DeviceCommandDispatchService**: `handle(RequestComponentTestCommand)` crea un `DeviceCommand` pendiente; `handle(ReportCommandResultCommand)` registra su resultado.
+
+**Query Services**: `DeviceQueryService` (`GetDevicesByUserQuery`, `GetDeviceByIdQuery`, `GetComponentsByDeviceQuery`, `GetPendingCommandsQuery`).
+
+**Event Handlers**: `DeviceBatteryLowEventHandler` y `ConnectivityStatusChangedEventHandler`, que solicitan al Notification Bounded Context avisos de mantenimiento o falla.
+
+#### 4.2.3.4. Infrastructure Layer
+
+- **Persistencia**: `EfRepository<Device>`, `EfRepository<DeviceComponent>`, `EfRepository<DeviceCommand>` y `EfRepository<DeviceConnectivityEvent>` sobre Entity Framework Core y MySQL.
+- **DeviceHeartbeatMonitor**: Servicio en segundo plano (`IHostedService`) que revisa periódicamente el último heartbeat de cada nodo y lo marca como desconectado cuando supera el tiempo de espera, registrando un `DeviceConnectivityEvent`.
+- **Comunicación con el gateway**: El gateway Edge se autentica con el token de dispositivo y consulta comandos pendientes por HTTPS (modelo *pull*), lo que evita exponer puertos en la red local de la propiedad.
+
+#### 4.2.3.5. Bounded Context Software Architecture Component Level Diagrams
+
+```mermaid
+graph TD
+    WEB["Web Application<br/>[Container: Vue 3]"]
+    EDGE["Edge Gateway<br/>[Container: Flask + ESP32]"]
+    subgraph DM["Device Management - Backend [Container: ASP.NET Core 9]"]
+        DC["DevicesController<br/>[Component: ASP.NET Core Controller]"]
+        DCS["Device / Component Command Services<br/>[Component: Application Service]"]
+        DQS["DeviceQueryService<br/>[Component: Application Service]"]
+        HB["DeviceHeartbeatMonitor<br/>[Component: Hosted Service]"]
+        REPO["EF Core Repositories<br/>[Component: Infrastructure]"]
+    end
+    DB[("SafeCore Database<br/>[Container: MySQL]")]
+    WEB -->|HTTPS/JSON| DC
+    EDGE -->|health, manifest, commands| DC
+    DC --> DCS
+    DC --> DQS
+    DCS --> REPO
+    DQS --> REPO
+    HB --> REPO
+    REPO -->|EF Core| DB
+```
 
 #### 4.2.3.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -2011,6 +2388,95 @@ The database design diagram represents the persistence structure of the Device M
 
 ---
 
+### 4.2.4. Bounded Context: Sensor Data Ingestion
+
+El **Sensor Data Ingestion Bounded Context** recibe las lecturas que los gateways Edge envían al backend, las valida contra rangos plausibles, descarta duplicados y las clasifica en **eventos de sensor** (movimiento sísmico, humo, llama, concentración de gas, temperatura alta). Es la puerta de entrada de la telemetría y alimenta al Risk Detection Bounded Context.
+
+#### 4.2.4.1. Domain Layer
+
+**Aggregates**
+
+1. **SensorReading**
+   - **Propósito**: Representa una lectura individual capturada por un sensor.
+   - **Atributos**: `deviceId`, `edgeNodeId`, `propertyId`, `sensorType`, `measurement` (`Measurement`), `capturedAt`, `receivedAt`, `validationStatus`, `validationNotes`.
+   - **Métodos**: `validateAgainst(range)`, `markAsDuplicated()`, `isValid()`, `getLatencyMillis()`.
+2. **SensorEvent**
+   - **Propósito**: Representa un hecho relevante derivado de una lectura válida que supera su condición de disparo.
+   - **Atributos**: `readingId`, `deviceId`, `propertyId`, `eventType`, `measurement`, `occurredAt`.
+   - **Métodos**: `fromReading(reading, type)` (fábrica estática).
+
+**Value Objects**
+
+| Value Object | Descripción |
+|---|---|
+| `DeviceId`, `PropertyId` | Referencias a otros Bounded Contexts. |
+| `Measurement` | Valor y unidad; permite `convertTo` e `isGreaterThan`. |
+| `PlausibleRange` | Mínimo y máximo físicamente posibles por tipo de sensor; `contains(measurement)`. |
+| `SensorType` | `SEISMIC`, `SMOKE`, `FLAME`, `GAS`, `TEMPERATURE`. |
+| `MeasurementUnit` | `G_ACCELERATION`, `PPM`, `CELSIUS`, `PERCENT_OBSCURATION`, `BOOLEAN_SIGNAL`. |
+| `ReadingValidationStatus` | `RECEIVED`, `VALID`, `OUT_OF_RANGE`, `DUPLICATED`, `CORRUPTED`. |
+| `SensorEventType` | `SEISMIC_MOVEMENT_DETECTED`, `SMOKE_DETECTED`, `FLAME_DETECTED`, `GAS_CONCENTRATION_EXCEEDED`, `HIGH_TEMPERATURE_DETECTED`. |
+
+**Domain Events**: `SeismicMovementDetected`, `SmokeDetected`, `FlameDetected`, `GasConcentrationExceeded`.
+
+**Domain Services**: `ReadingValidationService` (`validate`, `plausibleRangeFor`) y `SensorEventClassifier` (`classify`).
+
+**Repositories (interfaces)**: `SensorReadingRepository`, `SensorEventRepository`.
+
+#### 4.2.4.2. Interface Layer
+
+**SensorReadingsController** (`/api/SensorReadings`)
+
+| Verbo | Endpoint | Descripción |
+|---|---|---|
+| GET | `/api/SensorReadings?from=&to=&page=&pageSize=` | Historial de lecturas filtrado por rango de fechas. |
+| GET | `/api/SensorReadings/{id}` | Detalle de una lectura. |
+| POST | `/api/SensorReadings` | Registra una lectura enviada por el gateway Edge y dispara la evaluación de riesgo. |
+| PUT / DELETE | `/api/SensorReadings/{id}` | Corrige o elimina una lectura (uso administrativo). |
+
+**Resources**: `SensorReadingDto` (`deviceId`, `componentId`, `sensorType` —`Accelerometer`, `Gyroscope`, `Gas` o `Temperature`—, `measuredValue`, `axisX`, `axisY`, `axisZ`, `digitalAlarm`, `unit`, `capturedAt`), con validación de que cada tipo de sensor envíe los campos que le corresponden.
+
+**Assemblers**: `SensorReadingResourceFromEntityAssembler`, `IngestReadingCommandFromResourceAssembler`.
+
+#### 4.2.4.3. Application Layer
+
+**Command Services**
+
+1. **SensorReadingCommandService**
+   - `handle(IngestReadingCommand)`: Verifica que el dispositivo y el componente existan, valida el rango plausible, persiste la lectura y la entrega a `ISafetyAssessmentService` junto con la lectura anterior del mismo componente.
+
+**Query Services**: `SensorReadingQueryService` (`GetReadingsByPeriodQuery`, `GetLatestReadingByComponentQuery`), apoyado en `ISensorReadingHistory`.
+
+**Event Handlers**: `SensorEventCreatedHandler`, que publica el evento de sensor correspondiente hacia Risk Detection.
+
+#### 4.2.4.4. Infrastructure Layer
+
+- **SensorReadingRepository** y **EfSensorReadingHistory**: Implementaciones con Entity Framework Core sobre MySQL. `EfSensorReadingHistory` recupera la lectura previa por componente, necesaria para detectar cambios de estado.
+- **SensorSignal (Shared Kernel)**: Contrato compartido con Risk Detection que representa una señal de sensor sin exponer el modelo interno de ingesta.
+- **Gateway Edge (fuera del backend)**: El servicio Flask del gateway mantiene una cola local en SQLite y reenvía las lecturas con reintentos cuando se restablece la conexión.
+
+#### 4.2.4.5. Bounded Context Software Architecture Component Level Diagrams
+
+```mermaid
+graph TD
+    EDGE["Edge Gateway<br/>[Container: Flask + SQLite]"]
+    subgraph ING["Sensor Data Ingestion - Backend [Container: ASP.NET Core 9]"]
+        SC["SensorReadingsController<br/>[Component: ASP.NET Core Controller]"]
+        SCS["SensorReadingCommandService<br/>[Component: Application Service]"]
+        HIST["EfSensorReadingHistory<br/>[Component: Infrastructure]"]
+        REPO["SensorReadingRepository<br/>[Component: Infrastructure]"]
+    end
+    RISK["Risk Detection<br/>SafetyAssessmentService"]
+    DB[("SafeCore Database<br/>[Container: MySQL]")]
+    EDGE -->|POST lecturas HTTPS| SC
+    SC --> SCS
+    SCS --> REPO
+    SCS --> HIST
+    SCS -->|SensorSignal| RISK
+    REPO -->|EF Core| DB
+    HIST -->|EF Core| DB
+```
+
 #### 4.2.4.6. Bounded Context Software Architecture Code Level Diagrams
 
 ##### 4.2.4.6.1. Bounded Context Domain Layer Class Diagrams
@@ -2030,6 +2496,110 @@ The database design diagram represents the persistence structure of the Sensor D
 **Figura 4.2.4.6.2. Bounded Context Database Design Diagram - Sensor Data Ingestion.**
 
 ---
+
+### 4.2.5. Bounded Context: Risk Detection
+
+El **Risk Detection Bounded Context** es el núcleo del dominio (*core domain*). A partir de los eventos de sensor determina si existe una **situación de riesgo** real (sismo, incendio o fuga de gas), la confirma con evidencias dentro de una ventana de tiempo, calcula su severidad, descarta falsos positivos y genera la **alerta** que activa la respuesta de emergencia y las notificaciones. También calcula los indicadores de analítica (resúmenes y tendencias) que se muestran en el dashboard.
+
+#### 4.2.5.1. Domain Layer
+
+**Aggregates**
+
+1. **RiskSituation**
+   - **Propósito**: Representa un posible evento de riesgo en una propiedad mientras se valida.
+   - **Atributos**: `propertyId`, `riskType`, `status`, `severity`, `evidences` (`List<DetectionEvidence>`), `detectedAt`, `validatedAt`, `discardReason`.
+   - **Métodos**: `addEvidence(evidence)`, `validate(rule, severity)`, `discardAsFalsePositive(reason)`, `isFireConfirmed()`, `isValidated()`, `generateAlert()`.
+   - **Reglas**: Un incendio se confirma solo con evidencia combinada (por ejemplo humo y llama, o humo y temperatura alta) dentro de la ventana de confirmación. Una situación descartada no puede generar alerta.
+2. **Alert**
+   - **Propósito**: Representa la alerta emitida a partir de una situación validada.
+   - **Atributos**: `riskSituationId`, `propertyId`, `riskType`, `severity`, `message`, `status`, `generatedAt`.
+   - **Métodos**: `markAsDispatched()`, `close()`, `requiresEmergencyProtocol()`.
+3. **DetectionRule**
+   - **Propósito**: Umbral y ventana de confirmación vigentes para un tipo de riesgo en una propiedad.
+   - **Atributos**: `propertyId`, `riskType`, `threshold`, `confirmationWindow`, `configurationVersion`.
+   - **Métodos**: `isExceededBy(value)`, `update(threshold, window, version)`.
+
+**Entities**: `DetectionEvidence` (evento de sensor que respalda la situación; `isWithin(window, reference)`).
+
+**Value Objects**: `PropertyId`, `ThresholdValue`, `ConfirmationWindow`, `RiskType` (`SEISMIC`, `FIRE`, `GAS_LEAK`), `EvidenceType`, `RiskSituationStatus` (`UNDER_VALIDATION`, `VALIDATED`, `FALSE_POSITIVE`), `RiskSeverity` (`LOW`, `MODERATE`, `HIGH`, `CRITICAL`), `AlertStatus` (`GENERATED`, `DISPATCHED`, `CLOSED`).
+
+**Domain Events**: `SeismicRiskValidated`, `FireConfirmed`, `GasLeakValidated`, `AlertGenerated`, `FalsePositiveDiscarded`.
+
+**Domain Services**: `RiskValidationService` (`evaluate`) y `SeverityCalculationService` (`calculate`).
+
+**Repositories (interfaces)**: `RiskSituationRepository`, `AlertRepository`, `DetectionRuleRepository`.
+
+#### 4.2.5.2. Interface Layer
+
+**RiskSituationsController** (`/api/RiskSituations`)
+
+| Verbo | Endpoint | Descripción |
+|---|---|---|
+| GET | `/api/RiskSituations?from=&to=` | Lista las situaciones de riesgo (alertas) visibles para el usuario. |
+| GET | `/api/RiskSituations/{id}` | Detalle de una situación con su severidad y estado. |
+| POST | `/api/RiskSituations` | Registra una situación de riesgo manualmente. |
+| PUT | `/api/RiskSituations/{id}` | Actualiza el estado (por ejemplo, resolver una alerta). |
+| DELETE | `/api/RiskSituations/{id}` | Elimina un registro. |
+
+**AnalyticsController** (`/api/analytics`)
+
+| Verbo | Endpoint | Descripción |
+|---|---|---|
+| GET | `/api/analytics/summary?from=&to=` | Totales de alertas por tipo y severidad, y tiempo de resolución en el periodo. |
+| GET | `/api/analytics/trends?interval=day&from=&to=` | Serie temporal de eventos por día, semana o mes. |
+| GET | `/api/analytics/reports` | Catálogo de reportes disponibles. |
+
+**Resources**: `RiskSituationDto`, `AnalyticsSummaryResponse`, `TrendPointResponse`.
+
+#### 4.2.5.3. Application Layer
+
+**Command Services**
+
+1. **SafetyAssessmentService** (`ISafetyAssessmentService`)
+   - `AssessAsync(reading, previousReading)`: Compara la lectura con los umbrales vigentes de `SafetyConfigurationStore`, detecta el cambio de estado respecto a la lectura anterior, crea o actualiza la `RiskSituation` y calcula su severidad.
+2. **RiskSituationCommandService**: `handle(CreateRiskSituationCommand)`, `handle(UpdateRiskSituationCommand)`, `handle(DiscardFalsePositiveCommand)`.
+
+**Query Services**: `RiskSituationQueryService` (`GetRiskSituationsByPeriodQuery`, `GetRiskSituationByIdQuery`) y `AnalyticsQueryService` (`GetSummaryQuery`, `GetTrendsQuery`), que aplica conteos, promedios y agrupaciones por intervalo sobre las situaciones registradas.
+
+**Event Handlers**
+
+- `AlertGeneratedEventHandler`: Invoca a **CriticalAlertNotifier**, que crea notificaciones para los usuarios con rol *Responder* asignados a la propiedad cuando la severidad es crítica y la configuración lo permite.
+- `FireConfirmedEventHandler`, `SeismicRiskValidatedEventHandler`, `GasLeakValidatedEventHandler`: Solicitan al Emergency Response Bounded Context el inicio del protocolo correspondiente.
+
+#### 4.2.5.4. Infrastructure Layer
+
+- **Persistencia**: `EfRepository<RiskSituation>` sobre Entity Framework Core y MySQL.
+- **SafetyThresholds**: Opciones de configuración con los umbrales por defecto, usadas cuando la propiedad no ha definido los suyos.
+- **Integración con Notification**: `CriticalAlertNotifier` escribe registros `Notification` en estado *Pending* con canal *Push*, que luego consumen las aplicaciones cliente.
+
+#### 4.2.5.5. Bounded Context Software Architecture Component Level Diagrams
+
+```mermaid
+graph TD
+    WEB["Web Application<br/>[Container: Vue 3]"]
+    MOB["Mobile Application<br/>[Container: Flutter]"]
+    ING["Sensor Data Ingestion"]
+    subgraph RD["Risk Detection - Backend [Container: ASP.NET Core 9]"]
+        RC["RiskSituationsController<br/>[Component: ASP.NET Core Controller]"]
+        AN["AnalyticsController<br/>[Component: ASP.NET Core Controller]"]
+        SAS["SafetyAssessmentService<br/>[Component: Application Service]"]
+        CAN["CriticalAlertNotifier<br/>[Component: Application Service]"]
+        REPO["EF Core Repositories<br/>[Component: Infrastructure]"]
+    end
+    CFG["Monitoring & Configuration<br/>SafetyConfigurationStore"]
+    DB[("SafeCore Database<br/>[Container: MySQL]")]
+    ING -->|SensorSignal| SAS
+    WEB -->|HTTPS/JSON| RC
+    WEB -->|HTTPS/JSON| AN
+    MOB -->|HTTPS/JSON| RC
+    SAS --> CFG
+    SAS --> REPO
+    SAS --> CAN
+    CAN --> REPO
+    RC --> REPO
+    AN --> REPO
+    REPO -->|EF Core| DB
+```
 
 #### 4.2.5.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -2051,6 +2621,89 @@ The database design diagram represents the persistence structure of the Risk Det
 
 ---
 
+### 4.2.6. Bounded Context: Notification
+
+El **Notification Bounded Context** entrega los avisos a las personas correctas por el canal adecuado: alertas de emergencia, actualizaciones del estado de la respuesta, fallas del sistema, recordatorios de mantenimiento y resultados de simulacros. También modela el **escalamiento** de una emergencia confirmada por el usuario hacia los servicios de emergencia (bomberos, policía, ambulancia, defensa civil).
+
+#### 4.2.6.1. Domain Layer
+
+**Aggregates**
+
+1. **Notification**
+   - **Propósito**: Representa un mensaje dirigido a un destinatario por un canal.
+   - **Atributos**: `propertyId`, `recipient` (`Recipient`), `reason`, `source` (`SourceReference`), `content` (`NotificationContent`), `channel`, `status`, `attempts`, `testMode`, `sentAt`, `acknowledgedAt`, `failureReason`.
+   - **Métodos**: `markAsSent()`, `markAsDelivered()`, `markAsFailed(reason)`, `acknowledge()`, `canRetry()` (máximo 3 intentos), `requiresAcknowledgement()`.
+2. **EmergencyEscalation**
+   - **Propósito**: Coordina la escalada de una alerta confirmada hacia servicios externos.
+   - **Atributos**: `alertId`, `propertyId`, `riskType`, `severity`, `status`, `confirmedByUserId`, `confirmedAt`, `openedAt`, `serviceRequests`.
+   - **Métodos**: `registerUserConfirmation(userId)`, `notifyEmergencyService(type)`, `coordinateResponse()`, `close()`, `isConfirmed()`.
+3. **NotificationPreference**
+   - **Propósito**: Canales habilitados por usuario y token del dispositivo móvil.
+   - **Métodos**: `enableChannel`, `disableChannel`, `registerDeviceToken`, `allowsSmsFallback`.
+
+**Entities**: `EmergencyServiceRequest` (solicitud a un servicio de emergencia con código de referencia; `acknowledge`, `markAsCoordinated`).
+
+**Value Objects**: `PropertyId`, `Recipient`, `SourceReference`, `NotificationContent` (título, cuerpo e idioma), `NotificationReason`, `NotificationChannel` (`PUSH`, `SMS`, `EMAIL`), `DeliveryStatus` (`PENDING`, `SENT`, `DELIVERED`, `FAILED`, `ACKNOWLEDGED`), `EscalationStatus`, `EmergencyServiceType`, `ServiceRequestStatus`.
+
+**Domain Events**: `NotificationSent`, `AlertConfirmedByUser`, `EmergencyServicesNotified`, `ResponseCoordinated`.
+
+**Domain Services**: `ChannelSelectionPolicy` (`selectChannels(preference, reason)`): las alertas de emergencia usan todos los canales habilitados y SMS como respaldo.
+
+**Repositories (interfaces)**: `NotificationRepository`, `EmergencyEscalationRepository`, `NotificationPreferenceRepository`.
+
+#### 4.2.6.2. Interface Layer
+
+**NotificationsController** (`/api/Notifications`)
+
+| Verbo | Endpoint | Descripción |
+|---|---|---|
+| GET | `/api/Notifications` | Lista todas las notificaciones (administrador). |
+| GET | `/api/Notifications/mine` | Notificaciones del usuario autenticado (centro de notificaciones web y móvil). |
+| GET | `/api/Notifications/{id}` | Detalle de una notificación. |
+| POST | `/api/Notifications` | Crea una notificación manual o de prueba. |
+| PUT | `/api/Notifications/{id}` | Actualiza su estado (leída, reconocida). |
+| DELETE | `/api/Notifications/{id}` | Elimina una notificación. |
+
+**Resources**: `NotificationDto` (`recipientUserId`, `title`, `body`, `channel`, `status`, `createdAt`).
+
+#### 4.2.6.3. Application Layer
+
+**Command Services**: `NotificationCommandService` (`handle(SendNotificationCommand)`, `handle(AcknowledgeNotificationCommand)`, `handle(RetryFailedNotificationsCommand)`), `EmergencyEscalationCommandService` (`handle(ConfirmAlertCommand)`, `handle(NotifyEmergencyServiceCommand)`).
+
+**Query Services**: `NotificationQueryService` (`GetNotificationsByRecipientQuery`, `GetNotificationByIdQuery`).
+
+**Event Handlers**: `AlertGeneratedEventHandler` (crea notificaciones de emergencia), `EmergencyResponseCompletedEventHandler` (informa el resultado de la respuesta), `DeviceBatteryLowEventHandler` (recordatorio de mantenimiento).
+
+#### 4.2.6.4. Infrastructure Layer
+
+- **Persistencia**: `EfRepository<Notification>` sobre Entity Framework Core y MySQL.
+- **Proveedores de envío (Anti-Corruption Layer)**: `PushNotificationGateway` (Firebase Cloud Messaging) y `SmsNotificationGateway` (Twilio) traducen el modelo de dominio al formato de cada proveedor. En la versión actual las notificaciones se registran en estado *Pending* y se muestran en el centro de notificaciones de las aplicaciones; el envío por proveedor externo queda en el roadmap.
+
+#### 4.2.6.5. Bounded Context Software Architecture Component Level Diagrams
+
+```mermaid
+graph TD
+    WEB["Web Application<br/>[Container: Vue 3]"]
+    MOB["Mobile Application<br/>[Container: Flutter]"]
+    RISK["Risk Detection<br/>CriticalAlertNotifier"]
+    subgraph NT["Notification - Backend [Container: ASP.NET Core 9]"]
+        NC["NotificationsController<br/>[Component: ASP.NET Core Controller]"]
+        NCS["Notification Command / Query Services<br/>[Component: Application Service]"]
+        GW["Push / SMS Gateways<br/>[Component: Infrastructure - ACL]"]
+        REPO["EF Core Repositories<br/>[Component: Infrastructure]"]
+    end
+    FCM["Firebase Cloud Messaging / Twilio<br/>[External System]"]
+    DB[("SafeCore Database<br/>[Container: MySQL]")]
+    WEB -->|HTTPS/JSON| NC
+    MOB -->|GET /mine| NC
+    RISK -->|crea notificaciones| REPO
+    NC --> NCS
+    NCS --> REPO
+    NCS --> GW
+    GW -.->|HTTPS| FCM
+    REPO -->|EF Core| DB
+```
+
 #### 4.2.6.6. Bounded Context Software Architecture Code Level Diagrams
 
 ##### 4.2.6.6.1. Bounded Context Domain Layer Class Diagrams
@@ -2071,6 +2724,88 @@ The database design diagram represents the persistence structure of the Notifica
 
 ---
 
+### 4.2.7. Bounded Context: Monitoring & Configuration
+
+El **Monitoring & Configuration Bounded Context** concentra la configuración operativa del sistema (umbrales de riesgo, alertas críticas y notificación a responsables), su sincronización con los nodos, la ejecución de **simulacros** de los actuadores, el historial de eventos y los indicadores de salud del sistema que se muestran en el dashboard.
+
+#### 4.2.7.1. Domain Layer
+
+**Aggregates**
+
+1. **SystemConfiguration**
+   - **Propósito**: Configuración versionada de una propiedad.
+   - **Atributos**: `propertyId`, `thresholds` (`List<RiskThreshold>`), `version`, `syncStatus`, `lastSyncedAt`.
+   - **Métodos**: `updateThreshold(riskType, value)`, `getThreshold(riskType)`, `markAsSynchronized(at)`, `markSynchronizationFailed()`, `isSynchronized()`.
+   - **Reglas**: Cada cambio incrementa la versión; un umbral solo se acepta dentro de su rango permitido (`ThresholdRange`).
+2. **DrillSession**: Simulacro completo o prueba de un actuador; `start()`, `registerResult(result)`, `finish()`, `getSuccessRate()`, `hasFailures()`.
+3. **EventHistoryEntry**: Registro histórico de eventos por categoría; `isWithin(period)`.
+4. **DeviceStatusSnapshot**: Última foto del estado de un dispositivo; `update(...)`, `isOffline()`, `isBatteryLow()`.
+
+**Entities**: `RiskThreshold`, `DrillCheckResult`.
+
+**Value Objects**: `PropertyId`, `ThresholdValue`, `ThresholdRange`, `ConfigurationVersion`, `SourceReference`, `DateRange`, `SystemHealthIndicator` (porcentaje de dispositivos en línea, batería promedio, dispositivos con batería baja, eventos de los últimos 30 días y tasa de éxito de simulacros), `RiskType`, `SyncStatus`, `DrillType`, `DrillStatus`, `EventCategory`.
+
+**Domain Events**: `ConfigurationUpdated`, `DevicesReconfigured`, `DrillStarted`, `DrillCompleted`.
+
+**Domain Services**: `SystemHealthCalculator` (`calculate(snapshots, history, drills)`).
+
+**Repositories (interfaces)**: `SystemConfigurationRepository`, `DrillSessionRepository`, `EventHistoryEntryRepository`, `DeviceStatusSnapshotRepository`.
+
+#### 4.2.7.2. Interface Layer
+
+**SettingsController** (`/api/settings`)
+
+| Verbo | Endpoint | Descripción |
+|---|---|---|
+| GET | `/api/settings` | Configuración efectiva (alertas críticas, notificación a responsables, idioma, etc.). |
+| PUT | `/api/settings` | Actualiza la configuración general. |
+| GET | `/api/settings/thresholds` | Umbrales de seguridad vigentes. |
+| PUT | `/api/settings/thresholds` | Actualiza umbrales. En el Sprint 3 se retiró esta opción de la vista web de administración y quedó solo como operación técnica de la API. |
+
+**SystemConfigurationsController** (`/api/SystemConfigurations`): `GET`, `GET /{id}`, `POST`, `PUT /{id}`, `DELETE /{id}` para las configuraciones por propiedad.
+
+**Resources**: `EffectiveSettingsResponse`, `SystemSettingsDto`, `SafetyThresholdsDto`, `SystemConfigurationDto`.
+
+#### 4.2.7.3. Application Layer
+
+**Command Services**: `SystemConfigurationCommandService` (`handle(UpdateSettingsCommand)`, `handle(UpdateThresholdsCommand)`, `handle(MarkConfigurationSynchronizedCommand)`), `DrillCommandService` (`handle(StartDrillCommand)`, `handle(RegisterDrillResultCommand)`).
+
+**Query Services**: `SettingsQueryService` (`GetEffectiveSettingsQuery`, `GetThresholdsQuery`), `SystemHealthQueryService` (`GetSystemHealthQuery`).
+
+**Application Services de soporte**: **SafetyConfigurationStore**, que obtiene la configuración guardada o crea una a partir de los valores por defecto (`SafetyThresholds`) y es consumida por Risk Detection.
+
+**Event Handlers**: `ConfigurationUpdatedEventHandler` (actualiza las `DetectionRule` de Risk Detection), `AlertGeneratedEventHandler` (agrega la entrada al historial).
+
+#### 4.2.7.4. Infrastructure Layer
+
+- **Persistencia**: `EfRepository<SystemConfiguration>` y la entidad `SafetyConfiguration` en `SafeCoreDbContext` (Entity Framework Core sobre MySQL). La migración `MakeConfigurationSyncTimestampOptional` refleja que una configuración puede existir antes de su primera sincronización.
+- **Opciones de configuración**: `IOptions<SafetyThresholds>` carga los valores por defecto desde `appsettings.json` o variables de entorno.
+
+#### 4.2.7.5. Bounded Context Software Architecture Component Level Diagrams
+
+```mermaid
+graph TD
+    WEB["Web Application<br/>[Container: Vue 3]"]
+    subgraph MC["Monitoring & Configuration - Backend [Container: ASP.NET Core 9]"]
+        SC["SettingsController<br/>[Component: ASP.NET Core Controller]"]
+        SCC["SystemConfigurationsController<br/>[Component: ASP.NET Core Controller]"]
+        SVC["Configuration Command / Query Services<br/>[Component: Application Service]"]
+        STORE["SafetyConfigurationStore<br/>[Component: Application Service]"]
+        REPO["EF Core Repositories<br/>[Component: Infrastructure]"]
+    end
+    RISK["Risk Detection<br/>SafetyAssessmentService"]
+    DB[("SafeCore Database<br/>[Container: MySQL]")]
+    WEB -->|HTTPS/JSON| SC
+    WEB -->|HTTPS/JSON| SCC
+    SC --> SVC
+    SCC --> SVC
+    SVC --> STORE
+    RISK -->|lee umbrales| STORE
+    STORE --> REPO
+    SVC --> REPO
+    REPO -->|EF Core| DB
+```
+
 #### 4.2.7.6. Bounded Context Software Architecture Code Level Diagrams
 
 ##### 4.2.7.6.1. Bounded Context Domain Layer Class Diagrams
@@ -2090,22 +2825,23 @@ The database design diagram represents the persistence structure of the Monitori
 **Figura 4.2.7.6.2. Bounded Context Database Design Diagram - Monitoring and Configuration.**
 
 
+<div style="page-break-after: always;"></div>
 
-## Capítulo V: Solution UI/UX Design
+# Capítulo V: Solution UI/UX Design
 
-### 5.1. Style Guidelines
+## 5.1. Style Guidelines
 
-#### 5.1.1. General Style Guidelines
+### 5.1.1. General Style Guidelines
 
 Los lineamientos generales de estilo de SafeCore se establecen a partir de la identidad visual implementada en la Landing Page y buscan mantener una experiencia consistente entre los diferentes componentes de la solución. Estos lineamientos consideran branding, iconografía, tipografía, colores, espaciado, tono de comunicación y dimensiones de los componentes.
 
-##### Branding
+#### Branding
 
 SafeCore utiliza una identidad visual orientada a comunicar seguridad, tecnología y capacidad de respuesta. La identidad gráfica se mantiene consistente mediante el uso del logotipo SafeCore, la paleta cromática de azules y grises, la tipografía Segoe UI y los elementos visuales empleados en la Landing Page.
 
 El branding debe conservarse de manera uniforme en la Landing Page, aplicaciones web, aplicación móvil e interfaces locales que formen parte de la solución. El logotipo debe mantener márgenes de protección suficientes y no debe alterarse en color, proporción o forma.
 
-##### Iconografía
+#### Iconografía
 
 La iconografía utilizada en SafeCore debe ser simple, reconocible y coherente con las funcionalidades de la solución. Se utiliza Material Design Icons como referencia para mantener consistencia visual.
 
@@ -2124,7 +2860,7 @@ Los íconos se emplean principalmente para representar funcionalidades relaciona
 
 Los íconos deben mantener un estilo visual consistente (líneas uniformes, peso visual similar) y complementar el contenido textual de la interfaz. En situaciones de emergencia, los íconos deben reforzar el mensaje textual, no reemplazarlo.
 
-##### Typography
+#### Typography
 
 La Landing Page utiliza una tipografía moderno y de fácil lectura, manteniendo una jerarquía visual clara entre títulos, subtítulos, textos descriptivos y elementos interactivos.
 
@@ -2148,7 +2884,7 @@ Monospace: 'Courier New', 'Consolas', monospace (para códigos e IDs)
 
 La tipografía debe mantenerse consistente en las diferentes interfaces de SafeCore. Se recomienda usar unidades `rem` en lugar de píxeles para mejorar la escalabilidad en diferentes dispositivos.
 
-##### Colors
+#### Colors
 
 La paleta de colores de SafeCore se basa en los colores utilizados en la Landing Page y tiene como objetivo transmitir seguridad, tecnología y confianza.
 
@@ -2179,7 +2915,7 @@ La paleta de colores de SafeCore se basa en los colores utilizados en la Landing
 
 Los colores deben utilizarse de forma consistente para diferenciar elementos principales, información secundaria, acciones y estados de alerta. El tema oscuro debe proporcionar el mismo nivel de funcionalidad que el modo claro, adaptando automáticamente los colores.
 
-##### Spacing
+#### Spacing
 
 La interfaz de SafeCore mantiene una distribución ordenada de los elementos mediante espacios consistentes entre secciones, componentes y elementos interactivos. Se utiliza un sistema de espaciado de 8px como base.
 
@@ -2204,7 +2940,7 @@ La interfaz de SafeCore mantiene una distribución ordenada de los elementos med
 - Evitar la saturación de información dentro de una misma sección.
 - En dispositivos móviles, reducir espaciado lateral a 16px para optimizar uso de pantalla.
 
-##### Communication Tone
+#### Communication Tone
 
 El tono de comunicación de SafeCore debe ser claro, directo y profesional, debido a que la solución está orientada a situaciones relacionadas con seguridad y atención de emergencias.
 
@@ -2225,7 +2961,7 @@ Ejemplos:
 - En lugar de: "Error en la comunicación del dispositivo IoT"
 - Usar: "Dispositivo sin conexión"
 
-##### Dimension Guidelines
+#### Dimension Guidelines
 
 Las dimensiones de los componentes deben permitir una interacción sencilla tanto en dispositivos móviles como en interfaces web.
 
@@ -2281,16 +3017,15 @@ SafeCore implementa un modo oscuro (toggle en navegación) que debe mantenerse c
 - Textos: oscuros → claros
 - Bordes y sombras: aumentar contraste
 - Imágenes: mantener legibilidad (opcional: aplicar filtro `brightness(0.9)`)
-## Guía de estilos de SafeCore
+#### Guía de estilos de SafeCore
 
 ![Guía de estilos de SafeCore](assets/Chapter-5/Guía_de_estilos.png)
 
-#### 5.1.2. Web, Mobile and IoT Style Guidelines
+### 5.1.2. Web, Mobile and IoT Style Guidelines
 Los lineamientos de estilo varían según el dispositivo y contexto de uso. SafeCore debe mantener consistencia visual mientras se adapta a las limitaciones y oportunidades de cada plataforma.
 
-### 5.2. Information Architecture 
 
-##### Web Style Guidelines
+#### Web Style Guidelines
 
 El diseño web de SafeCore está orientado a **pantallas de escritorio y tablets grandes** (≥768px). El objetivo es proporcionar una experiencia clara y eficiente para administradores y usuarios que requieran acceso a funcionalidades completas.
 
@@ -2331,7 +3066,7 @@ El diseño web de SafeCore está orientado a **pantallas de escritorio y tablets
 - Line-height: 1.6 para body text.
 - Line-height: 1.4 para encabezados.
 
-##### Mobile Style Guidelines
+#### Mobile Style Guidelines
 
 El diseño móvil de SafeCore está orientado a **smartphones** (≤767px) y requiere optimización para interacción táctil y legibilidad en pantallas pequeñas.
 
@@ -2394,7 +3129,7 @@ El diseño móvil de SafeCore está orientado a **smartphones** (≤767px) y req
 - Mantener el mismo comportamiento que la versión web mediante un toggle en navbar o settings.
 - Los colores deben cumplir WCAG AA incluso en pantallas OLED.
 
-##### IoT Local Display Style Guidelines
+#### IoT Local Display Style Guidelines
 
 El dispositivo IoT local utiliza como referencia una **pantalla de 7" HDMI con resolución 1024×600**. Los siguientes lineamientos corresponden a **requerimientos de diseño para la implementación de la interfaz IoT**, orientados a mostrar información del sistema y estados de los sensores de manera rápida y clara.
 
@@ -2452,7 +3187,7 @@ El dispositivo IoT local utiliza como referencia una **pantalla de 7" HDMI con r
 - Delimitar claramente los botones.
 - La información crítica debe comunicarse mediante **color y texto**, nunca únicamente mediante color.
 
-##### Resumen de diferencias por dispositivo
+#### Resumen de diferencias por dispositivo
 
 | Aspecto | Web | Mobile | IoT |
 |---|---|---|---|
@@ -2473,10 +3208,14 @@ Esta diferenciación por dispositivo permite que SafeCore funcione de manera óp
 
 **Figura 5.1.2. Web, Mobile and IoT Style Guidelines de SafeCore.**
 
-#### 5.2.1. Organization Systems
+## 5.2. Information Architecture
+
+En esta sección se plantean las decisiones que dirigen la organización del contenido en la Landing Page y en las aplicaciones web y móvil de SafeCore, para que visitantes y usuarios encuentren sin esfuerzo lo que necesitan, en especial durante una emergencia.
+
+### 5.2.1. Organization Systems
 La arquitectura de información de **SafeCore** define cómo se estructura, organiza y presenta la información en las diferentes interfaces de la solución. El objetivo es facilitar que los usuarios encuentren información relevante y ejecuten acciones de manera rápida e intuitiva.
 
-##### Modelo Hub-and-Spoke
+#### Modelo Hub-and-Spoke
 
 SafeCore propone un modelo de organización **Hub-and-Spoke**, donde el **Dashboard** funciona como punto central (*hub*) desde el cual los usuarios pueden acceder a las principales áreas funcionales de la solución (*spokes*).
 
@@ -2511,7 +3250,7 @@ El Dashboard constituye el punto central de acceso después del inicio de sesió
    - Protocolos de emergencia.
    - Preferencias.
 
-##### Flujo de organización
+#### Flujo de organización
 
 ```text
 Dashboard
@@ -2537,7 +3276,7 @@ Dashboard
     └── Preferences
 ```
 
-##### Categorización de contenido
+#### Categorización de contenido
 
 La información se organiza según su función dentro de la solución:
 
@@ -2548,7 +3287,7 @@ La información se organiza según su función dentro de la solución:
 | **Administrativa** | Usuarios, roles, permisos y configuración |
 | **Analítica** | Reportes, estadísticas y tendencias |
 
-##### Jerarquía de información
+#### Jerarquía de información
 
 La interfaz prioriza la información según su nivel de importancia para el usuario.
 
@@ -2577,7 +3316,7 @@ La interfaz prioriza la información según su nivel de importancia para el usua
 - Información de soporte.
 - Documentación.
 
-##### Organización según plataforma
+#### Organización según plataforma
 
 La organización de la información se adapta a las características de cada plataforma.
 
@@ -2609,7 +3348,7 @@ La interfaz local presenta una organización simplificada y orientada al monitor
 Esta organización permite mantener una estructura consistente entre **Web, Mobile e IoT**, adaptando la cantidad y jerarquía de información al contexto de uso de cada plataforma.
 
 
-#### 5.2.2. Labeling Systems
+### 5.2.2. Labeling Systems
 El sistema de etiquetado de SafeCore define cómo se nombran y presentan los elementos, estados y acciones en las interfaces. El objetivo es utilizar un lenguaje **claro, consistente y orientado al usuario**, evitando términos técnicos innecesarios.
 #### Convenciones de nomenclatura
  
@@ -2761,10 +3500,10 @@ El objetivo es que el mensaje permita comprender el problema sin requerir conoci
 
 
 
-#### 5.2.3. SEO Tags and Meta Tags
+### 5.2.3. SEO Tags and Meta Tags
 
 SafeCore utiliza tags SEO y meta tags para mejorar la visibilidad en motores de búsqueda y facilitar el compartir en redes sociales. Estos tags se aplican a la Landing Page y páginas públicas.
-##### Meta tags principales
+#### Meta tags principales
  
 **Landing Page (implementados):**
  
@@ -2806,7 +3545,7 @@ SafeCore utiliza tags SEO y meta tags para mejorar la visibilidad en motores de 
 <meta name="robots" content="noindex, nofollow">
 ```
  
-##### Estructura de URLs propuesta
+#### Estructura de URLs propuesta
  
 **Landing Page (implementada):**
  
@@ -2829,7 +3568,7 @@ https://primecoregroup.github.io/Landing_SafeCore/
  
 Las URLs del dashboard deben incluir la directiva `noindex` porque serán páginas protegidas que requieren autenticación.
  
-##### Canonical tags
+#### Canonical tags
  
 Los canonical tags indican la versión preferida de una página cuando existen múltiples URLs que muestran contenido similar.
  
@@ -2846,7 +3585,7 @@ Una URL con parámetros de rastreo, como la siguiente, debe mantener como refere
 https://primecoregroup.github.io/Landing_SafeCore/?utm_source=social
 ```
  
-##### Title tags
+#### Title tags
  
 Los title tags deben ser descriptivos, concisos y contener palabras clave relevantes.
  
@@ -2860,7 +3599,7 @@ Los title tags deben ser descriptivos, concisos y contener palabras clave releva
  
 Los title tags deben estar entre 50-60 caracteres para mostrar completamente en resultados de búsqueda.
  
-##### Meta descriptions
+#### Meta descriptions
  
 Las meta descriptions deben resumir el contenido de la página de manera clara y breve.
  
@@ -2872,7 +3611,7 @@ Las meta descriptions deben resumir el contenido de la página de manera clara y
  
 Las meta descriptions deben estar entre 150-160 caracteres para mostrar completamente en resultados de búsqueda.
  
-##### Robots directives
+#### Robots directives
  
 El archivo `robots.txt` debe controlar qué páginas los buscadores pueden rastrear:
  
@@ -2889,7 +3628,7 @@ Disallow: /*?*filter=
 Sitemap: /sitemap.xml
 ```
  
-##### Structured Data (Schema.org)
+#### Structured Data (Schema.org)
  
 SafeCore debe utilizar structured data para mejorar la presentación en resultados de búsqueda:
  
@@ -2925,10 +3664,10 @@ SafeCore debe utilizar structured data para mejorar la presentación en resultad
 </script>
 ```
 
-#### 5.2.4. Searching Systems
+### 5.2.4. Searching Systems
 SafeCore propone sistemas de búsqueda diferenciados para permitir que los usuarios encuentren información crítica de forma rápida y eficiente. Los sistemas de búsqueda varían según la plataforma y el contexto de uso.
  
-##### Búsqueda en el Dashboard
+#### Búsqueda en el Dashboard
  
 El Dashboard de SafeCore propone un sistema de búsqueda de texto libre y filtros especializados para cada sección.
  
@@ -2968,7 +3707,7 @@ El Dashboard de SafeCore propone un sistema de búsqueda de texto libre y filtro
  
 - **Búsqueda de texto:** Buscar por nombre de protocolo o configuración.
 - **Filtros disponibles:** Por tipo de configuración (general, seguridad, notificaciones)
-##### Búsqueda en la Landing Page
+#### Búsqueda en la Landing Page
  
 La Landing Page propone mecanismos de búsqueda y navegación simples para usuarios que no están autenticados.
  
@@ -2977,7 +3716,7 @@ La Landing Page propone mecanismos de búsqueda y navegación simples para usuar
 - Campo de búsqueda en la barra de navegación (Ctrl+K en web).
 - Búsqueda en secciones: Características, Documentación, Blog (si aplica).
 - Sugerencias de autocompletado basadas en términos comunes relacionados con SafeCore.
-##### Búsqueda avanzada (propuesta para implementación)
+#### Búsqueda avanzada (propuesta para implementación)
  
 **Operadores de búsqueda (Dashboard):**
  
@@ -2992,7 +3731,7 @@ La búsqueda avanzada debe permitir operadores para refinar resultados:
 | `type:` | `type:SEISMIC` | Eventos de tipo específico |
 | `status:` | `status:ACTIVE` | Alertas con estado específico |
  
-##### Autocomplete y sugerencias
+#### Autocomplete y sugerencias
  
 **En el Dashboard:**
  
@@ -3008,7 +3747,7 @@ La búsqueda avanzada debe permitir operadores para refinar resultados:
   - "Cómo funciona la detección de sismos"
   - "Preguntas frecuentes"
   - "Contacto y soporte"
-##### Accesibilidad en búsqueda
+#### Accesibilidad en búsqueda
  
 **Criterios de accesibilidad:**
  
@@ -3027,7 +3766,7 @@ La búsqueda avanzada debe permitir operadores para refinar resultados:
 >
 ```
  
-##### Resultados de búsqueda
+#### Resultados de búsqueda
  
 **Estructura de presentación:**
  
@@ -3046,7 +3785,7 @@ Prueba:
 - Consultar la sección de Ayuda
 ```
  
-##### Búsqueda móvil
+#### Búsqueda móvil
  
 **En dispositivos móviles (≤767px):**
  
@@ -3054,7 +3793,7 @@ Prueba:
 - Teclado numérico o de texto según el contexto de búsqueda.
 - Sugerencias mostradas en popup deslizable desde la parte inferior.
 - Sin operadores avanzados; búsqueda simple de texto.
-##### Búsqueda en IoT
+#### Búsqueda en IoT
  
 **En pantallas IoT (1024×600):**
  
@@ -3062,12 +3801,12 @@ Prueba:
 - Información de estado y alertas presentada sin necesidad de buscar.
 - Acceso rápido a acciones críticas sin intermediarios de búsqueda.
 
-#### 5.2.5. Navigation Systems
+### 5.2.5. Navigation Systems
 
  
 SafeCore propone sistemas de navegación diferenciados para facilitar la orientación de usuarios en la Landing Page, el Dashboard y dispositivos IoT. La navegación está diseñada para ser intuitiva, accesible y eficiente en cada contexto de uso.
  
-##### Navegación en el Dashboard
+#### Navegación en el Dashboard
  
 El Dashboard propone una estructura de navegación jerárquica que permite acceder a las cinco secciones principales: Locations, Alerts, Analytics, Users y Settings.
  
@@ -3097,7 +3836,7 @@ El Dashboard propone una estructura de navegación jerárquica que permite acced
   - Swipe desde la izquierda para abrir
   - Cierre al seleccionar una opción
   - Full-width en mobile (máximo 80% del ancho)
-##### Navegación en la Landing Page
+#### Navegación en la Landing Page
  
 La Landing Page propone una estructura de navegación lineal y clara para usuarios no autenticados.
  
@@ -3118,7 +3857,7 @@ La Landing Page propone una estructura de navegación lineal y clara para usuari
   - Botones "Siguiente" y "Anterior" en secciones largas
   - Tabla de contenidos (si hay mucho contenido)
   - Enlaces internos al mismo nivel (secciones relacionadas)
-##### Breadcrumbs
+#### Breadcrumbs
  
 Los breadcrumbs proporcionan contexto de ubicación en la jerarquía de navegación.
  
@@ -3132,7 +3871,7 @@ Los breadcrumbs proporcionan contexto de ubicación en la jerarquía de navegaci
 **En la Landing Page:**
  
 - No son necesarios; usar en secciones profundas si aplica
-##### Tablas y pestañas
+#### Tablas y pestañas
  
 **Pestañas (Tabs):**
  
@@ -3146,7 +3885,7 @@ Los breadcrumbs proporcionan contexto de ubicación en la jerarquía de navegaci
 - Filas clickeables para acceder a detalles
 - Paginación de 20-50 filas por página
 - Ordenamiento por columnas
-##### Modales y Drawers
+#### Modales y Drawers
  
 **Modales:**
  
@@ -3160,7 +3899,7 @@ Los breadcrumbs proporcionan contexto de ubicación en la jerarquía de navegaci
 - Utilizado en Mobile para navegación adicional
 - Contenido: Menú secundario, filtros, opciones
 - Cierre: Botón X, click fuera del drawer, tecla Escape
-##### Navegación por teclado
+#### Navegación por teclado
  
 **Criterios de accesibilidad:**
  
@@ -3175,7 +3914,7 @@ Los breadcrumbs proporcionan contexto de ubicación en la jerarquía de navegaci
 - Indicador visual de enfoque en todos los elementos interactivos
 - Orden lógico de Tab (izquierda a derecha, arriba a abajo)
 - Skip links en el Dashboard para saltar al contenido principal
-##### Navegación en Mobile
+#### Navegación en Mobile
  
 **Gestos:**
  
@@ -3189,7 +3928,7 @@ Los breadcrumbs proporcionan contexto de ubicación en la jerarquía de navegaci
 - Accesible con el dedo pulgar
 - Máximo 4-5 opciones
 - Alternancia rápida entre secciones
-##### Navegación en IoT
+#### Navegación en IoT
  
 **En pantallas IoT (1024×600):**
  
@@ -3198,7 +3937,7 @@ Los breadcrumbs proporcionan contexto de ubicación en la jerarquía de navegaci
 - Navegación mediante botones directos (no menu)
 - Auto-navegación en caso de alerta crítica
 - Sin breadcrumbs; navegación lineal simple
-##### Indicadores visuales de navegación
+#### Indicadores visuales de navegación
  
 **Componentes visuales:**
  
@@ -3218,18 +3957,18 @@ Los breadcrumbs proporcionan contexto de ubicación en la jerarquía de navegaci
   </a>
 </nav>
 ```
-### 5.3. Landing Page UI Design
+## 5.3. Landing Page UI Design
 
 En esta sección el equipo elabora la propuesta de UI para el Landing Page. La sección
 inicia con una introducción en la que mostramos como nuestras decisiones de arquitectura y diseño dieron como resultado nuestra visión de la página principal. 
 
-#### 5.3.1. Landing Page Wireframe
+### 5.3.1. Landing Page Wireframe
 
-##### Landing Page Wireframe - Desktop
+#### Landing Page Wireframe - Desktop
 
 ![Landing Page Wireframe - Desktop](assets/Chapter-5/Landingpage_Desktop.png)
 
-##### Landing Page Wireframe - Mobile
+#### Landing Page Wireframe - Mobile
 
 ![Landing Page Wireframe - Mobile](assets/Chapter-5/Landingpage_Mobile1.png)
 
@@ -3237,15 +3976,15 @@ inicia con una introducción en la que mostramos como nuestras decisiones de arq
 
 ![Landing Page Wireframe - Mobile](assets/Chapter-5/Landingpage_Mobile3.png)
 
-#### 5.3.2. Landing Page Mock-up
+### 5.3.2. Landing Page Mock-up
 
-##### Landing Page Mock up - Desktop
+#### Landing Page Mock up - Desktop
 
 ![Landing Page Mock up - Desktop](assets/Chapter-5/Landingmockup_Desktop1.png)
 
 ![Landing Page Mock up - Desktop](assets/Chapter-5/Landingmockup_Desktop2.png)
 
-##### Landing Page Mock up - Tablet
+#### Landing Page Mock up - Tablet
 
 ![Landing Page Mock up - Tablet](assets/Chapter-5/Landingmockup_Tablet1.png)
 
@@ -3253,7 +3992,7 @@ inicia con una introducción en la que mostramos como nuestras decisiones de arq
 
 ![Landing Page Mock up - Tablet](assets/Chapter-5/Landingmockup_Tablet3.png)
 
-##### Landing Page Mock up - Mobile
+#### Landing Page Mock up - Mobile
 
 ![Landing Page Mock up - Mobile](assets/Chapter-5/Landingmockup_Mobile1.png)
 
@@ -3261,77 +4000,77 @@ inicia con una introducción en la que mostramos como nuestras decisiones de arq
 
 ![Landing Page Mock up - Mobile](assets/Chapter-5/Landingmockup_Mobile3.png)
 
-### 5.4. Applications UX/UI Design
+## 5.4. Applications UX/UI Design
 
 En esta sección se incluyen las secciones internas donde se presentan y explican las propuestas
 visuales y de interacción para las aplicaciones que constituyen la experiencia de
 usuario con el producto.
 
-#### 5.4.1. Applications Wireframes
+### 5.4.1. Applications Wireframes
 
-##### Login - Desktop
+#### Login - Desktop
 
 ![Login - Desktop](assets/Chapter-5/Login_DesktopV2.png)
 
-##### Dashboard - Desktop
+#### Dashboard - Desktop
 
 ![Dashboard - Desktop](assets/Chapter-5/Dashboard_DesktopV2.png)
 
-##### Ubicaciones - Desktop
+#### Ubicaciones - Desktop
 
 ![Ubicaciones - Desktop](assets/Chapter-5/Ubicaciones_DesktopV2.png)
 
-##### Alertas - Desktop
+#### Alertas - Desktop
 
 ![Alertas - Desktop](assets/Chapter-5/Alertas_DesktopV2.png)
 
-##### Alertas detalladas - Desktop
+#### Alertas detalladas - Desktop
 
 ![Alertasdetalladas - Desktop](assets/Chapter-5/Alertasdetalladas_Desktop.png)
 
-##### Analitica - Desktop
+#### Analitica - Desktop
 
 ![Analitica - Desktop](assets/Chapter-5/Analitica_DesktopV2.png)
 
-##### Usuarios - Desktop
+#### Usuarios - Desktop
 
 ![Usuarios - Desktop](assets/Chapter-5/Usuarios_DesktopV2.png)
 
-##### Configuracion - Desktop
+#### Configuracion - Desktop
 
 ![Configuracion - Desktop](assets/Chapter-5/Configuracion_DesktopV2.png)
 
-##### Login - Mobile
+#### Login - Mobile
 
 ![Login - Mobile](assets/Chapter-5/Login_Mobile.png)
 
-##### Dashboard - Mobile
+#### Dashboard - Mobile
 
 ![Dashboard - Mobile](assets/Chapter-5/Dashboard_Mobile.png)
 
-##### Ubicaciones - Mobile
+#### Ubicaciones - Mobile
 
 ![Ubicaciones - Mobile](assets/Chapter-5/Ubicaciones_Mobile.png)
 
-##### Alertas - Mobile
+#### Alertas - Mobile
 
 ![Alertas - Mobile](assets/Chapter-5/Alertas_Mobile.png)
 
-##### Analitica - Mobile
+#### Analitica - Mobile
 
 ![Analitica - Mobile](assets/Chapter-5/Analitica_Mobile.png)
 
-##### Usuarios - Mobile
+#### Usuarios - Mobile
 
 ![Usuarios - Mobile](assets/Chapter-5/Usuarios_Mobile.png)
 
-##### Configuracion - Mobile
+#### Configuracion - Mobile
 
 ![Configuracion - Mobile](assets/Chapter-5/Configuracion_Mobile.png)
 
-#### 5.4.2. Applications Wireflow Diagrams
+### 5.4.2. Applications Wireflow Diagrams
 
-##### Wireflow 1 - Ubicaciones
+#### Wireflow 1 - Ubicaciones
 
 ![Wireflow 1 - Ubicaciones](assets/Chapter-5/Wireflow1_1.png)
 
@@ -3339,7 +4078,7 @@ usuario con el producto.
 
 ![Wireflow 1 - Ubicaciones](assets/Chapter-5/Wireflow1_3.png)
 
-##### Wireflow 2 - Alertas
+#### Wireflow 2 - Alertas
 
 ![Wireflow 2 - Alertas](assets/Chapter-5/Wireflow2_1.png)
 
@@ -3347,87 +4086,87 @@ usuario con el producto.
 
 ![Wireflow 2 - Alertas](assets/Chapter-5/Wireflow2_3.png)
 
-##### Wireflow 3 - Analitica
+#### Wireflow 3 - Analitica
 
 ![Wireflow 3 - Analitica](assets/Chapter-5/Wireflow3_1.png)
 
 ![Wireflow 3 - Analitica](assets/Chapter-5/Wireflow3_2.png)
 
-#### 5.4.3. Applications Mock-ups
+### 5.4.3. Applications Mock-ups
 
 En esta sección se presentan los mock-ups de la aplicación de SafeCore, los cuales ilustran la interfaz de usuario propuesta para la gestión y monitoreo de emergencias. Estos diseños permiten visualizar cómo los usuarios interactuarán con el sistema, facilitando la comprensión de los flujos principales.
 
-##### Login - Desktop
+#### Login - Desktop
 
 ![Login - Desktop](assets/Chapter-5/Login_Desktop_Mock.png)
 
-##### Ubicaciones - Desktop
+#### Ubicaciones - Desktop
 
 ![Ubicaciones - Desktop](assets/Chapter-5/Ubicaciones_Desktop_Mock.png)
 
-##### Analítica - Desktop
+#### Analítica - Desktop
 
 ![Analitica - Desktop](assets/Chapter-5/Analítica_Desktop_Mock.png)
 
-##### Configuración - Desktop
+#### Configuración - Desktop
 
 ![Configuración - Desktop](assets/Chapter-5/Configuración_Desktop_Mock.png)
 
-##### Detalles de alerta - Desktop
+#### Detalles de alerta - Desktop
 
 ![DetallesDeAlerta - Desktop](assets/Chapter-5/Detalles_de_alerta_Desktop_Mock.png)
 
-##### Resolver alerta - Desktop
+#### Resolver alerta - Desktop
 
 ![ResolverAlerta - Desktop](assets/Chapter-5/Resolver_alerta_Desktop_Mock.png)
 
-##### Login - Mobile
+#### Login - Mobile
 
 ![Login - Mobile](assets/Chapter-5/Login_Mobile_Mock.png)
 
-##### Ubicaciones - Mobile
+#### Ubicaciones - Mobile
 
 ![Ubicaciones - Mobile](assets/Chapter-5/Ubicaciones_Mobile_Mock.png)
 
-##### Analítica - Mobile
+#### Analítica - Mobile
 
 ![Analitica - Mobile](assets/Chapter-5/Analítica_Mobile_Mock.png)
 
-##### Configuración - Mobile
+#### Configuración - Mobile
 
 ![Configuración - Mobile](assets/Chapter-5/Configuración_Mobile_Mock.png)
 
-#### 5.4.4. Applications User Flow Diagrams
+### 5.4.4. Applications User Flow Diagrams
 
 En esta sección se presentan los diagramas de flujo de usuario (User Flow Diagrams) de la aplicación de SafeCore
 
-### User Flow 1 - Monitorear el sistema
+#### User Flow 1 - Monitorear el sistema
 
 ![Monitorear el sistema](assets/Chapter-5/User_Flow_1_Monitorear_el_sistema.png)
 
-### User Flow 2 - Atender una alerta
+#### User Flow 2 - Atender una alerta
 
 ![Atender una alerta](assets/Chapter-5/User_Flow_2_Atender_una_alerta.png)
 
-### User Flow 3 - Consultar analítica
+#### User Flow 3 - Consultar analítica
 
-![Consultar analítica](assets/Chapter-5/User_Flow_3_Consultar_analític.png)
+![Consultar analítica](assets/Chapter-5/User_Flow_3_Consultar_analítica.png)
 
-### User Flow 4 - Registrar y consultar sensor
+#### User Flow 4 - Registrar y consultar sensor
 
 ![Registrar y consultar sensor](assets/Chapter-5/User_Flow_4_Registrar_y_consultar_sensor.png)
 
-### User Flow 5 - Consultar sensor
+#### User Flow 5 - Consultar sensor
 
 ![Consultar sensor](assets/Chapter-5/User_Flow_5_Consultar_sensor.png)
 
-### User Flow 6 - Editar sensor
+#### User Flow 6 - Editar sensor
 
 ![Editar sensor](assets/Chapter-5/User_Flow_6_Editar_sensor.png)
 
-### 5.5. Applications Prototyping
+## 5.5. Applications Prototyping
 
-## Web Applications Prototyping
+### Web Applications Prototyping
 
 ![Prototyping_1](assets/Chapter-5/Web_Prototyping_1.png)
 
@@ -3436,17 +4175,17 @@ En esta sección se presentan los diagramas de flujo de usuario (User Flow Diagr
 ![Prototyping_3](assets/Chapter-5/Web_Prototyping_3.png)
 
 
-### 5.6. IoT Device Design
+## 5.6. IoT Device Design
 <img width="882" height="580" alt="Image" src="https://github.com/user-attachments/assets/f2b6222f-dac0-4a2a-9fa3-98ef9256e16c" />
 Link del Wokwi: https://wokwi.com/projects/477339954756526081
 
-## Capítulo VI: Product Implementation, Validation & Deployment
+# Capítulo VI: Product Implementation, Validation & Deployment
 
-### 6.1. Software Configuration Management
+## 6.1. Software Configuration Management
 
 El objetivo de esta sección es asegurar que todos los miembros del equipo de PrimeCore Group utilicen las mismas herramientas, convenciones y procesos para desarrollar código, realizar pruebas, desplegar versiones y documentar el software del producto SafeCore.
 
-#### 6.1.1. Software Development Environment Configuration
+### 6.1.1. Software Development Environment Configuration
 
 | Categoría | Herramienta / Producto | Propósito en el proyecto | Tipo | Ruta / Enlace de referencia |
 | --------- | ---------------------- | ------------------------ | ---- | --------------------------- |
@@ -3463,7 +4202,7 @@ El objetivo de esta sección es asegurar que todos los miembros del equipo de Pr
 | Containerization | Docker | Empaquetado del backend en una imagen para su despliegue. | Local | https://www.docker.com/ |
 | Software Deployment | GitHub Pages, Vercel y Render | Publicación de la landing, la aplicación web y el backend, respectivamente. | SaaS | https://vercel.com/ |
 
-#### 6.1.2. Source Code Management
+### 6.1.2. Source Code Management
 
 Para garantizar la eficiencia y evitar conflictos en el desarrollo de las soluciones, los proyectos de SafeCore se gestionan en una organización de GitHub. Dentro de esta organización se encuentran los repositorios correspondientes a cada componente del proyecto.
 
@@ -3501,7 +4240,7 @@ Cada cambio se registra con un mensaje con el formato `tipo: descripción`, lo q
 
 Las versiones del software siguen el formato `MAJOR.MINOR.PATCH`: se incrementa `MAJOR` ante cambios incompatibles, `MINOR` al agregar funcionalidades compatibles y `PATCH` al corregir errores. La aplicación web inicia en la versión `0.0.1`.
 
-#### 6.1.3. Source Code Style Guide & Conventions
+### 6.1.3. Source Code Style Guide & Conventions
 
 Se detallan las convenciones de codificación y nomenclatura que el equipo adopta para los lenguajes, frameworks y herramientas utilizadas en la solución SafeCore. Los nombres propios del dominio (por ejemplo `sensores`, `alertas` o `usuarios`) se escriben en español en la aplicación web, mientras que los nombres técnicos se mantienen en inglés, con el objetivo de mantener consistencia y legibilidad en el código desarrollado por todos los integrantes.
 
@@ -3597,7 +4336,7 @@ Ejemplo:
 </article>
 ```
 
-#### 6.1.4. Software Deployment Configuration
+### 6.1.4. Software Deployment Configuration
 
 Se utilizan plataformas de despliegue continuo conectadas a los repositorios de GitHub, de modo que cada cambio confirmado en la rama `main` publica automáticamente la nueva versión del producto.
 
@@ -3624,13 +4363,13 @@ El backend expone los endpoints REST bajo el prefijo `/api/*` y publica la docum
 - Repositorio: https://github.com/PrimeCoreGroup/backend-SafeCore
 - Swagger UI: https://backend-safecore.onrender.com/swagger/index.html
 
-### 6.2. Landing Page, Services & Applications Implementation
+## 6.2. Landing Page, Services & Applications Implementation
 
-#### 6.2.1. Sprint 1
+### 6.2.1. Sprint 1
 
 Durante el primer sprint, el equipo organizó sesiones de coordinación para identificar las fortalezas de cada integrante y distribuir las tareas de implementación. Como resultado, se desarrolló la primera versión de los tres productos digitales de SafeCore: la Landing Page, la Aplicación Web de administración y los Backend Services. El alcance del sprint se limitó a las funcionalidades que cuentan con soporte en el backend disponible, de modo que el trabajo pueda integrarse de punta a punta; las pantallas que aún no tienen endpoints se construyeron con datos simulados y se integrarán en los siguientes sprints.
 
-##### 6.2.1.1. Sprint Planning 1
+#### 6.2.1.1. Sprint Planning 1
 
 El objetivo del sprint planning fue construir un plan resoluble en el tiempo que dura el sprint. Para ello se fomentó la colaboración del equipo, de modo que todos conocieran y entendieran los objetivos y las prioridades, y se seleccionaron del Product Backlog las historias de usuario que cuentan con soporte en el backend.
 
@@ -3650,7 +4389,7 @@ El objetivo del sprint planning fue construir un plan resoluble en el tiempo que
 | Sprint n Velocity | 23 |
 | Sum of Story Points | 23 |
 
-##### 6.2.1.2. Aspect Leaders and Collaborators
+#### 6.2.1.2. Aspect Leaders and Collaborators
 
 | Aspecto | Líder | Colaboradores |
 | ------- | ----- | ------------- |
@@ -3660,9 +4399,16 @@ El objetivo del sprint planning fue construir un plan resoluble en el tiempo que
 | Despliegue (Deployment) | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino |
 | Documentación del informe | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino |
 
-##### 6.2.1.3. Sprint Backlog 1
+#### 6.2.1.3. Sprint Backlog 1
 
 Durante este sprint se desarrollaron las funcionalidades principales asociadas a la Landing Page, la Aplicación Web y el Backend de SafeCore. Solo se incluyeron las historias de usuario que cuentan con respaldo en el backend; el resto del Product Backlog (autenticación, perfiles de inmueble, umbrales, funcionamiento Edge y simulacros) queda para los siguientes sprints.
+
+
+URL pública del tablero: [COMPLETAR]
+
+![sprint1-tablero](assets/TFimg/sprint1-tablero.png)
+
+**Tablero del Sprint 1 con las tareas T01 a T09 y su estado.**
 
 | User Story Id | User Story Title | Task Id | Task Title | Estimation (Hours) | Assigned To | Status |
 | ------------- | ---------------- | ------- | ---------- | ------------------ | ----------- | ------ |
@@ -3676,7 +4422,7 @@ Durante este sprint se desarrollaron las funcionalidades principales asociadas a
 | US18 | API de eventos de emergencia | T08 | Implementar los endpoints CRUD de EmergencyResponses en el Backend | 4 | Tasayco Osorio, Raúl Hiroshi | Done |
 | US9 | Dashboard de monitoreo | T09 | Implementar el Panel principal de la Aplicación Web (estado general, alertas activas, dispositivos, actividad reciente y estado por ubicación) | 6 | Inga Hernandez, Ayrton Damian | Done |
 
-##### 6.2.1.4. Development Evidence for Sprint Review
+#### 6.2.1.4. Development Evidence for Sprint Review
 
 La siguiente tabla resume los commits más representativos del sprint en cada repositorio del equipo.
 
@@ -3698,7 +4444,7 @@ La siguiente tabla resume los commits más representativos del sprint en cada re
 - Aplicación Web: https://github.com/PrimeCoreGroup/webApp-SafeCore
 - Backend Services: https://github.com/PrimeCoreGroup/backend-SafeCore
 
-##### 6.2.1.5. Testing Suite Evidence for Sprint Review
+#### 6.2.1.5. Testing Suite Evidence for Sprint Review
 
 Durante este sprint se incorporó la validación manual de los endpoints REST del Backend Services utilizando Swagger UI para probar los contratos HTTP. En la Aplicación Web se verificó la consistencia de tipos con `vue-tsc` y el flujo de cada pantalla mediante navegación manual; aún no se cuenta con pruebas automatizadas, las cuales se plantean para los siguientes sprints.
 
@@ -3717,7 +4463,7 @@ Validaciones realizadas en el backend:
 
 
 
-##### 6.2.1.6. Execution Evidence for Sprint Review
+#### 6.2.1.6. Execution Evidence for Sprint Review
 
 Durante este sprint se alcanzó la implementación funcional de la primera versión de SafeCore: la Landing Page, la Aplicación Web y los Backend Services, cumpliendo con los objetivos planteados en el alcance del sprint.
 
@@ -3769,7 +4515,7 @@ A continuación se muestran los principales resultados obtenidos:
 
 **Backend Services: documentación Swagger UI con los recursos expuestos por la API.**
 
-##### 6.2.1.7. Services Documentation Evidence for Sprint Review
+#### 6.2.1.7. Services Documentation Evidence for Sprint Review
 
 Durante este sprint se implementó la documentación de los Web Services mediante Swagger UI, integrada directamente en el backend desarrollado con ASP.NET Core. La especificación OpenAPI 3.0 se genera automáticamente con Swashbuckle y declara el esquema de seguridad Bearer (JWT), que se activará cuando el servicio de autenticación esté disponible.
 
@@ -3804,7 +4550,7 @@ Los identificadores de los recursos son de tipo UUID.
 
 **Swagger UI: endpoints de RiskSituation, SensorReading, SystemConfigurations y Users.**
 
-##### 6.2.1.8. Software Deployment Evidence for Sprint Review
+#### 6.2.1.8. Software Deployment Evidence for Sprint Review
 
 Durante este sprint se realizaron los despliegues de los productos digitales de SafeCore: la Landing Page, la Aplicación Web y el Backend. El proceso incluyó la configuración de los entornos de hosting y la integración con servicios de despliegue continuo desde GitHub.
 
@@ -3833,7 +4579,7 @@ El backend en ASP.NET Core (.NET 9) se empaqueta en una imagen Docker mediante u
 **Servicio del Backend desplegado en Render.**
 
 
-##### 6.2.1.9. Team Collaboration Insights during Sprint
+#### 6.2.1.9. Team Collaboration Insights during Sprint
 
 Durante este sprint, el equipo de desarrollo trabajó de forma colaborativa en la implementación de las funcionalidades correspondientes al alcance definido: la Landing Page, la Aplicación Web y el Backend de SafeCore. A lo largo del proceso se mantuvo comunicación constante a través de GitHub y los canales del equipo, asegurando una adecuada distribución de tareas entre los tres repositorios. Los analíticos de colaboración de GitHub evidencian las contribuciones de los integrantes en cada repositorio.
 
@@ -3842,11 +4588,11 @@ Durante este sprint, el equipo de desarrollo trabajó de forma colaborativa en l
 **GitHub Insights del repositorio SafeCore.**
 
 
-#### 6.2.2. Sprint 2
+### 6.2.2. Sprint 2
 
 Durante el segundo sprint, el equipo integró los productos de SafeCore en una solución conectada de extremo a extremo. El Backend Services se amplió para la administración de usuarios, ubicaciones, nodos y configuración; la Aplicación Web de administración pasó de datos de ejemplo a consumir la API real; se desarrolló la aplicación móvil por roles; y se incorporó el gateway Edge, que recibe las lecturas del ESP32, las conserva ante cortes de Internet y las sincroniza con el backend. La entrega del sprint fue el jueves 19 de noviembre de 2026.
 
-##### 6.2.2.1. Sprint Planning 2
+#### 6.2.2.1. Sprint Planning 2
 
 El objetivo del sprint planning fue definir cómo integrar los productos construidos en el Sprint 1 con la aplicación móvil y el gateway Edge, seleccionando del Product Backlog las historias de usuario que dependen de esa integración.
 
@@ -3865,21 +4611,28 @@ El objetivo del sprint planning fue definir cómo integrar los productos constru
 | Sprint n Velocity | 32 |
 | Sum of Story Points | 32 |
 
-##### 6.2.2.2. Aspect Leaders and Collaborators
+#### 6.2.2.2. Aspect Leaders and Collaborators
 
 | Aspecto | Líder | Colaboradores |
 | ------- | ----- | ------------- |
 | Landing Page | Taquiri Calderón, Jhunior Giussepe | Huaman De La Cruz, Jean Pool |
 | Aplicación Web | Inga Hernandez, Ayrton Damian | Gonzalez Custodio, Carlos Alberto |
 | Backend Services | Tasayco Osorio, Raúl Hiroshi | Tasayco Almonacid, Rafael Augusto |
-| Aplicación Móvil | Charlie404 | Tasayco Osorio, Raúl Hiroshi |
+| Aplicación Móvil | Huaman De La Cruz, Jean Pool | Tasayco Osorio, Raúl Hiroshi |
 | Gateway y firmware Edge | Gonzalez Custodio, Carlos Alberto | Tasayco Osorio, Raúl Hiroshi |
 | Despliegue (Deployment) | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino |
 | Documentación del informe | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino |
 
-##### 6.2.2.3. Sprint Backlog 2
+#### 6.2.2.3. Sprint Backlog 2
 
-Durante este sprint se desarrollaron las funcionalidades de integración entre el Backend, la Aplicación Web, la aplicación móvil y el gateway Edge. La Landing Page no tuvo cambios en este sprint.
+Durante este sprint se desarrollaron las funcionalidades de integración entre el Backend, la Aplicación Web, la aplicación móvil y el gateway Edge. En la Landing Page se agregó el acceso directo a la Aplicación Web desplegada.
+
+
+URL pública del tablero: [COMPLETAR]
+
+![sprint2-tablero](assets/TFimg/sprint2-tablero.png)
+
+**Tablero del Sprint 2 con las tareas T10 a T20 y su estado.**
 
 | User Story Id | User Story Title | Task Id | Task Title | Assigned To | Status |
 | ------------- | ---------------- | ------- | ---------- | ----------- | ------ |
@@ -3891,13 +4644,13 @@ Durante este sprint se desarrollaron las funcionalidades de integración entre e
 | US3 | Visualización de estado de sensores | T15 | Implementar el módulo Nodos en la Aplicación Web (registro con zona y componentes, secreto, detalle y estado de cada componente) | Inga Hernandez, Ayrton Damian | Done |
 | US14 | Prueba individual de actuadores | T16 | Implementar la prueba individual de actuadores desde el detalle del nodo en la Aplicación Web | Inga Hernandez, Ayrton Damian | Done |
 | US9 | Dashboard de monitoreo | T17 | Conectar el panel principal, las alertas, la analítica y la configuración de la Aplicación Web a la API real | Inga Hernandez, Ayrton Damian | Done |
-| US10 | Alerta push de emergencia | T18 | Implementar la aplicación móvil por roles con telemetría, riesgos, emergencias y notificaciones | Charlie404 | Done |
+| US10 | Alerta push de emergencia | T18 | Implementar la aplicación móvil por roles con telemetría, riesgos, emergencias y notificaciones | Huaman De La Cruz, Jean Pool | Done |
 | US12 | Funcionamiento offline | T19 | Implementar el gateway Edge con autenticación local, cola persistente en SQLite, reintentos y sincronización HTTPS | Gonzalez Custodio, Carlos Alberto | Done |
 | US11 | Alerta de falla del sistema | T20 | Reportar desde el Edge la salud de los componentes del nodo y asociar cada lectura con su sensor | Gonzalez Custodio, Carlos Alberto | Done |
 
 Las historias US3 y US9 continúan del Sprint 1 y sus puntos ya se contabilizaron en ese sprint; la velocidad de este sprint corresponde a las historias US17, US1, US2, US14, US10, US12 y US11 (5 + 5 + 3 + 3 + 5 + 8 + 3).
 
-##### 6.2.2.4. Development Evidence for Sprint Review
+#### 6.2.2.4. Development Evidence for Sprint Review
 
 La siguiente tabla resume los commits más representativos del sprint en cada repositorio del equipo.
 
@@ -3913,6 +4666,9 @@ La siguiente tabla resume los commits más representativos del sprint en cada re
 | PrimeCoreGroup/SafeCore-edge | main | d42052e | feat: replace direct ESP32 edge with template-based gateway | 11 de noviembre de 2026 |
 | PrimeCoreGroup/SafeCore-edge | main | e5b4f3c | feat: associate sensor readings with backend components | 18 de noviembre de 2026 |
 | PrimeCoreGroup/SafeCore-edge | main | 3b091e6 | feat: report component health from edge gateway | 18 de noviembre de 2026 |
+| PrimeCoreGroup/SafeCore-edge | main | 24c0d3d | chore: log ESP32 Wi-Fi connection diagnostics | 18 de noviembre de 2026 |
+| PrimeCoreGroup/Landing_SafeCore | develop | b94d137 | Agregar enlace para acceder a la plataforma y traducciones correspondientes | 13 de noviembre de 2026 |
+| PrimeCoreGroup/Landing_SafeCore | main | d5c3a9a | Merge pull request #1 from PrimeCoreGroup/develop | 13 de noviembre de 2026 |
 
 **Repositorios del proyecto:**
 
@@ -3922,7 +4678,7 @@ La siguiente tabla resume los commits más representativos del sprint en cada re
 - Aplicación Móvil: https://github.com/PrimeCoreGroup/SafeCore-AppMovil
 - Gateway Edge: https://github.com/PrimeCoreGroup/SafeCore-edge
 
-##### 6.2.2.5. Testing Suite Evidence for Sprint Review
+#### 6.2.2.5. Testing Suite Evidence for Sprint Review
 
 Durante este sprint se validaron los contratos entre los clientes y el backend, el control de acceso por roles y la recepción de telemetría en el gateway Edge. En la Aplicación Web se verificó la consistencia de tipos con `vue-tsc` mediante `pnpm build` y el flujo de cada pantalla mediante navegación manual; aún no se cuenta con pruebas automatizadas en la web.
 
@@ -3945,7 +4701,7 @@ Flujos verificados manualmente en la Aplicación Web:
 | Creación de un cuarto administrador | El sistema informa que se alcanzó el máximo de tres administradores |
 | Prueba de un actuador | Se muestra el resultado de la prueba del componente |
 
-##### 6.2.2.6. Execution Evidence for Sprint Review
+#### 6.2.2.6. Execution Evidence for Sprint Review
 
 Durante este sprint se alcanzó la integración funcional de la solución SafeCore: el Backend Services, la Aplicación Web, la aplicación móvil y el gateway Edge, cumpliendo con los objetivos planteados en el alcance del sprint.
 
@@ -3965,23 +4721,25 @@ A continuación se muestran los principales resultados obtenidos:
 
 **Aplicación móvil**
 
-![movil-1](assets/Sprint-2/movil-1.png)
+![movil-inicio](assets/TFimg/movil-inicio-administrador.jpg)
 
-**Aplicación móvil: captura 1.**
+**Aplicación móvil: inicio del rol Administrador con el estado general del sistema y los indicadores de riesgos, emergencias y nodos.**
 
-![movil-2](assets/Sprint-2/movil-2.png)
+![movil-dispositivos](assets/TFimg/movil-dispositivos.jpg)
 
-**Aplicación móvil: captura 2.**
+**Aplicación móvil: listado de dispositivos con su conectividad y últimas lecturas de temperatura y gas.**
 
-![movil-3](assets/Sprint-2/movil-3.png)
+![movil-riesgos](assets/TFimg/movil-riesgos.jpg)
 
-**Aplicación móvil: captura 3.**
+**Aplicación móvil: riesgos activos y resueltos con su gravedad.**
 
 **Gateway Edge**
 
-![edge-1](assets/Sprint-2/edge-1.png)
+![edge-panel](assets/TFimg/edge-panel-lecturas.png)
 
-**Gateway Edge: captura 1.**
+**Gateway Edge: panel local con las lecturas de acelerómetro, gas y temperatura recibidas del ESP32, su estado de entrega y el último error devuelto por el backend.**
+
+En esta prueba las lecturas se almacenaron localmente y el backend las rechazó con HTTP 400 por la validación del secreto del dispositivo; el panel permite identificar este tipo de error de configuración sin perder las lecturas.
 
 **Entorno de ejecución**
 
@@ -4000,7 +4758,7 @@ A continuación se muestran los principales resultados obtenidos:
 - Los umbrales de detección están definidos en el firmware del ESP32; la Aplicación Web ya no los administra.
 - El gateway lee un solo UUID de servomotor, por lo que con dos servomotores en un nodo solo uno se reporta desde el Edge.
 
-##### 6.2.2.7. Services Documentation Evidence for Sprint Review
+#### 6.2.2.7. Services Documentation Evidence for Sprint Review
 
 Durante este sprint se ampliaron los Web Services del backend y se documentó el servicio local del gateway Edge. La URL base del backend es `https://backend-safecore.onrender.com`; la autenticación usa JWT y los permisos dependen del rol del usuario.
 
@@ -4032,7 +4790,7 @@ El servicio local se expone en `http://<IP-del-gateway>:5000`, y todas sus rutas
 
 Los rangos de validación son: temperatura de −127 a 125, gas de 0 a 4095 y aceleración en enteros de 16 bits.
 
-##### 6.2.2.8. Software Deployment Evidence for Sprint Review
+#### 6.2.2.8. Software Deployment Evidence for Sprint Review
 
 Durante este sprint se mantuvieron los despliegues del Sprint 1 y se incorporaron la aplicación móvil y el gateway Edge.
 
@@ -4055,9 +4813,9 @@ El backend se empaqueta con su `Dockerfile` y se despliega como servicio web en 
 
 El gateway se instala en un equipo local: se crea el entorno virtual, se instalan las dependencias, se configura el archivo `.env` con el UUID y el secreto del nodo y se ejecuta `python app.py`. El ESP32 se programa con el firmware del repositorio, configurando la red Wi-Fi y la IP del gateway en `config.h`.
 
-##### 6.2.2.9. Team Collaboration Insights during Sprint
+#### 6.2.2.9. Team Collaboration Insights during Sprint
 
-Durante este sprint, el equipo trabajó de forma colaborativa en la integración de los componentes de SafeCore. El Backend se constituyó como la API central: los cambios de Raúl Hiroshi Tasayco Osorio en el backend habilitaron los módulos de la Aplicación Web de Ayrton Damian Inga Hernandez, la aplicación móvil de Charlie404 y el gateway Edge de Carlos Alberto Gonzalez Custodio.
+Durante este sprint, el equipo trabajó de forma colaborativa en la integración de los componentes de SafeCore. El Backend se constituyó como la API central: los cambios de Raúl Hiroshi Tasayco Osorio en el backend habilitaron los módulos de la Aplicación Web de Ayrton Damian Inga Hernandez, la aplicación móvil de Huaman De La Cruz, Jean Pool y el gateway Edge de Carlos Alberto Gonzalez Custodio.
 
 El principal ajuste del sprint fue reemplazar el envío directo del ESP32 hacia el backend por un gateway local con almacenamiento persistente, que evita perder lecturas ante cortes de Internet. Posteriormente, el gateway se extendió para asociar cada lectura con su sensor y reportar la salud de los componentes.
 
@@ -4067,11 +4825,11 @@ El principal ajuste del sprint fue reemplazar el envío directo del ESP32 hacia 
 - Definir primero el contrato de la API simplificó la conexión de la web, la aplicación móvil y el Edge.
 - Los umbrales de detección permanecen en el firmware del ESP32, por lo que la Aplicación Web dejó de administrarlos.
 
-#### 6.2.3. Sprint 3
+### 6.2.3. Sprint 3
 
 Durante el tercer sprint, el equipo completó las versiones finales de la Aplicación Web, la aplicación móvil, el gateway Edge y la aplicación embebida del ESP32, y conectó el Edge con la Aplicación Web. Además, se armó una maqueta que simula una casa de un piso, con el ESP32 al costado y los sensores dentro, para probar la solución como un sistema completo.
 
-##### 6.2.3.1. Sprint Planning 3
+#### 6.2.3.1. Sprint Planning 3
 
 El objetivo del sprint planning fue definir el trabajo restante para cerrar la solución. Como lo pendiente era poco, el equipo realizó una sola reunión de planificación y distribuyó las tareas por componente.
 
@@ -4083,53 +4841,75 @@ El objetivo del sprint planning fue definir el trabajo restante para cerrar la s
 | Time | 8:00 PM |
 | Location | Discord (reunión virtual) |
 | Prepared By | Taquiri Calderón, Jhunior Giussepe |
-| Attendees (to planning meeting) | Taquiri Calderón Jhunior Giussepe, Lagos Rivera Kael Valentino, Gonzalez Custodio Carlos Alberto, Tasayco Almonacid Rafael Augusto, Tasayco Osorio Raúl Hiroshi, Inga Hernandez Ayrton Damian, Huaman De La Cruz Jean Pool |
-| **Sprint n – 1 Review Summary** | En el Sprint 2 se integraron el Backend, la Aplicación Web, la aplicación móvil y el gateway Edge, con entrega el 19/11/2026. |
-| **Sprint n – 1 Retrospective Summary** | Los pendientes del Sprint 2 (versiones completas de cada componente y conexión del Edge con la Aplicación Web) se trabajaron en este sprint. |
+| Attendees (to planning meeting) | Taquiri Calderón, Jhunior Giussepe / Lagos Rivera, Kael Valentino / Gonzalez Custodio, Carlos Alberto / Tasayco Almonacid, Rafael Augusto / Tasayco Osorio, Raúl Hiroshi / Inga Hernandez, Ayrton Damian / Huaman De La Cruz, Jean Pool |
+| **Sprint n – 1 Review Summary** | En el Sprint 2 se integraron el Backend, la Aplicación Web, la aplicación móvil y el gateway Edge, con Sprint Review el 19/11/2026. El gateway quedó asociando cada lectura con su sensor y reportando la salud de los componentes del nodo. |
+| **Sprint n – 1 Retrospective Summary** | Los pendientes del Sprint 2 (versiones completas de cada componente y conexión del Edge con la Aplicación Web) se trabajaron en este sprint. El equipo acordó probar la solución completa sobre una maqueta física y registrar la evidencia de pruebas y despliegue durante el sprint. |
 | **Sprint Goal & User Stories** | |
 | Sprint n Goal | Completar las versiones finales de la Aplicación Web, la aplicación móvil, el gateway Edge y la aplicación embebida, conectar el Edge con la Aplicación Web y probar la solución en una maqueta. |
 | Sprint n Velocity | 21 |
 | Sum of Story Points | 21 |
 
-##### 6.2.3.2. Aspect Leaders and Collaborators
+**Sprint Goal (Scrum.org template)**
 
-| Aspecto | Líder | Colaboradores |
-| ------- | ----- | ------------- |
-| Aplicación Web | Inga Hernandez, Ayrton Damian | — |
-| Aplicación Móvil | Huaman De La Cruz, Jean Pool | — |
-| Gateway Edge | Gonzalez Custodio, Carlos Alberto | — |
-| Aplicación Embebida (ESP32) | Tasayco Osorio, Raúl Hiroshi | Gonzalez Custodio, Carlos Alberto |
-| Backend Services | Tasayco Osorio, Raúl Hiroshi | — |
-| Maqueta y conexiones del ESP32 | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino; Tasayco Almonacid, Rafael Augusto |
-| Documentación del informe | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino |
+> **Our focus is on** delivering the final version of SafeCore as one connected system: the ESP32 embedded application responding locally to seismic movement and fire risk with its relay, LEDs, buzzer and door servomotors; the Edge gateway sending readings and component health to the platform; and the web and mobile applications showing that information to administrators and residents.
+>
+> **We believe it delivers** to building administrators and homeowners the confidence that their property reacts automatically to an emergency, even without Internet, and a clear view of the real state of every sensor and actuator of each node.
+>
+> **This will be confirmed when** an event simulated on the house model triggers the local response of the ESP32, and the web application shows the readings and the status of every component of that node through the Edge gateway and the backend.
 
-##### 6.2.3.3. Sprint Backlog 3
+#### 6.2.3.2. Aspect Leaders and Collaborators
 
-Durante este sprint se completaron las versiones finales de los componentes de SafeCore y su conexión.
+En este sprint los aspectos se definieron por componente de la solución: Aplicación Web, aplicación móvil, gateway Edge, aplicación embebida del ESP32, Backend Services, la maqueta con las conexiones del ESP32 y la documentación del informe.
 
-| User Story Id | User Story Title | Task Id | Task Title | Assigned To | Status |
-| ------------- | ---------------- | ------- | ---------- | ----------- | ------ |
-| US9 | Dashboard de monitoreo | T21 | Completar la versión final de la Aplicación Web (ajustes de configuración, campos de contraseña con opción de mostrar u ocultar y soporte de uno o dos servomotores por nodo) | Inga Hernandez, Ayrton Damian | Done |
-| US3 | Visualización de estado de sensores | T22 | Conectar el Edge con la Aplicación Web para mostrar el estado y las lecturas de los componentes de cada nodo | Inga Hernandez, Ayrton Damian; Gonzalez Custodio, Carlos Alberto | Done |
-| US10 | Alerta push de emergencia | T23 | Completar la versión final de la aplicación móvil | Huaman De La Cruz, Jean Pool | Done |
-| US12 | Funcionamiento offline | T24 | Completar la versión final del gateway Edge | Gonzalez Custodio, Carlos Alberto | Done |
-| US4 | Detección automática de sismo | T25 | Completar en el ESP32 la detección de impactos y movimiento con el acelerómetro | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
-| US6 | Corte eléctrico de emergencia | T26 | Completar en el ESP32 la activación del relé ante una emergencia | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
-| US7 | Activación de iluminación auxiliar | T27 | Completar en el ESP32 la activación de los LED y el buzzer ante una emergencia | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
-| US5 | Liberación automática de accesos | T28 | Incorporar en el ESP32 los servomotores para abrir las puertas, uno o dos por nodo | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
-| US17 | API de autenticación | T29 | Ajustar el Backend para la conexión con el Edge y los clientes | Tasayco Osorio, Raúl Hiroshi | Done |
-| — | Soporte del sprint | T30 | Armar la maqueta de una casa de un piso y realizar las conexiones del ESP32 con los sensores y actuadores | Taquiri Calderón, Jhunior Giussepe; Lagos Rivera, Kael Valentino; Tasayco Almonacid, Rafael Augusto | Done |
+| Team Member (Last Name, First Name) | GitHub Username | Aplicación Web | Aplicación Móvil | Gateway Edge | Aplicación Embebida (ESP32) | Backend Services | Maqueta y conexiones del ESP32 | Documentación del informe |
+|---|---|---|---|---|---|---|---|---|
+| Taquiri Calderón, Jhunior Giussepe | GiussepeTC0410 | | | | | | L | L |
+| Lagos Rivera, Kael Valentino | Kaellagos | | | | | | C | C |
+| Gonzalez Custodio, Carlos Alberto | CarlosGC31 | C | | L | C | | | |
+| Tasayco Almonacid, Rafael Augusto | Rfaleltsy | | | | | | C | |
+| Tasayco Osorio, Raúl Hiroshi | u202319415 | | | | L | L | | |
+| Inga Hernandez, Ayrton Damian | DamianIH | L | | | | | | |
+| Huaman De La Cruz, Jean Pool | JeanXP404x / charlie404x | | L | | | | | |
+
+#### 6.2.3.3. Sprint Backlog 3
+
+Durante este sprint se completaron las versiones finales de los componentes de SafeCore y su conexión, y se armó la maqueta para probar la solución completa.
+
+URL pública del tablero: [COMPLETAR]
+
+![sprint3-tablero](assets/TFimg/sprint3-tablero.png)
+
+**Tablero del Sprint 3 con las tareas T21 a T30 y su estado.**
+
+| Sprint # | Sprint 3 | | | | | | |
+|---|---|---|---|---|---|---|---|
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| US9 | Dashboard de monitoreo | T21 | Completar la versión final de la Aplicación Web | Ajustar la configuración (sin umbrales, que se definen en el firmware), agregar el botón para mostrar u ocultar contraseñas y admitir uno o dos servomotores por nodo. | [COMPLETAR] | Inga Hernandez, Ayrton Damian | Done |
+| US3 | Visualización de estado de sensores | T22 | Conectar el Edge con la Aplicación Web | Mostrar en el detalle de cada nodo el estado de cada componente, su última señal y la última lectura de cada sensor recibida desde el Edge. | [COMPLETAR] | Inga Hernandez, Ayrton Damian; Gonzalez Custodio, Carlos Alberto | Done |
+| US10 | Alerta push de emergencia | T23 | Completar la versión final de la aplicación móvil | Cerrar los flujos por rol de telemetría, riesgos, emergencias y notificaciones. | [COMPLETAR] | Huaman De La Cruz, Jean Pool | Done |
+| US12 | Funcionamiento offline | T24 | Completar la versión final del gateway Edge | Cerrar la recepción local, la cola persistente, la sincronización y el reporte de salud de componentes. | [COMPLETAR] | Gonzalez Custodio, Carlos Alberto | Done |
+| US4 | Detección automática de sismo | T25 | Detección de impactos y movimiento en el ESP32 | Completar la detección de impactos y movimiento con el acelerómetro. | [COMPLETAR] | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US6 | Corte eléctrico de emergencia | T26 | Activación del relé ante una emergencia | Completar en el ESP32 la activación del relé que corta la energía ante una emergencia. | [COMPLETAR] | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US7 | Activación de iluminación auxiliar | T27 | Activación de LED y buzzer | Completar en el ESP32 la activación de los LED y el buzzer ante una emergencia. | [COMPLETAR] | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US5 | Liberación automática de accesos | T28 | Servomotores de apertura de puertas | Incorporar en el ESP32 los servomotores para abrir las puertas, uno o dos por nodo. | [COMPLETAR] | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US17 | API de autenticación | T29 | Ajustar el Backend para el Edge y los clientes | Ajustar la autenticación y los contratos del Backend para la conexión con el Edge y los clientes. | [COMPLETAR] | Tasayco Osorio, Raúl Hiroshi | Done |
+| — | Soporte del sprint | T30 | Maqueta de una casa de un piso | Armar la maqueta y realizar las conexiones del ESP32 con los sensores y actuadores. | [COMPLETAR] | Taquiri Calderón, Jhunior Giussepe; Lagos Rivera, Kael Valentino; Tasayco Almonacid, Rafael Augusto | Done |
 
 Las historias US3, US9, US10, US12 y US17 continúan del Sprint 2 y sus puntos ya se contabilizaron en ese sprint; la velocidad de este sprint corresponde a las historias US4, US5, US6 y US7 (8 + 5 + 5 + 3).
 
-##### 6.2.3.4. Development Evidence for Sprint Review
+#### 6.2.3.4. Development Evidence for Sprint Review
 
-La siguiente tabla resume los commits más representativos del sprint en el repositorio de la Aplicación Web.
+En este sprint se cerró la Aplicación Web: se agregó un componente reutilizable para mostrar u ocultar contraseñas y se retiró la edición de umbrales desde la configuración, porque los umbrales de detección se definen en el firmware del ESP32. La aplicación embebida del ESP32 se completó con la detección por acelerómetro, el relé, los LED, el buzzer y los servomotores de puerta.
 
-| Repository | Branch | Commit Id | Commit Message | Commited on (Date) |
-| ---------- | ------ | --------- | -------------- | ------------------ |
-| PrimeCoreGroup/webApp-SafeCore | main | 443d066 | feat: add show/hide toggle to password fields | 25 de noviembre de 2026 |
-| PrimeCoreGroup/webApp-SafeCore | main | 09105c2 | feat: remove safety thresholds from settings view | 30 de noviembre de 2026 |
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| PrimeCoreGroup/webApp-SafeCore | main | 443d066 | feat: add show/hide toggle to password fields | Add a reusable PasswordInput component with an eye button, hidden by default, and use it in login, mandatory password change, user creation and password reset. | 25/11/2026 |
+| PrimeCoreGroup/webApp-SafeCore | main | 09105c2 | feat: remove safety thresholds from settings view | Se removió la modificación de umbrales desde la web de administrador. | 30/11/2026 |
+| [COMPLETAR: repositorio del firmware del ESP32] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR: commits de acelerómetro, relé, LED/buzzer y servomotores] | | |
+
+![edge-codigo](assets/TFimg/edge-entorno-codigo.png)
+
+**Gateway Edge en el entorno de desarrollo (Visual Studio Code): estructura por contextos iam, telemetry, sync y shared, y punto de entrada app.py.**
 
 **Repositorios del proyecto:**
 
@@ -4139,18 +4919,130 @@ La siguiente tabla resume los commits más representativos del sprint en el repo
 - Aplicación Móvil: https://github.com/PrimeCoreGroup/SafeCore-AppMovil
 - Gateway Edge y firmware: https://github.com/PrimeCoreGroup/SafeCore-edge
 
-##### 6.2.3.5. Testing Suite Evidence for Sprint Review
+#### 6.2.3.5. Testing Suite Evidence for Sprint Review
 
 Durante este sprint se incorporó la maqueta, que permite reproducir el recorrido completo de la solución: los sensores y actuadores conectados al ESP32, el envío de lecturas al gateway Edge, su sincronización con el backend y su visualización en la Aplicación Web.
 
 | Componente | Prueba | Descripción |
 | ---------- | ------ | ----------- |
-| Gateway Edge | `python -m unittest discover -s tests -v` | Autenticación con `X-API-Key`, validación de lecturas, idempotencia por `event_id` y sincronización con el backend |
+| Gateway Edge | `python -m unittest discover -s tests -v` | Autenticación con `X-API-Key`, validación de lecturas, idempotencia por `event_id`, sincronización con el backend, asociación con componentes y reporte de salud |
 | Aplicación móvil | `flutter analyze`, `flutter test` y `flutter test integration_test` | Contratos de la API, permisos por rol, reglas de detección, navegación y modo sin conexión |
 | Aplicación Web | `pnpm build` y navegación manual | Tipos con `vue-tsc` y flujos de inicio de sesión, usuarios, ubicaciones, nodos, alertas, analítica y configuración |
 | Maqueta | Recorrido completo sobre la maqueta de la casa | ESP32 con sus sensores y actuadores, Edge, backend y Aplicación Web |
 
-##### 6.2.3.6. Execution Evidence for Sprint Review
+**Unit Tests — Gateway Edge (`tests/test_edge.py`)**
+
+| Test | Clases / comportamiento relacionado |
+|---|---|
+| `test_auth_idempotence_and_restart` | `iam` (verificación de `X-API-Key`) y `telemetry.application.service.receive`: un mismo `event_id` no duplica lecturas, incluso tras reiniciar el servicio. |
+| `test_offline_retry_then_delivery` | `sync.service`: sin backend la lectura queda `pending` y se entrega al recuperarse la conexión. |
+| `test_validation_and_permanent_rejection` | `telemetry.domain.reading`: datos inválidos responden 400; un 4xx permanente del backend deja la lectura como `rejected`. |
+| `test_accelerometer_payload_and_status_auth` | Contrato del acelerómetro y autenticación de `GET /api/v1/status`. |
+| `test_cloud_token_and_create_contract` | `sync.client.SafeCoreClient`: obtiene el token con el secreto del dispositivo y lo usa como `Bearer`. |
+| `test_sensor_readings_are_associated_at_gateway` | `telemetry.application.service`: cada lectura se envía con el `componentId` configurado para su tipo de sensor. |
+| `test_component_configuration_requires_three_distinct_uuids` | `config.py`: los UUID de los tres sensores deben configurarse juntos y ser distintos. |
+| `test_health_reports_recent_sensors_without_claiming_actuators_work` | `sync.health.build_component_health`: `Ok` con lectura reciente, `Fault` con -127 °C, `Disconnected` sin señal en 90 s; los actuadores no se reportan como funcionales sin verificación física. |
+| `test_health_request_sends_component_statuses` | `sync.client.SafeCoreClient.heartbeat`: envía la lista de componentes a `/api/devices/{id}/health`. |
+
+[COMPLETAR: captura de la salida de consola de `python -m unittest discover -s tests -v`]
+
+**Unit, Widget e Integration Tests — Aplicación móvil (Flutter)**
+
+| Archivo | Alcance |
+|---|---|
+| `test/core/jwt_and_config_test.dart` | Lectura del token JWT y configuración de la aplicación. |
+| `test/core/network_and_pagination_test.dart` | Cliente HTTP y paginación de resultados. |
+| `test/core/permissions_and_routes_test.dart` | Permisos por rol y protección de rutas. |
+| `test/core/cached_fetch_test.dart` | Caché de datos para operación sin conexión. |
+| `test/features/contracts_test.dart` | Contratos de la API del backend. |
+| `test/features/detection_rules_test.dart` | Reglas de detección de riesgo en la telemetría. |
+| `test/features/demo_backend_test.dart` | Backend simulado del modo demostración. |
+| `test/widget/auth_and_navigation_test.dart`, `test/widget/components_test.dart` | Pantallas de autenticación, navegación y componentes visuales. |
+| `integration_test/app_test.dart` | Flujo completo de la aplicación en un dispositivo o emulador. |
+
+[COMPLETAR: captura de la salida de `flutter test`]
+
+**Acceptance Tests (BDD) — archivos `.feature`**
+
+`node_component_status.feature` (US3)
+
+```gherkin
+Feature: Node component status in the web application
+  As a building administrator
+  I want to see the real state of every component of a node
+  So that I can detect a faulty or disconnected sensor before an emergency
+
+  Background:
+    Given the node "House Model" has registered components for "Temperature", "Gas" and "Accelerometer"
+    And the Edge gateway is configured with the identifier of each sensor component
+
+  Scenario: Sensor with a recent valid reading
+    Given the Edge gateway received a valid "Temperature" reading 30 seconds ago
+    When the administrator opens the detail of the node "House Model"
+    Then the "Temperature" component status is "Ok"
+    And its last reading is displayed
+
+  Scenario: Temperature sensor reports a fault value
+    Given the Edge gateway received a "Temperature" reading of -127 degrees
+    When the administrator opens the detail of the node "House Model"
+    Then the "Temperature" component status is "Fault"
+
+  Scenario: Sensor without recent readings
+    Given the Edge gateway has not received "Gas" readings in the last 90 seconds
+    When the administrator opens the detail of the node "House Model"
+    Then the "Gas" component status is "Disconnected"
+```
+
+`local_emergency_response.feature` (US4, US5, US6, US7)
+
+```gherkin
+Feature: Local emergency response of the ESP32
+  As a homeowner
+  I want the node to react to an emergency without depending on the Internet
+  So that my family can evacuate safely
+
+  Scenario: Seismic movement detected
+    Given the ESP32 is powered and its accelerometer is calibrated
+    When the accelerometer detects a movement above the configured threshold
+    Then the relay cuts the power of the protected circuit
+    And the LEDs and the buzzer are activated
+    And the door servomotors open the configured doors
+
+  Scenario: Emergency response without Internet
+    Given the Edge gateway has no Internet connection
+    When the ESP32 detects a gas concentration above the configured threshold
+    Then the ESP32 activates its local alarms
+    And the Edge gateway keeps the reading as pending until the connection returns
+```
+
+`password_visibility.feature` (US17)
+
+```gherkin
+Feature: Password visibility toggle
+  As an administrator
+  I want to show or hide the password I type
+  So that I can avoid typing mistakes when I sign in
+
+  Scenario: Password hidden by default
+    Given the administrator is on the sign-in view
+    Then the password field hides the typed characters
+
+  Scenario: Administrator shows the password
+    Given the administrator typed a password
+    When the administrator activates the show password option
+    Then the typed characters are visible
+```
+
+**Commits relacionados con testing**
+
+En el Sprint 3 no se agregaron commits de pruebas automatizadas; la validación se realizó con la suite existente y el recorrido sobre la maqueta. Las últimas pruebas automatizadas del gateway se incorporaron al cierre del Sprint 2:
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| PrimeCoreGroup/SafeCore-edge | main | e5b4f3c | feat: associate sensor readings with backend components | Agrega `test_sensor_readings_are_associated_at_gateway` y `test_component_configuration_requires_three_distinct_uuids`. | 18/11/2026 |
+| PrimeCoreGroup/SafeCore-edge | main | 3b091e6 | feat: report component health from edge gateway | Agrega `test_health_reports_recent_sensors_without_claiming_actuators_work` y `test_health_request_sends_component_statuses`. | 18/11/2026 |
+
+#### 6.2.3.6. Execution Evidence for Sprint Review
 
 Durante este sprint se alcanzaron las versiones completas de la Aplicación Web, la aplicación móvil, el gateway Edge y la aplicación embebida, y se conectó el Edge con la Aplicación Web, cumpliendo con los objetivos planteados en el alcance del sprint.
 
@@ -4164,51 +5056,166 @@ A continuación se muestran los principales resultados obtenidos:
 
 **Maqueta**
 
-![maqueta-1](assets/Sprint-3/maqueta-1.png)
+![maqueta-final](assets/TFimg/maqueta-final.jpg)
 
 **Maqueta: casa de un piso con el ESP32 al costado y los sensores en su interior.**
 
-![maqueta-2](assets/Sprint-3/maqueta-2.png)
+![maqueta-construccion](assets/TFimg/maqueta-construccion.jpg)
 
-**Maqueta: vista de la casa de un piso.**
+**Maqueta: estructura de la casa de un piso durante su construcción.**
 
-##### 6.2.3.7. Services Documentation Evidence for Sprint Review
+![maqueta-vista-superior](assets/TFimg/maqueta-prototipo-vista-superior.png)
 
-Durante este sprint se mantuvieron los Web Services del backend y el servicio local del gateway Edge documentados en el Sprint 2. La Aplicación Web consume del backend los endpoints de dispositivos y de componentes de cada nodo para mostrar la información enviada por el Edge.
+**Prototipo en funcionamiento: vista superior con el sensor de gas, los LED, el servomotor de la puerta y el ESP32 sobre el protoboard.**
 
-| Método HTTP | Endpoint | Descripción |
-| ----------- | -------- | ----------- |
-| GET | /api/devices | Listado de nodos y su estado de conexión |
-| GET | /api/devices/{id}/components | Componentes del nodo con su estado y última señal |
-| GET | /api/SensorReadings | Lecturas enviadas por el Edge |
-| GET, PUT | /api/settings | Configuración del sistema |
+![maqueta-vista-lateral](assets/TFimg/maqueta-prototipo-vista-lateral.png)
 
-##### 6.2.3.8. Software Deployment Evidence for Sprint Review
+**Prototipo: vista lateral con el servomotor de la puerta principal y el cableado hacia el ESP32.**
 
-Durante este sprint se mantuvieron los despliegues del Sprint 2.
+![maqueta-conexiones](assets/TFimg/maqueta-prototipo-conexiones.png)
 
-| Aplicación o servicio | Plataforma | Acceso |
-| --------------------- | ---------- | ------ |
-| Backend | Render, con MySQL en Aiven | https://backend-safecore.onrender.com |
-| Aplicación Web | Vercel | https://web-app-safe-core-ju3w.vercel.app/ |
-| Aplicación móvil | GitHub Releases (APK) | https://github.com/PrimeCoreGroup/SafeCore-AppMovil/releases/latest/download/App-SafeCore.apk |
-| Gateway Edge | Equipo local en la misma red que el ESP32 | `http://<IP-del-gateway>:5000` |
+**Prototipo: conexiones del ESP32 con los sensores, el relé y los actuadores.**
+
+**Landing Page**
+
+![landing](assets/TFimg/landing-page.png)
+
+**Landing Page con el botón "Acceder a la plataforma" en la barra de navegación.**
+
+**Aplicación Web**
+
+![web-login](assets/TFimg/web-login.jpg)
+
+**Aplicación Web: inicio de sesión con opción para mostrar u ocultar la contraseña.**
+
+![web-panel](assets/TFimg/web-panel-principal.jpg)
+
+**Aplicación Web: panel principal con estado general, alertas activas, nodos, conectividad, actividad reciente y estado por ubicación.**
+
+![web-nodos](assets/TFimg/web-nodos.jpg)
+
+**Aplicación Web: módulo de nodos con su ubicación, última comunicación y estado.**
+
+![web-ubicaciones](assets/TFimg/web-ubicaciones.jpg)
+
+**Aplicación Web: inmuebles registrados con sus zonas y estado.**
+
+![web-alertas](assets/TFimg/web-alertas.jpg)
+
+**Aplicación Web: listado de alertas con filtros por estado.**
+
+![web-analitica](assets/TFimg/web-analitica.jpg)
+
+**Aplicación Web: analítica de alertas por periodo, tiempo de respuesta, disponibilidad y alertas por tipo y severidad.**
+
+![web-usuarios](assets/TFimg/web-usuarios.jpg)
+
+**Aplicación Web: gestión de usuarios con sus roles y estado.**
+
+**Aplicación móvil**
+
+Las siguientes capturas corresponden a la versión final de la aplicación móvil ejecutada en modo demostración, que reproduce los flujos de cada rol sin depender del hardware.
+
+![movil-login](assets/TFimg/movil-login.jpg)
+
+**Aplicación móvil: inicio de sesión con indicador de conexión al servidor.**
+
+![movil-operador](assets/TFimg/movil-inicio-operador.jpg)
+
+**Aplicación móvil: inicio del rol Operador.**
+
+![movil-detalle-riesgo](assets/TFimg/movil-detalle-riesgo.jpg)
+
+**Aplicación móvil: detalle de un riesgo de gas o humo con su gravedad, origen y nodo.**
+
+![movil-emergencias](assets/TFimg/movil-emergencias.jpg)
+
+**Aplicación móvil: emergencias activas e historial.**
+
+![movil-respuesta](assets/TFimg/movil-respuesta-emergencia.jpg)
+
+**Aplicación móvil: respuesta de emergencia en curso y recomendaciones de seguridad.**
+
+![movil-usuarios](assets/TFimg/movil-usuarios.jpg)
+
+**Aplicación móvil: gestión de usuarios y roles desde el rol Administrador.**
+
+![movil-perfil](assets/TFimg/movil-perfil.jpg)
+
+**Aplicación móvil: perfil del usuario y opciones de administración.**
+
+
+Video de navegación del producto (Sprint 3), archivo `upc-pre-202620-1asi0572-8725-SafeCore-product-navigation-sprint-3.mp4`:
+
+[COMPLETAR: URL del video en Microsoft Stream]
+
+#### 6.2.3.7. Services Documentation Evidence for Sprint Review
+
+Durante este sprint se mantuvieron los Web Services del backend y el servicio local del gateway Edge documentados en el Sprint 2. La Aplicación Web consume del backend los endpoints de dispositivos y de componentes de cada nodo para mostrar la información que envía el Edge. Los endpoints del backend están documentados con OpenAPI en Swagger UI: https://backend-safecore.onrender.com/swagger/index.html
+
+| Servicio | Verbo | Endpoint | Parámetros | Ejemplo de request | Response |
+|---|---|---|---|---|---|
+| Backend | GET | `/api/devices` | Query: `page`, `pageSize`. Header: `Authorization: Bearer`. | — | `200` con la lista de nodos y su estado de conexión. |
+| Backend | GET | `/api/devices/{id}/components` | Path: `id` del nodo. | — | `200` con los componentes del nodo, su estado y su última señal. |
+| Backend | POST | `/api/devices/{id}/health` | Path: `id`. Body: `components` (lista de `componentId` y `status`). Token de dispositivo. | `{"components":[{"componentId":"<uuid>","status":"Ok"},{"componentId":"<uuid>","status":"Disconnected"}]}` | `204` estado de los componentes actualizado; `400` si un componente no pertenece al nodo. |
+| Backend | GET | `/api/SensorReadings` | Query: `from`, `to`, `page`, `pageSize`. | — | `200` con las lecturas enviadas por el Edge. |
+| Backend | POST | `/api/SensorReadings` | Body: `deviceId`, `componentId`, `sensorType`, `measuredValue` o `axisX/Y/Z`, `digitalAlarm`, `unit`, `capturedAt`. | `{"deviceId":"<uuid>","componentId":"<uuid>","sensorType":"Gas","measuredValue":812,"digitalAlarm":false,"unit":"ADC","capturedAt":"2026-11-25T20:30:00-05:00"}` | `201` lectura registrada y evaluada por Risk Detection. |
+| Backend | GET, PUT | `/api/settings` | Body (PUT): datos generales del sistema. | — | `200` con la configuración efectiva. |
+| Edge Gateway | POST | `/api/v1/sensor-readings` | Body: `device_id`, `event_id`, `sensor_type`, `measured_value` o `axis_x/y/z`, `digital_alarm`. Header: `X-API-Key`. | `{"device_id":"<uuid>","event_id":"arranque-0001","sensor_type":"Temperature","measured_value":25.5}` | `201` primera recepción; `200` reintento idéntico; `409` mismo `event_id` con datos distintos; `400` datos inválidos; `401` clave inválida. |
+| Edge Gateway | GET | `/api/v1/status?device_id=<uuid>` | Query: `device_id`. Header: `X-API-Key`. | — | `200` con las cantidades `pending`, `delivered` y `rejected`. |
+
+![swagger-1](assets/TFimg/swagger-1.jpg)
+
+**Swagger UI del backend SafeCore (OpenAPI 3.0): endpoints de Analytics, Auth, Devices y EmergencyProtocols.**
+
+![swagger-2](assets/TFimg/swagger-2.png)
+
+**Swagger UI: endpoints de EmergencyResponses, Notifications, Properties, ResponseActions, RiskSituations y health checks.**
+
+![swagger-3](assets/TFimg/swagger-3.png)
+
+**Swagger UI: endpoints de SensorReadings, Settings, SystemConfigurations, Users y Zones.**
+
+
+#### 6.2.3.8. Software Deployment Evidence for Sprint Review
+
+Durante este sprint se mantuvieron los despliegues del Sprint 2 y se actualizó la Aplicación Web con su versión final.
+
+| Aplicación o servicio | Plataforma | Acceso | Versión desplegada |
+| --------------------- | ---------- | ------ | ------------------ |
+| Landing Page | GitHub Pages | https://primecoregroup.github.io/Landing_SafeCore/ | `d5c3a9a` (13/11/2026) |
+| Backend | Render, con MySQL en Aiven | https://backend-safecore.onrender.com | `59394a8` (07/11/2026) |
+| Aplicación Web | Vercel | https://web-app-safe-core-ju3w.vercel.app/ | `09105c2` (30/11/2026) |
+| Aplicación móvil | GitHub Releases (APK) | https://github.com/PrimeCoreGroup/SafeCore-AppMovil/releases/latest/download/App-SafeCore.apk | `34059bd` (06/11/2026) |
+| Gateway Edge | Equipo local en la misma red que el ESP32 | `http://<IP-del-gateway>:5000` | `24c0d3d` (18/11/2026) |
 
 La Aplicación Web se actualiza en Vercel en cada push a `main` del repositorio `webApp-SafeCore`.
 
-##### 6.2.3.9. Team Collaboration Insights during Sprint
+![vercel](assets/TFimg/vercel-despliegue-webapp.jpg)
+
+**Vercel: despliegue de producción de la Aplicación Web en estado Ready desde la rama main con el commit 09105c2.**
+
+![landing-actions](assets/TFimg/landing-github-pages-actions.png)
+
+**GitHub Actions: ejecuciones de "pages build and deployment" de la Landing Page; la última (13/11/2026) publica el acceso a la plataforma.**
+
+
+#### 6.2.3.9. Team Collaboration Insights during Sprint
 
 Durante este sprint, el equipo trabajó de forma colaborativa en el cierre de la solución: la Aplicación Web, la aplicación móvil, el gateway Edge, la aplicación embebida y la maqueta. Nos reunimos por Discord para planificar el sprint y, a lo largo del proceso, mantuvimos comunicación constante a través de GitHub y los canales del equipo, repartiendo las tareas por componente. Con el trabajo conjunto entre el Edge, el backend y la Aplicación Web logramos que las lecturas y el estado de los componentes del ESP32 se muestren en la web, y con la maqueta pudimos probar la solución completa.
 
-![colaboracion-sprint3](assets/Sprint-3/colaboracion.png)
+Como oportunidad de mejora, el equipo identifica que la actividad en los repositorios de código durante este sprint se concentró en la Aplicación Web, mientras que el trabajo de la maqueta y del firmware no quedó registrado en commits; para un siguiente ciclo, ese trabajo debe versionarse en su propio repositorio.
 
-**Evidencia de colaboración del equipo durante el Sprint 3.**
+| Repositorio | Commits del Sprint 3 | Integrante |
+|---|---|---|
+| webApp-SafeCore | 2 (`443d066`, `09105c2`) | Inga Hernandez, Ayrton Damian |
+| report-SafeCore | 2 (`d831b94`, `f7d5dd6`) | Inga Hernandez, Ayrton Damian |
 
----
+El trabajo de la maqueta (Taquiri Calderón, Lagos Rivera y Tasayco Almonacid) se evidencia en las fotografías de la sección de ejecución.
 
-# 6.3. Validation Interviews
+## 6.3. Validation Interviews
 
-## 6.3.1. Diseño de Entrevistas
+### 6.3.1. Diseño de Entrevistas
 
 
 **Objetivo de la validación:**
@@ -4243,11 +5250,11 @@ Entrevista remota con demostración en vivo de la Landing Page y la Aplicación 
 **Consideraciones éticas:**
 Al inicio de la entrevista se explicó el propósito de la sesión y se solicitó autorización verbal para registrar las respuestas. No se recopiló información personal sensible. El participante pudo detener la sesión en cualquier momento.
 
-## 6.3.2. Registro de Entrevistas
+### 6.3.2. Registro de Entrevistas
 
-### Entrevista 1
+#### Entrevista 1 (Segmento 1: Empresas inmobiliarias)
 
-## Ficha de entrevista
+**Ficha de entrevista**
 
 | Campo | Registro |
 |---|---|
@@ -4262,7 +5269,7 @@ Al inicio de la entrevista se explicó el propósito de la sesión y se solicit�
 | Objetivo | Conocer la percepción del usuario sobre las medidas de seguridad ante sismos e incendios, y validar la claridad, utilidad y oportunidades de mejora de SafeCore. |
 
 
-## Resumen de la entrevista
+**Resumen de la entrevista**
 
 Yvon Cerrón considera que las medidas habituales —extintores, señalización, rutas de evacuación y simulacros— son necesarias, pero pueden ser insuficientes cuando las personas no reaccionan a tiempo durante una emergencia. Sus principales preocupaciones son la evacuación tardía, puertas bloqueadas, pérdida de energía, alarmas poco audibles y la dificultad de identificar el lugar donde ocurre un incidente.
 
@@ -4270,7 +5277,7 @@ El participante comprendió que SafeCore utiliza sensores para detectar sismos e
 
 Como oportunidades de mejora, solicitó evidencia real mediante videos o demostraciones de funcionamiento, información sobre costos y equipos requeridos, alertas más visibles y accionables, indicadores simples para usuarios no técnicos, y un plano del edificio con sensores, rutas de evacuación y estado de mantenimiento.
 
-### Preguntas y respuestas relevantes
+**Preguntas y respuestas relevantes**
 
 | Pregunta | Resumen de la respuesta |
 |---|---|
@@ -4280,7 +5287,7 @@ Como oportunidades de mejora, solicitó evidencia real mediante videos o demostr
 | ¿Qué debería mejorar el panel y las alertas? | Las alertas deben resaltar más e indicar qué ocurrió, dónde ocurrió, qué hizo el sistema y qué pasos seguir. |
 | ¿Qué información adicional espera? | Costos, equipos necesarios, plano con sensores y rutas de evacuación, mantenimiento y estado operativo de dispositivos. |
 
-## Hallazgos principales
+**Hallazgos principales**
 
 | Hallazgo | Evidencia de la entrevista | Implicancia para SafeCore |
 |---|---|---|
@@ -4294,7 +5301,7 @@ Como oportunidades de mejora, solicitó evidencia real mediante videos o demostr
 | La interfaz debe ser entendible para usuarios no técnicos. | Recomienda colores, íconos simples y la zona de cada sensor. | Aplicar lenguaje simple, iconografía consistente y etiquetas de ubicación. |
 | Falta una vista espacial y operativa. | Solicita mapa/plano, rutas de evacuación, último mantenimiento y estado de dispositivos. | Evaluar un módulo de plano del inmueble, inventario de mantenimiento y salud de dispositivos. |
 
-## Decisiones y mejoras propuestas
+**Decisiones y mejoras propuestas**
 
 | Prioridad | Mejora propuesta | Producto afectado | Justificación |
 |---|---|---|---|
@@ -4306,22 +5313,23 @@ Como oportunidades de mejora, solicitó evidencia real mediante videos o demostr
 | Media | Incluir información de paquetes, equipos requeridos y cotización. | Landing Page | Responde a dudas previas a la contratación. |
 | Baja | Mostrar historial de mantenimiento y estado operativo por dispositivo. | Aplicación web y móvil | Mejora el seguimiento preventivo del sistema. |
 
-## Conclusión
+**Conclusión**
 
 La entrevista valida que SafeCore es comprensible y que su capacidad de detección y respuesta automática resulta valiosa para un usuario potencial. La principal oportunidad de mejora es generar confianza mediante demostraciones reales y ofrecer alertas más claras, contextualizadas y accionables. También se identifican necesidades de información comercial, visualización espacial del inmueble y seguimiento de mantenimiento.
 
-## Evidencia adjunta
+**Evidencia adjunta**
 
 | Evidencia | Enlace o archivo |
 |---|---|
 | Registro de respuestas | Contenido proporcionado por el equipo. |
 | Captura, audio o video de entrevista | [Ver grabación de la entrevista de validación](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221c576_upc_edu_pe/IQDVEOSLyf5YSJf3wSkuibECAVfvyNjf9yOPrV_5bJYcHqs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=daCWXf) |
+| **Captura del video** | <p align="center"><img src="assets/TFimg/entrevista-val-e01.png" alt="Captura de la entrevista a Yvon Cerrón (E-01)" width="420"></p> |
 | Consentimiento del entrevistado |  |
 
 
-### Entrevista 2
+#### Entrevista 2 (Segmento 2: Dueños de vivienda unifamiliar)
 
-## Ficha de entrevista
+**Ficha de entrevista**
 
 | Campo | Registro |
 |---|---|
@@ -4335,13 +5343,13 @@ La entrevista valida que SafeCore es comprensible y que su capacidad de detecci�
 | Consentimiento para registrar respuestas | Otorgado |
 | Objetivo | Conocer la percepción del usuario sobre las medidas de seguridad ante sismos e incendios, y validar la claridad, utilidad y oportunidades de mejora de SafeCore. |
 
-## Resumen de la entrevista
+**Resumen de la entrevista**
 
 Entrevista de validación remota realizada a Mario Augusto, propietario de una vivienda unifamiliar tradicional de dos pisos en Lima, con el objetivo de evaluar la claridad de la propuesta de valor en la Landing Page y la usabilidad de la Aplicación Web de SafeCore.
 
 Durante la sesión, el participante validó la necesidad de contar con un sistema autónomo capaz de actuar sin internet ni energía eléctrica ante el temor de evacuar a oscuras en hogares de múltiples niveles, señalando como principales oportunidades de mejora la incorporación de videos demostrativos y precios referenciales en la web, así como alertas más visibles con pasos de acción guiados, lenguaje cotidiano para los sensores y un plano esquemático de la vivienda dentro de la aplicación.
 
-### Preguntas y respuestas relevantes
+**Preguntas y respuestas relevantes**
 
 | Pregunta | Resumen de la respuesta |
 |---|---|
@@ -4351,7 +5359,7 @@ Durante la sesión, el participante validó la necesidad de contar con un sistem
 | ¿Qué debería mejorar el panel y las alertas? | El panel web necesita que las alarmas destaquen a primera vista, mostrando exactamente qué pasó, en qué piso ocurrió y qué medidas tomó el sistema. |
 | ¿Qué información adicional espera? | Le gustaría contar con un plano básico de la casa con la posición de los equipos, un acceso para pruebas rápidas y reportes del estado de las baterías. |
 
-## Hallazgos principales
+**Hallazgos principales**
 
 | Hallazgo | Evidencia de la entrevista | Implicancia para SafeCore |
 |---|---|---|
@@ -4365,7 +5373,7 @@ Durante la sesión, el participante validó la necesidad de contar con un sistem
 | El tecnicismo de los sensores aleja al usuario común. | Advierte que los nombres técnicos de los dispositivos confunden y prefiere estados sencillos y cotidianos. | Reemplazar las nomenclaturas complejas en la app por etiquetas comprensibles como "Normal", "Precaución" o "Alerta". |
 | Busca un control espacial de su propia vivienda. | Solicita un esquema visual o plano de la casa para supervisar el estado de los sensores habitación por habitación. | Evaluar la implementación de un mapa residencial interactivo para el monitoreo general en la aplicación. |
 
-## Decisiones y mejoras propuestas
+**Decisiones y mejoras propuestas**
 
 | Prioridad | Mejora propuesta | Producto afectado | Justificación |
 |---|---|---|---|
@@ -4377,21 +5385,34 @@ Durante la sesión, el participante validó la necesidad de contar con un sistem
 | Media | Publicar rangos estimados de inversión, tipos de kits residenciales y guías de instalación. | Landing Page | Resuelve las dudas presupuestales antes de que el cliente decida contactar al equipo. |
 | Baja | Agregar un registro histórico del estado operativo y alertas preventivas de batería por dispositivo. | Aplicación web y móvil | Brinda mayor autonomía en el seguimiento preventivo del sistema instalado en la casa. |
 
-## Conclusión
+**Conclusión**
 
 La entrevista valida que SafeCore es comprensible y que su capacidad de detección y respuesta automática resulta valiosa para un usuario potencial. La principal oportunidad de mejora es generar confianza mediante demostraciones reales y ofrecer alertas más claras, contextualizadas y accionables. También se identifican necesidades de información comercial, visualización espacial del inmueble y seguimiento de mantenimiento de los distintos dispositivos que puedan haber en casa.
 
-## Evidencia adjunta
+**Evidencia adjunta**
 
 | Evidencia | Enlace o archivo |
 |---|---|
 | Registro de respuestas | Contenido proporcionado por el equipo. |
 | Captura, audio o video de entrevista | [Ver grabación de la entrevista de validación](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202210104_upc_edu_pe/IQBnfucHyvwwQIs9oRBn1_t6Abrq6tf_E5x4jOYMjfeqn6Y?e=S2hVic&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| **Captura del video** | <p align="center"><img src="assets/TFimg/entrevista-val-e02.png" alt="Captura de la entrevista a Mario Augusto Puga Valera (E-02)" width="420"></p> |
 | Consentimiento del entrevistado | Otorgado |
 
-[Repetir la misma estructura para cada entrevista realizada.]
+#### Entrevistas pendientes de registro
 
-### Síntesis de las entrevistas
+El enunciado requiere de 3 a 5 entrevistas de validación por segmento. Las siguientes entrevistas completan el mínimo requerido y deben registrarse con la misma estructura de las entrevistas anteriores (ficha, resumen, preguntas y respuestas, hallazgos, decisiones y evidencia).
+
+| Código | Segmento | Nombres y apellidos | Edad | Distrito | Inicio en el video | Duración | URL del video (Microsoft Stream) |
+|---|---|---|---|---|---|---|---|
+| E-03 | Empresas inmobiliarias | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| E-04 | Empresas inmobiliarias | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| E-05 | Dueños de vivienda unifamiliar | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| E-06 | Dueños de vivienda unifamiliar | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+
+Video consolidado de validación: `upc-pre-202620-1asi0572-8725-SafeCore-validation-sprint-3.mp4` — [COMPLETAR: URL de Microsoft Stream]
+
+
+#### Síntesis de las entrevistas
 
 | Hallazgo recurrente | Evidencia observada | Impacto en el usuario | Acción propuesta o realizada |
 |---|---|---|---|
@@ -4403,7 +5424,7 @@ La entrevista valida que SafeCore es comprensible y que su capacidad de detecci�
 **Conclusión de la validación:**  
 Con dos entrevistas de validación registradas, se obtuvo evidencia preliminar de que la propuesta de valor de SafeCore es comprensible para un usuario potencial y de que la detección y respuesta automatizada, así como la operación local ante una posible interrupción de Internet, son percibidas como útiles. Esta evidencia respalda de forma inicial —no concluyente— las hipótesis de comprensión y utilidad de la solución.
 
-No se respalda todavía la hipótesis de que la interfaz actual comunica toda la información necesaria para actuar ante una emergencia: el participante solicitó alertas con mayor visibilidad, severidad, ubicación del evento, acciones ejecutadas y pasos recomendados. Tampoco existe evidencia suficiente para afirmar la aceptación de precios, la intención de compra o la facilidad de uso para todos los perfiles objetivo, porque la muestra comprende una sola entrevista.
+No se respalda todavía la hipótesis de que la interfaz actual comunica toda la información necesaria para actuar ante una emergencia: el participante solicitó alertas con mayor visibilidad, severidad, ubicación del evento, acciones ejecutadas y pasos recomendados. Tampoco existe evidencia suficiente para afirmar la aceptación de precios, la intención de compra o la facilidad de uso para todos los perfiles objetivo, porque la muestra comprende solo dos entrevistas.
 
 El equipo aprendió que la funcionalidad técnica debe acompañarse de evidencia visible y lenguaje accionable para generar confianza. Se priorizarán: (1) el detalle contextual de alertas y su jerarquía visual en la web y la app móvil; (2) una demostración verificable del funcionamiento de sensores, gateway y respuesta; (3) información comercial básica sobre equipos, instalación y cotización en la landing; y (4) nuevas entrevistas de validación con participantes de ambos segmentos antes de generalizar los hallazgos.
 
@@ -4415,67 +5436,342 @@ El equipo aprendió que la funcionalidad técnica debe acompañarse de evidencia
 
 
 
-## Conclusiones
+### 6.3.3. Evaluaciones según heurísticas
 
-- **Integración lograda en Sprint 2:** SafeCore cuenta con artefactos implementados para la Landing Page, la Aplicación Web, la Aplicación Móvil, el Backend y el Gateway Edge. El backend central expone la gestión de identidad, usuarios, ubicaciones, dispositivos, configuración, analítica, riesgos y emergencias; los clientes web y móvil consumen esos servicios, mientras que Edge recibe y conserva telemetría localmente.
+La evaluación se realizó a partir de las sesiones de validación registradas y de una revisión del equipo sobre la Landing Page y la Aplicación Web desplegadas, considerando heurísticas de usabilidad de Nielsen, principios de diseño inclusivo y criterios de arquitectura de información.
 
-- **Resiliencia de la telemetría:** El Gateway Edge incorpora autenticación por API key, persistencia local en SQLite, idempotencia por evento, reintentos y sincronización HTTPS. Este diseño reduce el riesgo de pérdida de lecturas durante una caída de conectividad entre la red local y el backend, aunque aún debe validarse con evidencia de ejecución física del ESP32.
+**UX Heuristics & Principles Evaluation**
+**Usability – Inclusive Design – Information Architecture**
 
-- **Interfaces de usuario y propuesta de valor:** La aplicación web cubre la administración de usuarios, ubicaciones, nodos, alertas, configuración y analítica; la aplicación móvil incorpora roles, telemetría, riesgos, emergencias y modo demostración. La landing comunica la propuesta de valor, funciona en español e inglés y declara una demo pública, pero su formulario es demostrativo y todavía no persiste solicitudes reales.
+| Campo | Detalle |
+|---|---|
+| CARRERA | Ingeniería de Software |
+| CURSO | Desarrollo de Soluciones IoT |
+| SECCIÓN | 8725 |
+| PROFESORES | León Baca, Marco Antonio |
+| AUDITOR | PrimeCore Group |
+| CLIENTE(S) | Yvon Cerrón (E-01); Puga Valera, Mario Augusto (E-02) [COMPLETAR: agregar participantes de E-03 en adelante] |
 
-- **Trazabilidad de los repositorios:** La revisión de los repositorios publicados confirma los artefactos técnicos de [Landing SafeCore](https://github.com/PrimeCoreGroup/Landing_SafeCore), [SafeCore Edge](https://github.com/PrimeCoreGroup/SafeCore-edge), [WebApp SafeCore](https://github.com/PrimeCoreGroup/webApp-SafeCore), [SafeCore Backend](https://github.com/PrimeCoreGroup/SafeCore-backend) y [SafeCore App Móvil](https://github.com/PrimeCoreGroup/SafeCore-AppMovil). Esta evidencia sustenta la implementación; no sustituye reportes de pruebas ejecutadas ni verificación de despliegue.
+**SITE o APP A EVALUAR:** SafeCore — Landing Page (https://primecoregroup.github.io/Landing_SafeCore/) y Aplicación Web (https://web-app-safe-core-ju3w.vercel.app/).
 
-- **Validación con usuarios:** La entrevista de validación registrada proporciona evidencia preliminar de comprensión y utilidad percibida, pero no permite generalizar los resultados a todos los segmentos. El principal aprendizaje es que la automatización debe explicarse mediante alertas contextualizadas y demostraciones verificables para generar confianza.
+**TAREAS A EVALUAR:**
 
-- **Estado de calidad y despliegue:** Existen suites y comandos de prueba documentados para Edge y móvil, además de configuración de despliegue para backend, web y landing. Sin embargo, el informe no dispone todavía de resultados de consola, reportes CI, capturas de despliegue, prueba integral web–backend–Edge ni prueba física del ESP32. Por ello, el Sprint 2 demuestra implementación e integración de código, pero deja pendiente la evidencia formal de operación extremo a extremo.
+El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas:
 
----
+1. Comprender la propuesta de valor de SafeCore en la Landing Page.
+2. Solicitar una demo o acceder a la plataforma desde la Landing Page.
+3. Iniciar sesión en la Aplicación Web.
+4. Revisar el estado general del sistema en el panel principal.
+5. Encontrar una alerta activa, revisar su detalle y resolverla.
+6. Consultar el estado de un nodo y de sus sensores.
+7. Consultar la analítica de eventos por periodo.
 
-## Recomendaciones para el siguiente sprint
+No están incluidas en esta versión de la evaluación las siguientes tareas:
 
-- **Ejecutar y adjuntar pruebas reproducibles:** Registrar la salida de las suites de Edge y móvil, la compilación de la web y una prueba manual guiada de los flujos críticos. Cada caso debe incluir fecha, versión o commit, pasos, resultado obtenido y evidencia.
+1. Ejecución de simulacros y pruebas de actuadores.
+2. Gestión de usuarios y asignación de propiedades.
+3. Flujos de la aplicación móvil.
+4. Configuración del gateway Edge.
 
-- **Completar la validación extremo a extremo:** Realizar una prueba con ESP32, Gateway Edge, backend y al menos un cliente. Verificar recepción de lecturas, persistencia durante una caída de Internet, reintento, sincronización y visualización de la alerta o telemetría.
+**ESCALA DE SEVERIDAD:**
 
-- **Formalizar el despliegue:** Publicar y documentar la URL de la aplicación web, verificar el estado de salud del backend, registrar la versión desplegada y adjuntar capturas o logs. Para Edge, documentar el entorno de prueba sin exponer secretos ni direcciones privadas.
+| Nivel | Descripción |
+|---|---|
+| 1 | Problema superficial: puede ser fácilmente superado por el usuario u ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
+| 2 | Problema menor: puede ocurrir un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja resolverlo de cara al siguiente release. |
+| 3 | Problema mayor: ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
+| 4 | Problema muy grave: un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
 
-- **Priorizar las mejoras halladas en la entrevista:** Incorporar en las alertas la severidad, ubicación, acciones automáticas ejecutadas y pasos sugeridos. Añadir una demostración del funcionamiento y una explicación inicial de equipos, instalación y cotización en la landing.
+**TABLA RESUMEN:**
 
-- **Ampliar la validación con usuarios:** Realizar entrevistas adicionales con participantes de los segmentos B2B y B2C. Registrar el mismo guion, evidencia y resultados para distinguir hallazgos recurrentes de observaciones individuales.
+| # | Problema | Escala de severidad | Heurística / Principio violado(a) |
+|---|---|---|---|
+| 1 | Las alertas críticas no destacan visualmente en el panel principal. | 3 | Usability: Visibilidad del estado del sistema |
+| 2 | El detalle de la alerta no indica qué hizo el sistema ni qué pasos seguir. | 3 | Usability: Ayuda a los usuarios a reconocer, diagnosticar y recuperarse de errores |
+| 3 | Los nombres técnicos de los sensores y sus valores no son comprensibles para usuarios no técnicos. | 3 | Usability: Coincidencia entre el sistema y el mundo real |
+| 4 | No existe una vista espacial (plano) que ubique los sensores y el evento en el inmueble. | 2 | Information Architecture: Is it findable? |
+| 5 | La Landing Page no muestra evidencia del funcionamiento real (video o demostración). | 3 | Inclusive Design: Proporciona experiencias comparables |
+| 6 | La Landing Page no informa costos referenciales, kits ni requisitos de instalación. | 2 | Information Architecture: Is it findable? |
+| 7 | Los enlaces "Términos y condiciones" y "Política de privacidad" del footer no llevan a ningún contenido. | 3 | Information Architecture: Is it usable? |
+| 8 | Antes del Sprint 3 no era posible verificar la contraseña escrita en el login. | 1 | Usability: Prevención de errores |
+| 9 | La interfaz de la Aplicación Web está solo en español, mientras la Landing Page ofrece español e inglés. | 2 | Usability: Consistencia y estándares |
 
-- **Conectar los elementos demostrativos con servicios reales:** Evaluar la conexión del formulario de contacto de la landing y de los flujos pendientes de la app móvil con servicios de backend, definiendo manejo de errores, privacidad y trazabilidad de solicitudes.
+**DESCRIPCIÓN DE PROBLEMAS:**
 
-- **Mejorar la gestión de evidencias y colaboración:** Mantener un tablero de tareas, responsables, revisiones y decisiones del sprint; enlazar issues, pull requests, commits, resultados CI y material de la demo en el informe. Esto permitirá demostrar con precisión la participación del equipo y el estado de cada entregable.
+**PROBLEMA #1: Las alertas críticas no destacan visualmente en el panel principal**
 
+Severidad: 3
+
+Heurística violada: Usability - Visibilidad del estado del sistema
+
+Problema: Los dos participantes señalaron que las alertas se muestran con el mismo peso visual que el resto de la información del panel, por lo que una emergencia puede pasar desapercibida o tomar tiempo encontrarla.
+
+![heur-panel](assets/TFimg/web-panel-principal.jpg)
+
+**Panel principal de la Aplicación Web.**
+
+
+Recomendación: Mostrar las alertas críticas en un banner persistente en la parte superior, con color de severidad, ícono y contador, y ordenarlas por severidad y fecha.
+
+**PROBLEMA #2: El detalle de la alerta no indica qué hizo el sistema ni qué pasos seguir**
+
+Severidad: 3
+
+Heurística violada: Usability - Ayuda a los usuarios a reconocer, diagnosticar y recuperarse de errores
+
+Problema: Ambos participantes pidieron que cada alerta responda qué ocurrió, dónde ocurrió (piso o zona), qué acciones automáticas ejecutó el sistema y qué debe hacer la persona.
+
+![heur-alertas](assets/TFimg/web-alertas.jpg)
+
+**Listado de alertas de la Aplicación Web.**
+
+
+Recomendación: Estructurar el detalle de alerta en cuatro bloques: evento y severidad, ubicación, acciones ejecutadas por los actuadores y pasos recomendados según el protocolo.
+
+**PROBLEMA #3: Los nombres técnicos de los sensores no son comprensibles**
+
+Severidad: 3
+
+Heurística violada: Usability - Coincidencia entre el sistema y el mundo real
+
+Problema: El participante E-02 indicó que las nomenclaturas técnicas (por ejemplo, valores ADC de gas o ejes del acelerómetro) confunden a un propietario sin conocimientos técnicos.
+
+![heur-nodos](assets/TFimg/web-nodos.jpg)
+
+**Módulo de nodos de la Aplicación Web.**
+
+
+Recomendación: Mostrar primero un estado semántico (Normal, Precaución, Alerta) junto con la zona del sensor, y dejar el valor técnico como detalle secundario.
+
+**PROBLEMA #4: No existe una vista espacial del inmueble**
+
+Severidad: 2
+
+Heurística violada: Information Architecture - Is it findable?
+
+Problema: Los participantes solicitaron un plano del edificio o vivienda con la posición de los sensores y las rutas de evacuación para ubicar rápidamente el foco del peligro.
+
+Recomendación: Incorporar en el roadmap un módulo de plano por propiedad y zona, reutilizando la jerarquía Propiedad → Zona → Nodo ya existente en el backend.
+
+**PROBLEMA #5: La Landing Page no muestra evidencia del funcionamiento real**
+
+Severidad: 3
+
+Heurística violada: Inclusive Design - Proporciona experiencias comparables
+
+Problema: Ambos participantes manifestaron que necesitan ver un video o demostración real para confiar en que el sistema responde ante un sismo o incendio.
+
+Recomendación: Incrustar el Video About-the-Product en la Landing Page, con subtítulos, y agregar clips del prototipo físico en funcionamiento.
+
+**PROBLEMA #6: La Landing Page no informa costos ni requisitos de instalación**
+
+Severidad: 2
+
+Heurística violada: Information Architecture - Is it findable?
+
+Problema: Los participantes no encontraron información sobre precios referenciales, kits disponibles ni si la instalación requiere obras.
+
+Recomendación: Agregar en la sección de planes rangos de precio, el contenido de cada kit y los pasos de instalación.
+
+**PROBLEMA #7: Enlaces de términos y privacidad sin contenido**
+
+Severidad: 3
+
+Heurística violada: Information Architecture - Is it usable?
+
+Problema: En el footer de la Landing Page, los enlaces "Términos y condiciones" y "Política de privacidad" apuntan a `#` y no muestran contenido. Además de ser un problema de navegación, afecta la transparencia exigida por el código de ética profesional.
+
+Recomendación: Publicar las páginas de términos y condiciones y de política de privacidad, y enlazarlas desde el footer de la Landing Page y de las aplicaciones.
+
+**PROBLEMA #8: No era posible verificar la contraseña escrita**
+
+Severidad: 1
+
+Heurística violada: Usability - Prevención de errores
+
+Problema: Los campos de contraseña no permitían mostrar lo escrito, lo que provocaba errores de ingreso, sobre todo en el cambio obligatorio de contraseña.
+
+Recomendación: Resuelto en el Sprint 3 con el componente `PasswordInput` (commit `443d066`), que agrega un botón para mostrar u ocultar la contraseña.
+
+**PROBLEMA #9: Aplicación Web solo en español**
+
+Severidad: 2
+
+Heurística violada: Usability - Consistencia y estándares
+
+Problema: La Landing Page permite cambiar entre español e inglés, pero la Aplicación Web no ofrece selector de idioma, lo que rompe la consistencia de la experiencia y el requisito de internacionalización (en_US y es_419).
+
+Recomendación: Incorporar i18n en la Aplicación Web con inglés como idioma por defecto y español latinoamericano como alternativa.
+
+## 6.4. Video About-the-Product
+
+El Video About-the-Product está dirigido a los visitantes de la Landing Page (administradores de edificios de empresas inmobiliarias y propietarios de vivienda) que desean conocer el modelo de negocio y las características de SafeCore, y a los usuarios de las aplicaciones que quieren entender cómo el sistema los ayuda antes, durante y después de una emergencia. El tono es serio, cercano y sereno, coherente con el tono definido en la guía de estilos: transmite tranquilidad y confianza sin generar alarma.
+
+El video presenta la propuesta de valor de SafeCore y recorre la Landing Page y los productos de la solución, mostrando cómo el sistema detecta riesgos, responde de forma autónoma y permite monitorear el inmueble desde las aplicaciones.
+
+![video-about-the-product](assets/TFimg/video-about-the-product.png)
+
+**Captura del Video About-the-Product SafeCore publicado en Microsoft Stream.**
+
+| Dato | Valor |
+|---|---|
+| Nombre del archivo | upc-pre-202620-1asi0572-8725-SafeCore-about-the-product-sprint-3.mp4 |
+| URL en Microsoft Stream | https://upcedupe-my.sharepoint.com/personal/u20201e781_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20201e781%5Fupc%5Fedu%5Fpe%2FDocuments%2FWhatsApp%20Video%202026%2D12%2D01%20at%203%2E33%2E08%20PM%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ef3e79882%2D3505%2D49ec%2D98d2%2Db40ac66d5f29 |
+| URL en YouTube (incrustado en la Landing Page) | https://youtu.be/u2KvY8Nze1c |
+| Duración | 02:50 |
+
+<div style="page-break-after: always;"></div>
+
+# Conclusiones
+
+## Conclusiones y recomendaciones
+
+**Conclusiones**
+
+1. **Problem Statement.** El trabajo confirmó que el principal dolor de ambos segmentos es la dependencia de la reacción humana durante una emergencia. Los participantes de needfinding y de validación describieron la evacuación a oscuras, las puertas bloqueadas y el nerviosismo como los riesgos que más les preocupan, y valoraron que SafeCore actúe en el propio inmueble. La brecha planteada —sistemas que notifican pero no actúan, y que dependen de Internet— fue reconocida por los usuarios sin que el equipo la sugiriera.
+
+2. **Assumptions frente al comportamiento real.**
+   - *Valoración de la respuesta autónoma (Business Assumption):* respaldada. Ambos participantes de validación destacaron la automatización y la operación sin Internet ni energía comercial como lo más convincente del producto.
+   - *Confianza en la ejecución offline (User Outcome Assumption):* respaldada en la percepción del usuario y en el diseño técnico: el gateway Edge conserva las lecturas en SQLite y las sincroniza al recuperar la conexión. Falta registrar la prueba física completa con caída de Internet.
+   - *Usuarios no técnicos (User Assumption):* respaldada con un matiz: los usuarios necesitan estados semánticos y ubicación, no valores de sensores; la interfaz actual todavía muestra nomenclatura técnica.
+   - *Disposición de pago (Business Assumption):* no validada. Los participantes pidieron conocer precios y kits antes de opinar sobre la compra, por lo que esta creencia sigue abierta.
+
+3. **Hypothesis Statements.**
+   - *H2 (dashboard de monitoreo):* evidencia parcial. El panel y el estado por sensor se comprenden, pero las alertas deben destacar más; la métrica de uso semanal requiere un piloto con administradores reales.
+   - *H4 (alertas contextualizadas):* no respaldada aún en la versión actual. Ambos participantes pidieron que la alerta indique qué ocurrió, dónde, qué hizo el sistema y qué hacer, lo que confirma la hipótesis como necesidad pero no como funcionalidad lograda.
+   - *H5 (operación offline):* respaldada a nivel de diseño e implementación (cola local, reintentos, idempotencia y reporte de salud); la métrica de retención requiere clientes reales.
+   - *H1, H3 y H6 (evacuación, pruebas de actuadores y reportes):* no pudieron medirse porque requieren un piloto en edificios reales. La maqueta del Sprint 3 permitió comprobar la respuesta local del ESP32 (relé, LED, buzzer y servomotores de puerta) ante un evento simulado, pero no medir tiempos de evacuación con personas. En la versión actual el gateway reporta los actuadores como `Disconnected` hasta contar con esa verificación, lo que evita afirmar un funcionamiento no comprobado.
+
+4. **Criterios de éxito.** Los criterios de éxito del problem statement (uso semanal del panel, pruebas mensuales, reducción del tiempo de evacuación y conversión de la landing) son métricas de adopción que no pueden medirse con un prototipo académico. Lo que sí se logró es la base técnica para medirlos: la solución está desplegada de extremo a extremo (Landing Page, Aplicación Web, Backend, Aplicación Móvil y Gateway Edge con el prototipo ESP32) y registra el historial y la analítica necesarios.
+
+5. **Proceso y equipo.** La organización por bounded contexts y por productos permitió que los integrantes avanzaran en paralelo con contratos estables entre backend, clientes y gateway. Como aprendizaje, el equipo reconoce que la evidencia de pruebas, despliegue y colaboración debe registrarse durante el sprint y no al final.
+
+**Recomendaciones (Roadmap)**
+
+| Horizonte | Recomendación | Producto |
+|---|---|---|
+| Corto plazo | Rediseñar la alerta con severidad, ubicación, acciones ejecutadas y pasos recomendados, y destacarla en un banner persistente. | Aplicación Web y Móvil |
+| Corto plazo | Publicar términos y condiciones y política de privacidad, y enlazarlos en el footer de todos los productos. | Landing Page y Aplicaciones |
+| Corto plazo | Incorporar i18n (en_US por defecto y es_419) en la Aplicación Web, como ya existe en la Landing Page. | Aplicación Web |
+| Corto plazo | Incrustar el Video About-the-Product y agregar precios referenciales, kits y requisitos de instalación. | Landing Page |
+| Mediano plazo | Verificar físicamente los actuadores (relé, LED, buzzer) y reportar su estado real desde el gateway. | Edge Gateway y firmware |
+| Mediano plazo | Agregar soporte de `event_id` en el backend para evitar lecturas duplicadas en la nube tras un reintento. | Backend |
+| Mediano plazo | Enviar notificaciones push y SMS reales mediante Firebase Cloud Messaging y Twilio. | Backend y Aplicación Móvil |
+| Largo plazo | Plano interactivo del inmueble con sensores y rutas de evacuación. | Aplicación Web y Móvil |
+| Largo plazo | Piloto con al menos 5 edificios para medir H1, H2, H3 y H6. | Toda la solución |
+
+## Video About-the-Team
+
+**Enlace del video About-the-Team:**
+
+<https://youtu.be/oeviDBGHwY0>
+
+<div style="page-break-after: always;"></div>
 
 # Bibliografía
 
-- SkyAlert. (2026, 8 de mayo). *Actualización: Sismos en Venezuela 2026*. SkyAlert. https://skyalert.mx/articulos/actualizacion-sismos-venezuela-2026
-- Infobae. (2026, 11 de septiembre). *Un mes después del terremoto volvió a temblar en el Pacífico: sismo de 4.5 con epicentro en el Chocó se sintió en Cali, Pereira y Manizales*. Infobae. https://www.infobae.com/colombia/2026/09/11/un-mes-despues-del-terremoto-volvio-a-teblar-en-el-pacifico-sismo-de-45-con-epicentro-en-el-choco-se-sintio-en-cali-pereira-y-manizales/
-- El Comercio. (2026, 22 de julio). *Perú registra 477 sismos en lo que va del 2026 y 21 superaron la magnitud 5: Las regiones con más temblores este año*. El Comercio. https://elcomercio.pe/lima/sucesos/peru-registra-477-sismos-en-lo-que-va-del-2026-y-21-superaron-la-magnitud-5-las-regiones-con-mas-temblores-noticia/
-- Chequeado. (2024, 28 de junio). *Sismo de magnitud 7,2 en Perú: 5 preguntas y respuestas para entender qué pasó*. Chequeado. https://chequeado.com/el-explicador/sismo-de-magnitud-7-2-en-peru-5-preguntas-y-respuestas-para-entender-que-paso/
 - Arce, J. (2026, 9 de septiembre). *¿Hoy hay más sismos en Perú que antes? Las cifras oficiales del IGP despejan la interrogante*. Infobae Perú. https://www.infobae.com/peru/2026/09/09/hoy-hay-mas-sismos-en-peru-que-antes-las-cifras-oficiales-del-igp-despejan-la-interrogante/
+- Asociación de Empresas de Productos Eléctricos del Perú & Infobae. (2025, 5 de agosto). *Red eléctrica al borde del colapso: 70% de incendios en hogares son de origen eléctrico*. Infobae Perú. https://www.infobae.com/peru/2025/08/05/red-electrica-al-borde-del-colapso-70-de-incendios-en-hogares-son-de-origen-electrico-pero-se-requieren-us31000-millones-para-solucionarlo/
+- Brandolini, A. (2021). *Introducing EventStorming*. Leanpub. https://leanpub.com/introducing_eventstorming
+- Brown, S. (s.f.). *The C4 model for visualising software architecture*. Recuperado el 30 de noviembre de 2026, de https://c4model.com/
+- Chequeado. (2024, 28 de junio). *Sismo de magnitud 7,2 en Perú: 5 preguntas y respuestas para entender qué pasó*. https://chequeado.com/el-explicador/sismo-de-magnitud-7-2-en-peru-5-preguntas-y-respuestas-para-entender-que-paso/
+- Conventional Commits. (s.f.). *Conventional Commits 1.0.0*. Recuperado el 30 de noviembre de 2026, de https://www.conventionalcommits.org/
+- Cuerpo General de Bomberos Voluntarios del Perú. (2026). *Reporte de emergencias atendidas por tipo de siniestro en el Perú*. https://www.bomberosperu.gob.pe/
+- Driessen, V. (2010, 5 de enero). *A successful Git branching model*. nvie.com. https://nvie.com/posts/a-successful-git-branching-model/
+- El Comercio. (2026, 22 de julio). *Perú registra 477 sismos en lo que va del 2026 y 21 superaron la magnitud 5: Las regiones con más temblores este año*. https://elcomercio.pe/lima/sucesos/peru-registra-477-sismos-en-lo-que-va-del-2026-y-21-superaron-la-magnitud-5-las-regiones-con-mas-temblores-noticia/
+- Electro Oriente. (2025, 5 de septiembre). *Campañas: Casa Segura*. Plataforma Digital Única del Estado Peruano. https://www.gob.pe/institucion/elor/campa%C3%B1as/113956-casa-segura
+- Evans, E. (2003). *Domain-Driven Design: Tackling complexity in the heart of software*. Addison-Wesley.
+- Gothelf, J., & Seiden, J. (2021). *Lean UX: Creating great products with agile teams* (3.ª ed.). O’Reilly Media.
+- Infobae. (2026, 11 de septiembre). *Un mes después del terremoto volvió a temblar en el Pacífico: sismo de 4.5 con epicentro en el Chocó se sintió en Cali, Pereira y Manizales*. https://www.infobae.com/colombia/2026/09/11/un-mes-despues-del-terremoto-volvio-a-teblar-en-el-pacifico-sismo-de-45-con-epicentro-en-el-choco-se-sintio-en-cali-pereira-y-manizales/
+- Instituto Nacional de Defensa Civil. (2024). *Informes y publicaciones sobre reducción de riesgo de desastres y vulnerabilidad sísmica*. https://www.gob.pe/indeci
 - Mendoza Talledo, V. (2026, 16 de agosto). *¿Qué tan preparado está Perú ante un terremoto de gran magnitud? Indeci explica las principales vulnerabilidades y qué hacer ante un sismo*. Infobae Perú. https://www.infobae.com/peru/2026/08/16/que-tan-preparado-esta-peru-ante-un-terremoto-de-gran-magnitud-indeci-explica-las-principales-vulnerabilidades-y-que-hacer-ante-un-sismo/
+- Nielsen, J. (2024, 30 de enero). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+- Preston-Werner, T. (s.f.). *Semantic Versioning 2.0.0*. Recuperado el 30 de noviembre de 2026, de https://semver.org/
+- Schwaber, K., & Sutherland, J. (2020). *The Scrum Guide*. https://scrumguides.org/scrum-guide.html
+- SkyAlert. (2026, 8 de mayo). *Actualización: Sismos en Venezuela 2026*. https://skyalert.mx/articulos/actualizacion-sismos-venezuela-2026
+- Vernon, V. (2013). *Implementing Domain-Driven Design*. Addison-Wesley.
 - Wesler. (s.f.). *La causa más común de incendios en el Perú*. Recuperado el 9 de septiembre de 2026, de https://www.wesler.com.pe/la-causa-mas-comun-de-incendios-en-el-peru/
-- Asociación de Empresas de Productos Eléctricos del Perú (EPEI Perú) & Infobae. (2025, 5 de agosto). Red eléctrica al borde del colapso: 70% de incendios en hogares son de origen eléctrico. Infobae Perú. https://www.infobae.com/peru/2025/08/05/red-electrica-al-borde-del-colapso-70-de-incendios-en-hogares-son-de-origen-electrico-pero-se-requieren-us31000-millones-para-solucionarlo/
-- Cuerpo General de Bomberos Voluntarios del Perú (CGBVP). (2026). Reporte de emergencias atendidas por tipo de siniestro en el Perú. Plataforma Oficial del CGBVP. https://www.bomberosperu.gob.pe/
-- Electro Oriente & Programa Casa Segura. (2025, 5 de septiembre). Campañas: Casa Segura. Plataforma Digital Única del Estado Peruano (gob.pe). https://www.gob.pe/institucion/elor/campa%C3%B1as/113956-casa-segura
-- Instituto Nacional de Defensa Civil (INDECI) & CISMID. (2024). Informes y publicaciones sobre reducción de riesgo de desastres y vulnerabilidad sísmica. Plataforma del Estado Peruano (gob.pe). https://www.gob.pe/indeci
+
+<div style="page-break-after: always;"></div>
 
 # Anexos
-# Landing Page
 
-https://primecoregroup.github.io/Landing_SafeCore/
+## Anexo A: Videos de Exposiciones
 
-# Aplicación Web
+**Video de exposición AV1:**
 
-https://web-app-safe-core-ju3w.vercel.app/
+<https://upcedupe-my.sharepoint.com/personal/u20201e781_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20201e781%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0572%2D8725%2DSafeCore%2Dexpo%2Dav1%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ebe8633e2%2D2e18%2D414e%2D95b7%2D83edb487f886>
 
-## Anexo A: 
-# Video Exposición AV1 
-https://upcedupe-my.sharepoint.com/personal/u20201e781_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20201e781%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0572%2D8725%2DSafeCore%2Dexpo%2Dav1%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ebe8633e2%2D2e18%2D414e%2D95b7%2D83edb487f886
+**Video de exposición TB1:**
 
-### Video de exposición TB1
+<https://youtu.be/giiYaDpfPjQ>
 
-https://youtu.be/giiYaDpfPjQ
+**Video de exposición AV2:**
 
+<https://youtu.be/CcbipoPdc4M>
+
+**Video de exposición TB2:**
+
+[COMPLETAR: URL del video de exposición TB2]
+
+<div style="page-break-after: always;"></div>
+
+## Anexo B: Productos desplegados y repositorios
+
+**Landing Page:**
+
+<https://primecoregroup.github.io/Landing_SafeCore/>
+
+**Aplicación Web:**
+
+<https://web-app-safe-core-ju3w.vercel.app/>
+
+**Backend Services (Swagger UI):**
+
+<https://backend-safecore.onrender.com/swagger/index.html>
+
+**Aplicación Móvil (APK):**
+
+<https://github.com/PrimeCoreGroup/SafeCore-AppMovil/releases/latest>
+
+**Repositorios de la organización:**
+
+<https://github.com/PrimeCoreGroup/Landing_SafeCore>
+
+<https://github.com/PrimeCoreGroup/webApp-SafeCore>
+
+<https://github.com/PrimeCoreGroup/SafeCore-backend>
+
+<https://github.com/PrimeCoreGroup/SafeCore-AppMovil>
+
+<https://github.com/PrimeCoreGroup/SafeCore-edge>
+
+**Simulación del dispositivo IoT (Wokwi):**
+
+<https://wokwi.com/projects/477339954756526081>
+
+<div style="page-break-after: always;"></div>
+
+## Anexo C: Términos y condiciones de servicio
+
+El siguiente texto se redactó para publicarse en la Landing Page y en las aplicaciones de SafeCore, enlazado desde el footer de cada producto. Su redacción considera los principios del Código de Ética de Ingeniería de Software de ACM/IEEE (actuar en interés del público, del cliente y del producto, con juicio profesional honesto) y del Código de Ética del Colegio de Ingenieros del Perú.
+
+**1. Objeto del servicio.** SafeCore es una solución IoT de detección y respuesta automática ante sismos, incendios y fugas de gas, compuesta por dispositivos instalados en el inmueble (nodo Edge, sensores y actuadores), una plataforma web, una aplicación móvil y servicios en la nube operados por PrimeCore Group.
+
+**2. Alcance y limitaciones.** SafeCore es un sistema complementario de seguridad. No reemplaza los sistemas de protección contra incendios exigidos por la normativa vigente, los planes de evacuación, la señalización ni la intervención de los servicios de emergencia (Cuerpo General de Bomberos Voluntarios del Perú, Policía Nacional, INDECI). La efectividad de la respuesta depende de la correcta instalación, alimentación eléctrica, respaldo de batería y mantenimiento de los dispositivos.
+
+**3. Funcionamiento sin conexión.** Los protocolos de respuesta local del nodo Edge están diseñados para operar sin Internet. Las funciones de monitoreo remoto, notificaciones e historial requieren conectividad y pueden verse retrasadas mientras esta no esté disponible.
+
+**4. Cuentas y responsabilidades del usuario.** El titular de la cuenta es responsable de mantener la confidencialidad de sus credenciales, asignar los roles adecuados a los usuarios de su propiedad, mantener actualizados sus datos de contacto y no manipular, desconectar ni modificar los dispositivos fuera de las indicaciones de PrimeCore Group.
+
+**5. Mantenimiento y pruebas.** El usuario se compromete a atender los avisos de batería baja, falla o mantenimiento que emite la plataforma y a realizar periódicamente las pruebas de actuadores y simulacros disponibles.
+
+**6. Protección de datos personales.** PrimeCore Group trata los datos personales (nombres, correo, teléfono, ubicación del inmueble) y las lecturas de los sensores únicamente para prestar el servicio, enviar alertas y generar reportes para el titular, conforme a la Ley N.° 29733, Ley de Protección de Datos Personales del Perú, y su reglamento. Los datos no se venden ni se ceden a terceros con fines comerciales. El titular puede ejercer sus derechos de acceso, rectificación, cancelación y oposición escribiendo a los canales de contacto publicados en la Landing Page.
+
+**7. Seguridad de la información.** Las comunicaciones entre el gateway Edge, la plataforma y las aplicaciones se cifran mediante HTTPS; las contraseñas se almacenan con funciones de hash y los dispositivos se autentican con credenciales propias.
+
+**8. Transparencia.** PrimeCore Group informará de forma clara el estado real de los dispositivos y no presentará como operativo un componente cuyo funcionamiento no haya sido verificado.
+
+**9. Disponibilidad y cambios del servicio.** PrimeCore Group procurará la máxima disponibilidad de la plataforma, pero podrá realizar mantenimientos programados que se comunicarán con anticipación. Los cambios en estos términos se notificarán a los titulares antes de su entrada en vigencia.
+
+**10. Legislación aplicable.** Estos términos se rigen por las leyes de la República del Perú.
