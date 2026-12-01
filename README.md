@@ -3832,274 +3832,225 @@ Durante este sprint, el equipo de desarrollo trabajó de forma colaborativa en l
 **GitHub Insights del repositorio SafeCore.**
 
 
-# 6.2.2. Sprint 2
+#### 6.2.2. Sprint 2
 
-## 6.2.2.1. Sprint Planning 2
+Durante el segundo sprint, el equipo integró los productos de SafeCore en una solución conectada de extremo a extremo. El Backend Services se amplió para la administración de usuarios, ubicaciones, nodos y configuración; la Aplicación Web de administración pasó de datos de ejemplo a consumir la API real; se desarrolló la aplicación móvil por roles; y se incorporó el gateway Edge, que recibe las lecturas del ESP32, las conserva ante cortes de Internet y las sincroniza con el backend. La entrega del sprint fue el jueves 19 de noviembre de 2026.
 
-**Objetivo del Sprint 2:**  
-Integrar la solución SafeCore de extremo a extremo: backend con gestión de usuarios, ubicaciones, nodos y riesgos; consola web administrativa; aplicación móvil por roles; y gateway Edge para recibir, preservar y sincronizar telemetría del ESP32 sin modificar sus alarmas físicas locales.
+##### 6.2.2.1. Sprint Planning 2
 
-**Duración del sprint:**  
-
-06/11/2026 – 11/11/2026
-
+El objetivo del sprint planning fue definir cómo integrar los productos construidos en el Sprint 1 con la aplicación móvil y el gateway Edge, seleccionando del Product Backlog las historias de usuario que dependen de esa integración.
 
 | Campo | Detalle |
-|---|---|
-| Sprint # | Sprint 2 |
-| Sprint Planning Background | Integración de los productos SafeCore y de la telemetría Edge. |
-| Date | 06/11/2026–11/11/2026 |
-| Prepared By | Taquiri Calderón, Jhunior Giussepe  |
-| Attendees (to planning meeting) | Taquiri Calderón; Jhunior Giussepe; Lagos Rivera Kael Valentino; Gonzalez Custodio Carlos Alberto; Tasayco Almonacid Rafael Augusto; Tasayco Osorio Raúl Hiroshi; Inga Hernandez Ayrton Damian; Huaman De La Cruz Jean Pool. *(Lista tomada del Sprint 1; confirmar asistencia en Sprint 2).* |
-| Sprint n – 1 Review Summary | En el Sprint 1 se desarrolló la primera versión de la Landing Page, Aplicación Web y Backend Services. |
-| Sprint n – 1 Retrospective Summary | No se encontró un acta de retrospectiva del Sprint 1 en los repositorios revisados. |
-| Sprint n Goal | Integrar la solución SafeCore: backend con gestión de usuarios, ubicaciones, nodos y riesgos; consola web administrativa; aplicación móvil por roles; y gateway Edge para recibir, preservar y sincronizar telemetría del ESP32 sin modificar sus alarmas físicas locales. |
-| Sprint n Velocity | No calculable: no se cuenta con acta ni con resultados de cierre que registren puntos completados. |
-| Sum of Story Points | No registrado para el Sprint 2. |
+| ----- | ------- |
+| **Sprint #** | Sprint 2 |
+| **Sprint Planning Background** | |
+| Date | 06/11/2026 (inicio del sprint) |
+| Sprint Review | 19/11/2026 |
+| Prepared By | Taquiri Calderón, Jhunior Giussepe |
+| Attendees (to planning meeting) | Taquiri Calderón Jhunior Giussepe, Lagos Rivera Kael Valentino, Gonzalez Custodio Carlos Alberto, Tasayco Almonacid Rafael Augusto, Tasayco Osorio Raúl Hiroshi, Inga Hernandez Ayrton Damian, Huaman De La Cruz Jean Pool |
+| **Sprint n – 1 Review Summary** | En el Sprint 1 se desarrolló la primera versión de la Landing Page, la Aplicación Web y los Backend Services, desplegados en GitHub Pages, Vercel y Render. |
+| **Sprint n – 1 Retrospective Summary** | Las historias que el Sprint 1 dejó para los siguientes sprints (autenticación, perfiles de inmueble y funcionamiento Edge) se incorporaron en este sprint. |
+| **Sprint Goal & User Stories** | |
+| Sprint n Goal | Integrar la solución SafeCore: Backend con gestión de usuarios, ubicaciones, nodos y configuración; Aplicación Web conectada a la API real; aplicación móvil por roles; y gateway Edge para enviar la telemetría del ESP32 al backend. |
 
-**Resultado esperado:** API integrada; SPA administrativa conectada; app Flutter conectada con modo demostración; gateway local Flask/SQLite con sincronización HTTPS; y evidencia de pruebas, ejecución y despliegue.
+##### 6.2.2.2. Aspect Leaders and Collaborators
 
+| Aspecto | Líder | Colaboradores |
+| ------- | ----- | ------------- |
+| Landing Page | Taquiri Calderón, Jhunior Giussepe | Huaman De La Cruz, Jean Pool |
+| Aplicación Web | Inga Hernandez, Ayrton Damian | Gonzalez Custodio, Carlos Alberto |
+| Backend Services | Tasayco Osorio, Raúl Hiroshi | Tasayco Almonacid, Rafael Augusto |
+| Aplicación Móvil | Charlie404 | Tasayco Osorio, Raúl Hiroshi |
+| Gateway y firmware Edge | Gonzalez Custodio, Carlos Alberto | Tasayco Osorio, Raúl Hiroshi |
+| Despliegue (Deployment) | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino |
+| Documentación del informe | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino |
 
+##### 6.2.2.3. Sprint Backlog 2
 
+Durante este sprint se desarrollaron las funcionalidades de integración entre el Backend, la Aplicación Web, la aplicación móvil y el gateway Edge. La Landing Page no tuvo cambios en este sprint.
 
-## 6.2.2.2. Aspect Leaders and Collaborators
+| User Story Id | User Story Title | Task Id | Task Title | Assigned To | Status |
+| ------------- | ---------------- | ------- | ---------- | ----------- | ------ |
+| US17 | API de autenticación | T10 | Implementar la autenticación con JWT, los roles (Administrator, Operator, Responder y Resident) y el cambio obligatorio de contraseña en el Backend | Tasayco Osorio, Raúl Hiroshi | Done |
+| US1 | Registro de administrador | T11 | Implementar el inicio de sesión y la gestión de usuarios con roles y asignaciones en la Aplicación Web | Inga Hernandez, Ayrton Damian | Done |
+| US2 | Creación de perfiles de inmueble | T12 | Implementar los endpoints de Properties y Zones en el Backend | Tasayco Osorio, Raúl Hiroshi | Done |
+| US2 | Creación de perfiles de inmueble | T13 | Implementar el módulo Ubicaciones en la Aplicación Web (registro, edición y eliminación de inmuebles y zonas) | Inga Hernandez, Ayrton Damian | Done |
+| US3 | Visualización de estado de sensores | T14 | Implementar en el Backend los componentes del nodo (sensores y actuadores), su zona, el secreto del dispositivo y la analítica | Tasayco Osorio, Raúl Hiroshi | Done |
+| US3 | Visualización de estado de sensores | T15 | Implementar el módulo Nodos en la Aplicación Web (registro con zona y componentes, secreto, detalle y estado de cada componente) | Inga Hernandez, Ayrton Damian | Done |
+| US14 | Prueba individual de actuadores | T16 | Implementar la prueba individual de actuadores desde el detalle del nodo en la Aplicación Web | Inga Hernandez, Ayrton Damian | Done |
+| US9 | Dashboard de monitoreo | T17 | Conectar el panel principal, las alertas, la analítica y la configuración de la Aplicación Web a la API real | Inga Hernandez, Ayrton Damian | Done |
+| US10 | Alerta push de emergencia | T18 | Implementar la aplicación móvil por roles con telemetría, riesgos, emergencias y notificaciones | Charlie404 | Done |
+| US12 | Funcionamiento offline | T19 | Implementar el gateway Edge con autenticación local, cola persistente en SQLite, reintentos y sincronización HTTPS | Gonzalez Custodio, Carlos Alberto | Done |
+| US11 | Alerta de falla del sistema | T20 | Reportar desde el Edge la salud de los componentes del nodo y asociar cada lectura con su sensor | Gonzalez Custodio, Carlos Alberto | Done |
 
-| Aspecto o actividad | Líder | Colaboradores | Responsabilidades verificables |
-|---|---|---|---|
-| Landing Page | Taquiri Calderón, Jhunior Giussepe | Huaman De La Cruz, Jean Pool | La landing existente es estática, bilingüe y responsive. La referencia `HEAD` publicada es `d5c3a9a`. |
-| Aplicación Web | Inga Hernandez, Ayrton Damian | Gonzalez Custodio, Carlos Alberto | Conectó login, usuarios con roles, nodos, ubicaciones, alertas, configuración y analítica a la API. |
-| Backend Services | Tasayco Osorio, Raúl Hiroshi | Tasayco Almonacid, Rafael Augusto | Implementó y amplió endpoints de dispositivos, usuarios, propiedades, zonas, configuración, riesgos, analítica y emergencias; incorporó migraciones. |
-| Aplicación Móvil | Charlie404 | Raúl Hiroshi Tasayco Osorio | Integró Flutter con API, roles, dispositivos, telemetría, riesgos, emergencias, notificaciones, usuarios y configuración. |
-| Gateway y firmware Edge | Gonzalez Custodio, Carlos Alberto | Raúl Hiroshi Tasayco Osorio | Implementó gateway Flask con SQLite, autenticación local, cola persistente, reintentos y sincronización HTTPS; adaptó el firmware. |
-| Despliegue (Deployment) | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino | Se documentan configuraciones de Render, Vercel, GitHub Releases, GitHub Pages y operación local Edge. |
-| Documentación del informe | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino | Consolidación de la documentación y evidencia del sprint, incluidos la trazabilidad de repositorios, pruebas documentadas, despliegue y validación con usuarios. |
+##### 6.2.2.4. Development Evidence for Sprint Review
 
-La asignación de líderes, colaboradores y asistentes fue confirmada por el equipo para el Sprint 2.
+La siguiente tabla resume los commits más representativos del sprint en cada repositorio del equipo.
 
-## 6.2.2.3. Sprint Backlog 2
+| Repository | Branch | Commit Id | Commit Message | Commited on (Date) |
+| ---------- | ------ | --------- | -------------- | ------------------ |
+| PrimeCoreGroup/SafeCore-backend | main | 56ae7a7 | Prepare SafeCore IAM and Render deployment | 6 de noviembre de 2026 |
+| PrimeCoreGroup/SafeCore-backend | main | 59394a8 | Implement SafeCore web backend requirements | 7 de noviembre de 2026 |
+| PrimeCoreGroup/webApp-SafeCore | main | 4a13801 | feat: add real login, users with roles and nodes module | 7 de noviembre de 2026 |
+| PrimeCoreGroup/webApp-SafeCore | main | 42b8a72 | feat: connect locations, settings, analytics and node components to backend | 8 de noviembre de 2026 |
+| PrimeCoreGroup/SafeCore-edge | main | 2d1fcd1 | feat: add ESP32 edge firmware | 9 de noviembre de 2026 |
+| PrimeCoreGroup/SafeCore-edge | main | 096e000 | feat: verify backend HTTPS certificate | 9 de noviembre de 2026 |
+| PrimeCoreGroup/SafeCore-edge | main | d42052e | feat: replace direct ESP32 edge with template-based gateway | 11 de noviembre de 2026 |
+| PrimeCoreGroup/SafeCore-edge | main | e5b4f3c | feat: associate sensor readings with backend components | 18 de noviembre de 2026 |
+| PrimeCoreGroup/SafeCore-edge | main | 3b091e6 | feat: report component health from edge gateway | 18 de noviembre de 2026 |
 
-| ID | Historia de usuario o tarea | Prioridad | Responsable(s) | Criterios de aceptación / resultado esperado | Estado |
-|---|---|---|---|---|---|
-| TASK-S2-01 | Integrar los requisitos del backend para la administración web. | Alta | Raul | Endpoints y migraciones para dispositivos, componentes, ubicaciones, usuarios, configuración y analítica incluidos en el commit `59394a8`. | Completado |
-| TASK-S2-02 | Como administrador, quiero iniciar sesión y administrar usuarios, ubicaciones y nodos desde una consola web. | Alta | DamianIH, Raul | La SPA Vue consume `/api/iam`, `/api/users`, `/api/properties`, `/api/zones`, `/api/devices`, `/api/settings` y `/api/analytics`. | Completado |
-| TASK-S2-03 | Como usuario con rol, quiero usar la app móvil con las funciones autorizadas para mi perfil. | Alta | Charlie404, Raul | App Flutter con roles `Administrator`, `Operator`, `Responder` y `Resident`, sesión JWT y navegación adaptada. | Completado |
-| TASK-S2-04 | Como operador, quiero consultar telemetría, riesgos y coordinar respuestas desde la app móvil. | Alta | Charlie404, Raul | Integración móvil con lecturas, riesgos, protocolos, respuestas, acciones y notificaciones. | Completado |
-| TASK-S2-05 | Como dispositivo ESP32, quiero enviar lecturas a un gateway local aun cuando falle Internet. | Alta | Carlos Gonzalez, Raul | API local con `X-API-Key`, SQLite, idempotencia por `event_id`, cola y sincronización HTTPS. | Completado |
-| TASK-S2-06 | Como administrador, quiero visualizar componentes del nodo y consultar analítica. | Media | DamianIH, Raul | Componentes, secretos, ubicaciones, configuración, tendencias y reportes conectados a la API. | Completado |
-| TASK-S2-07 | Mantener una página pública que explique la propuesta de SafeCore. | Media | Charlie404 | Landing estática con ES/EN, tema, planes, carrusel y formulario de demostración. | Completado *(evidencia previa al rango del Sprint 2)* |
-| TASK-S2-08 | Ejecutar y registrar pruebas funcionales integradas en hardware, backend y clientes. | Alta | Equipo SafeCore | Ejecutar suites, conservar resultados y registrar una prueba extremo a extremo con ESP32, Edge, backend y cliente. | Pendiente de evidencia |
-| TASK-S2-09 | Publicar evidencias formales de despliegue y URLs productivas de web/edge. | Media | Equipo SafeCore | Registrar URL pública, versión o commit desplegado, capturas/logs de verificación y configuración sin secretos. | Pendiente de evidencia |
+**Repositorios del proyecto:**
 
-### Cambios respecto a la planificación inicial
+- Landing Page: https://github.com/PrimeCoreGroup/Landing_SafeCore
+- Aplicación Web: https://github.com/PrimeCoreGroup/webApp-SafeCore
+- Backend Services: https://github.com/PrimeCoreGroup/SafeCore-backend
+- Aplicación Móvil: https://github.com/PrimeCoreGroup/SafeCore-AppMovil
+- Gateway Edge: https://github.com/PrimeCoreGroup/SafeCore-edge
 
-El cambio técnico verificable fue reemplazar el enfoque de envío directo desde ESP32 por un gateway basado en plantilla: `d42052e` (*replace direct ESP32 edge with template-based gateway*, 11/11/2026). El repositorio no contiene la planificación inicial ni una justificación formal del cambio; ese detalle queda pendiente.
-## 6.2.2.4. Development Evidence for Sprint Review
+##### 6.2.2.5. Testing Suite Evidence for Sprint Review
 
-### Referencias de repositorios verificadas
+Durante este sprint se validaron los contratos entre los clientes y el backend, el control de acceso por roles y la recepción de telemetría en el gateway Edge. En la Aplicación Web se verificó la consistencia de tipos con `vue-tsc` mediante `pnpm build` y el flujo de cada pantalla mediante navegación manual; aún no se cuenta con pruebas automatizadas en la web.
 
-Al actualizar este informe se verificaron las referencias `HEAD` publicadas de los cinco repositorios: Landing `d5c3a9a`, Edge `d42052e`, Web `42b8a72`, Backend `59394a8` y Móvil `34059bd`. Estas referencias permiten identificar la revisión visible de cada componente; la pertenencia de una modificación al Sprint 2 se determina por su fecha, contenido y evidencia de planificación, no solo por su presencia en la rama principal.
+Pruebas disponibles por componente:
 
-### Funcionalidad 1: Backend de administración e integración
+| Componente | Prueba | Descripción |
+| ---------- | ------ | ----------- |
+| Gateway Edge | `python -m unittest discover -s tests -v` | Autenticación con `X-API-Key`, validación de lecturas, idempotencia por `event_id` y sincronización con el backend |
+| Aplicación móvil | `flutter analyze`, `flutter test` y `flutter test integration_test` | Contratos de la API, permisos por rol, reglas de detección, navegación y modo sin conexión |
+| Aplicación Web | `pnpm build` y navegación manual | Tipos con `vue-tsc` y flujos de inicio de sesión, usuarios, ubicaciones, nodos, alertas, analítica y configuración |
 
-**Descripción:** se amplió la API ASP.NET Core para atender la operación administrativa de SafeCore: dispositivos y componentes, usuarios y asignaciones, propiedades y zonas, configuración, analítica, riesgos y emergencias.
+Flujos verificados manualmente en la Aplicación Web:
 
-**Implementación realizada:** el commit [`59394a8`](https://github.com/PrimeCoreGroup/SafeCore-backend/commit/59394a8542426141f6732354f82d6b1a7b011d10) incorpora controladores y contratos para `Devices`, `Users`, `Properties`, `Zones`, `Settings`, `Analytics`, `RiskSituations`, respuestas y acciones de emergencia, además de migraciones de base de datos.
+| Flujo | Resultado esperado |
+| ----- | ------------------ |
+| Inicio de sesión con credenciales incorrectas | Mensaje de error en español |
+| Inicio de sesión con un rol distinto de Administrator | Aviso de que debe usar la aplicación móvil |
+| Inicio de sesión con contraseña restablecida | Redirección obligatoria al cambio de contraseña |
+| Registro de nodo con zona y componentes | Se muestra el secreto una sola vez y el nodo queda con sus componentes |
+| Creación de un cuarto administrador | El sistema informa que se alcanzó el máximo de tres administradores |
+| Prueba de un actuador | Se muestra el resultado de la prueba del componente |
 
-**Evidencia:** [SafeCore-backend](https://github.com/PrimeCoreGroup/SafeCore-backend) — commit 07/11/2026 `59394a8`.
+##### 6.2.2.6. Execution Evidence for Sprint Review
 
-**Resultado obtenido:** API integrada para los consumidores web, móvil y Edge. La ejecución comprobada de cada endpoint queda pendiente.
+Durante este sprint se alcanzó la integración funcional de la solución SafeCore: el Backend Services, la Aplicación Web, la aplicación móvil y el gateway Edge, cumpliendo con los objetivos planteados en el alcance del sprint.
 
-### Funcionalidad 2: Consola web de administración
+La Aplicación Web dejó de usar datos de ejemplo y consume la API del backend en todos sus módulos. El inicio de sesión devuelve un token de 15 minutos; al vencer, la web vuelve al login. Solo ingresa el rol Administrator, y si otro administrador restablece su contraseña, debe cambiarla antes de continuar. Desde Usuarios se crean las cuentas con sus roles y se asignan los inmuebles y zonas que cada una puede ver. En Ubicaciones se administran inmuebles y zonas. En Nodos se registra el controlador ESP32 con su zona, sus sensores (temperatura, humo y gas, movimiento) y sus actuadores (luces, sonido y servomotor de puerta); el secreto del nodo se muestra una sola vez, y desde el detalle se agregan, editan y prueban los componentes. Las secciones de Alertas, Analítica y Configuración también están conectadas a la API.
 
-**Descripción:** SPA para administradores con inicio de sesión, gestión de ubicaciones, nodos y componentes, alertas, analítica, usuarios y configuración.
+La aplicación móvil fue desarrollada con Flutter e integra el backend por roles (Administrator, Operator, Responder y Resident), con telemetría, riesgos, coordinación de emergencias, notificaciones y un modo de demostración que no depende del backend. Está disponible como APK en GitHub Releases.
 
-**Implementación realizada:** Vue 3 + TypeScript + Vite. La integración se evidencia en los servicios y vistas de `src/app/`; el commit [`42b8a72`](https://github.com/PrimeCoreGroup/webApp-SafeCore/commit/42b8a72dd52b0b32d5b5d465e85fbf20bfe4c9a3) conecta ubicaciones, configuración, analítica y componentes de nodos al backend.
+El gateway Edge fue desarrollado con Python, Flask y SQLite. Recibe temperatura, gas y aceleración del ESP32, las guarda localmente antes de enviarlas al backend y las sincroniza por HTTPS; si Internet falla, las lecturas permanecen en el equipo y se envían al recuperarse la conexión. Cada lectura se asocia con el sensor registrado en el nodo y cada 30 segundos se reporta la salud de los componentes. El firmware del ESP32 conserva la lógica original de las alarmas locales (LED, buzzer y relé) y solo añade el envío de lecturas al gateway.
 
-**Evidencia:** [webApp-SafeCore](https://github.com/PrimeCoreGroup/webApp-SafeCore) — commits 07/11/2026 `4a13801` y 08/11/2026 `42b8a72`.
+A continuación se muestran los principales resultados obtenidos:
 
-**Resultado obtenido:** el README declara acceso exclusivo para `Administrator`, token de 15 minutos, guard de rutas y modo de datos simulados. La configuración de Vercel está presente, pero no se registró una URL pública ni una verificación de despliegue para este sprint.
+**Aplicación Web**
 
-### Funcionalidad 3: Aplicación móvil SafeCore 2.0
+![web-panel](assets/Sprint-2/web-dashboard.webp)
 
-**Descripción:** aplicación Flutter para consultar el sistema, telemetría y riesgos, coordinar emergencias, recibir notificaciones y administrar opciones según rol.
+**Aplicación Web: panel principal con estado general, alertas activas, nodos, conectividad, actividad reciente y estado por ubicación.**
 
-**Implementación realizada:** integración con `https://backend-safecore.onrender.com`, roles, renovación de sesión, paneles/KPI, telemetría y reglas de detección, gestión de dispositivos, riesgos, emergencias, notificaciones, usuarios y configuración. Incluye modo demostración sin depender del backend.
+**Aplicación móvil**
 
-**Evidencia:** [SafeCore-AppMovil](https://github.com/PrimeCoreGroup/SafeCore-AppMovil) — commit [`848962c`](https://github.com/PrimeCoreGroup/SafeCore-AppMovil/commit/848962c) (06/11/2026); [release de APK](https://github.com/PrimeCoreGroup/SafeCore-AppMovil/releases/latest/download/App-SafeCore.apk).
+![movil-1](assets/Sprint-2/movil-1.png)
 
-**Resultado obtenido:** el repositorio publica SafeCore Mobile 2.0 y una vía de descarga de APK. No se encontró evidencia de instalación ni ejecución en un dispositivo físico dentro del material revisado.
+**Aplicación móvil: captura 1.**
 
-### Funcionalidad 4: Gateway SafeCore Edge y firmware ESP32
+![movil-2](assets/Sprint-2/movil-2.png)
 
-**Descripción:** gateway local para recibir temperatura, gas y aceleración desde ESP32, conservar lecturas ante cortes de Internet y sincronizarlas con el backend.
+**Aplicación móvil: captura 2.**
 
-**Implementación realizada:** Flask + Peewee + SQLite, autenticación mediante `X-API-Key`, idempotencia por `device_id` y `event_id`, cola persistente, reintentos progresivos, autenticación contra backend y envío HTTPS. El firmware agrega transporte hacia el gateway sin sustituir la lógica local de LED, buzzer y relé.
+![movil-3](assets/Sprint-2/movil-3.png)
 
-**Evidencia:** [SafeCore-edge](https://github.com/PrimeCoreGroup/SafeCore-edge) — commits [`d42052e`](https://github.com/PrimeCoreGroup/SafeCore-edge/commit/d42052e5a438e742ba59e1550422709779fa6d1c) (11/11/2026), `2d1fcd1`, `096e000` y `d13fe6b` (09/11/2026).
+**Aplicación móvil: captura 3.**
 
-**Resultado obtenido:** servicio, contrato HTTP y pruebas unitarias incluidos. La prueba física con ESP32 y sus resultados permanecen pendientes de evidencia.
+**Gateway Edge**
 
-### Funcionalidad 5: Landing pública SafeCore
+![edge-1](assets/Sprint-2/edge-1.png)
 
-**Descripción:** página informativa de la solución IoT y su propuesta de valor.
+**Gateway Edge: captura 1.**
 
-**Implementación realizada:** HTML, CSS y JavaScript nativo; selector ES/EN, modo claro/oscuro, planes, carrusel, animaciones y formulario validado. Es estática y no requiere backend.
+**Entorno de ejecución**
 
-**Evidencia:** [Landing_SafeCore](https://github.com/PrimeCoreGroup/Landing_SafeCore) — última evidencia de cambio 08/10/2026; [demo declarada](https://jeanxp404x.github.io/SafeCore/).
+| Componente | Entorno |
+| ---------- | ------- |
+| Backend | ASP.NET Core con MySQL en Aiven, desplegado en Render |
+| Aplicación Web | Vue 3, TypeScript, Vite y pnpm; en desarrollo `http://localhost:5173` con proxy hacia el backend |
+| Aplicación móvil | Flutter 3.27 o superior; Android 6.0 o superior |
+| Gateway Edge | Python 3.13, Flask, Peewee y SQLite; ESP32 programado con Arduino IDE |
 
-**Resultado obtenido:** landing disponible como apoyo de presentación; no hay commit de este repositorio dentro del rango inferido del Sprint 2.
+**Limitaciones conocidas**
 
-## 6.2.2.5. Testing Suite Evidence for Sprint Review
+- El ESP32 conserva hasta 192 lecturas en memoria si no puede alcanzar el gateway; se pierden si se reinicia o se llena esa cola.
+- El backend no admite `event_id`, por lo que una respuesta perdida tras aceptar una lectura podría duplicarla.
+- El gateway debe permanecer encendido en la misma red local que el ESP32.
+- Los umbrales de detección están definidos en el firmware del ESP32; la Aplicación Web ya no los administra.
+- El gateway lee un solo UUID de servomotor, por lo que con dos servomotores en un nodo solo uno se reporta desde el Edge.
 
-**Objetivo de las pruebas:**  
-Verificar contratos de cliente, reglas de roles y detección en la app móvil; y autenticación, validación, idempotencia y sincronización en el gateway Edge. La evidencia encontrada describe suites y comandos, pero no reportes de ejecución ni resultados CI.
+##### 6.2.2.7. Services Documentation Evidence for Sprint Review
 
-| ID de prueba | Funcionalidad | Precondiciones / datos de entrada | Pasos de prueba | Resultado esperado | Resultado obtenido | Estado |
-|---|---|---|---|---|---|---|
-| TC-S2-01 | API local Edge: autenticación y lecturas | Gateway configurado; `device_id`, `X-API-Key` y payload de temperatura/gas/aceleración. | Ejecutar `python -m unittest discover -s tests -v`. | Rechaza credenciales o datos inválidos; guarda lecturas válidas e identifica reintentos por `event_id`. | Suite y comando documentados; no se adjuntó salida de ejecución. | Pendiente de evidencia |
-| TC-S2-02 | Sincronización Edge | Lectura pendiente en SQLite y backend disponible/no disponible. | Ejecutar suite Edge y probar cola/sincronización. | Mantiene pendientes ante falla y entrega al recuperar la conexión. | Comportamiento previsto documentado; no se adjuntaron logs de caída ni de recuperación. | Pendiente de evidencia |
-| TC-S2-03 | Reglas, contratos y UI móvil | Flutter y dependencias instaladas; backend o modo demo. | Ejecutar `flutter analyze`, `flutter test` y `flutter test integration_test -d <dispositivo>`. | Valida autenticación, permisos, paginación, detección, modo offline, navegación y componentes. | Pruebas declaradas en el repositorio; no se adjuntó reporte de ejecución. | Pendiente de evidencia |
-| TC-S2-04 | Integración web–backend | Usuario administrador y API disponible. | Ejecutar `pnpm install`, `pnpm build` y prueba manual de módulos. | Compilación satisfactoria y operaciones administrativas conectadas a API. | Servicios y vistas de integración implementados; no se adjuntó compilación ni registro de prueba manual. | Pendiente de evidencia |
+Durante este sprint se ampliaron los Web Services del backend y se documentó el servicio local del gateway Edge. La URL base del backend es `https://backend-safecore.onrender.com`; la autenticación usa JWT y los permisos dependen del rol del usuario.
 
-### Evidencias de pruebas
+**SafeCore Backend**
 
-- Edge: `tests/test_edge.py` contiene pruebas de API y sincronización; el README indica el comando de ejecución.
-- Móvil: existen pruebas de núcleo, contratos, reglas de detección, widgets e integración en `test/` e `integration_test/app_test.dart`.
-- Web: el repositorio provee `pnpm build`, pero no se hallaron archivos de pruebas automatizadas ni reporte de compilación.
-- Reportes de consola, capturas, resultados de CI y evidencia de prueba en hardware: no se encontraron adjuntos en los repositorios o en el informe revisado; deben incorporarse como evidencia del siguiente sprint.
+| Método HTTP | Endpoint | Descripción |
+| ----------- | -------- | ----------- |
+| POST | /api/iam/auth/login | Inicio de sesión; devuelve el token y los datos del usuario |
+| POST | /api/iam/auth/change-password | Cambio de contraseña del usuario autenticado |
+| GET, POST, PUT, DELETE | /api/users | Gestión de usuarios, roles y asignaciones; restablecer contraseña |
+| GET, POST, PUT, DELETE | /api/properties | Gestión de inmuebles |
+| GET, POST, PUT, DELETE | /api/zones | Gestión de zonas |
+| GET, POST, PUT, DELETE | /api/devices | Gestión de nodos, su zona, secreto, componentes y pruebas de actuadores |
+| GET, POST | /api/SensorReadings | Consulta y registro de lecturas |
+| GET, POST, PUT, DELETE | /api/RiskSituations | Gestión de situaciones de riesgo |
+| GET, PUT | /api/settings | Consulta y actualización de la configuración del sistema |
+| GET | /api/analytics/summary, /trends, /reports | Resumen, tendencias y reportes de analítica |
+| GET | /health/live, /health/ready | Verificación de disponibilidad |
 
-### Incidencias encontradas y correcciones
+**SafeCore Edge Service**
 
-| Incidencia / cambio verificable | Corrección registrada | Evidencia |
-|---|---|---|
-| Riesgo de depender de envío directo del ESP32 al backend. | Se sustituyó por gateway local con persistencia y sincronización. | `d42052e` en SafeCore-edge. |
-| Restricciones y errores de sesión/API en clientes. | La app móvil documenta manejo de 401, 403 y 429; la web implementa login, guard y cambio de contraseña. | README y commits móviles/web. |
-| Resultados reales de incidencias, correcciones repetidas y pruebas de regresión. | No se registraron resultados ejecutados que permitan medir regresiones. | Pendiente de evidencia de ejecución. |
+El servicio local se expone en `http://<IP-del-gateway>:5000`, y todas sus rutas exigen la cabecera `X-API-Key`.
 
-## 6.2.2.6. Execution Evidence for Sprint Review
+| Método HTTP | Endpoint | Descripción |
+| ----------- | -------- | ----------- |
+| POST | /api/v1/iam/authentications | Verifica el dispositivo local (`device_id` y `X-API-Key`) |
+| POST | /api/v1/sensor-readings | Guarda una lectura local; un mismo `event_id` no crea otra lectura |
+| GET | /api/v1/status?device_id=UUID | Consulta la cola local: pendientes, entregadas y rechazadas |
 
-### Entorno de ejecución
+Los rangos de validación son: temperatura de −127 a 125, gas de 0 a 4095 y aceleración en enteros de 16 bits.
 
-| Componente | Entorno/configuración documentada |
-|---|---|
-| Backend | ASP.NET Core; MySQL en Aiven; despliegue declarado en Render. |
-| Web | Vue 3, TypeScript, Vite, pnpm; desarrollo en `http://localhost:5173`; proxy hacia backend. |
-| Móvil | Flutter 3.27+; Android SDK 34+ o Android 6.0+; backend `https://backend-safecore.onrender.com`. |
-| Edge | Python 3.13, Flask, Peewee, SQLite; ESP32 con Arduino IDE. |
-| Landing | Navegador web o servidor estático, por ejemplo `python3 -m http.server 8080`. |
+##### 6.2.2.8. Software Deployment Evidence for Sprint Review
 
-### Procedimiento de ejecución
+Durante este sprint se mantuvieron los despliegues del Sprint 1 y se incorporaron la aplicación móvil y el gateway Edge.
 
-1. Iniciar o verificar el backend en la URL configurada.
-2. Para Edge, crear entorno virtual, instalar `requirements.txt`, configurar `.env` y ejecutar `python app.py`; cargar el firmware con la IP del gateway en el ESP32.
-3. Ejecutar la web con `pnpm install` y `pnpm dev`, o la app móvil con `flutter pub get` y `flutter run`.
-4. Iniciar sesión con un usuario autorizado o usar el modo demostración móvil; enviar una lectura y comprobar su recorrido hacia telemetría/riesgos.
+| Aplicación o servicio | Plataforma | Acceso |
+| --------------------- | ---------- | ------ |
+| Backend | Render, con MySQL en Aiven | https://backend-safecore.onrender.com |
+| Aplicación Web | Vercel | https://web-app-safe-core-ju3w.vercel.app/ |
+| Aplicación móvil | GitHub Releases (APK) | https://github.com/PrimeCoreGroup/SafeCore-AppMovil/releases/latest/download/App-SafeCore.apk |
+| Gateway Edge | Equipo local en la misma red que el ESP32 | `http://<IP-del-gateway>:5000` |
 
-### Resultado de la ejecución
+**Despliegue de la Aplicación Web**
 
-La estructura de ejecución está documentada para backend, web, móvil, Edge y landing. Sin embargo, no se incorporaron logs, capturas ni una bitácora que demuestre en una misma sesión el recorrido ESP32 → Gateway Edge → Backend → clientes. En consecuencia, se reporta el procedimiento disponible, pero no se declara una ejecución extremo a extremo como verificada.
+La Aplicación Web se despliega en Vercel desde el repositorio `webApp-SafeCore` en cada push a `main`. El archivo `vercel.json` reenvía las llamadas `/api/*` al backend, por lo que no se requiere CORS ni variables de entorno, y redirige el resto de rutas a `index.html` para Vue Router.
 
-### Evidencias
+**Despliegue del Backend**
 
-- Repositorios de los componentes: [Landing](https://github.com/PrimeCoreGroup/Landing_SafeCore), [Edge](https://github.com/PrimeCoreGroup/SafeCore-edge), [Web](https://github.com/PrimeCoreGroup/webApp-SafeCore), [Backend](https://github.com/PrimeCoreGroup/SafeCore-backend) y [Móvil](https://github.com/PrimeCoreGroup/SafeCore-AppMovil).
-- Artefactos documentados: configuración de despliegue, contratos HTTP, suites de pruebas y release de APK.
-- Evidencia pendiente: resultados de comandos, capturas de clientes conectados, logs de Edge y prueba física con ESP32.
+El backend se empaqueta con su `Dockerfile` y se despliega como servicio web en Render. Esta versión incorpora las migraciones de base de datos de usuarios, ubicaciones, componentes y configuración.
 
-### Limitaciones conocidas
+**Despliegue del Gateway Edge**
 
-- El ESP32 conserva hasta 192 lecturas en RAM si no puede llegar al gateway; se pierden al reiniciar o llenar esa cola.
-- El backend no admite `event_id`; si se pierde una respuesta tras aceptar una lectura, podría duplicarse en la nube.
-- El gateway debe permanecer encendido en la red local.
-- La landing valida el formulario, pero no lo envía a un servidor.
-- La app móvil declara pendientes endpoints para editar umbrales, restablecer contraseñas y registrar tokens push.
+El gateway se instala en un equipo local: se crea el entorno virtual, se instalan las dependencias, se configura el archivo `.env` con el UUID y el secreto del nodo y se ejecuta `python app.py`. El ESP32 se programa con el firmware del repositorio, configurando la red Wi-Fi y la IP del gateway en `config.h`.
 
-## 6.2.2.7. Services Documentation Evidence for Sprint Review
+##### 6.2.2.9. Team Collaboration Insights during Sprint
 
-### Servicio o API: SafeCore Backend
+Durante este sprint, el equipo trabajó de forma colaborativa en la integración de los componentes de SafeCore. El Backend se constituyó como la API central: los cambios de Raúl Hiroshi Tasayco Osorio en el backend habilitaron los módulos de la Aplicación Web de Ayrton Damian Inga Hernandez, la aplicación móvil de Charlie404 y el gateway Edge de Carlos Alberto Gonzalez Custodio.
 
-**Propósito:** API central ASP.NET Core para identidad, dispositivos IoT, telemetría, riesgos, coordinación de emergencias, notificaciones y configuración.
+El principal ajuste del sprint fue reemplazar el envío directo del ESP32 hacia el backend por un gateway local con almacenamiento persistente, que evita perder lecturas ante cortes de Internet. Posteriormente, el gateway se extendió para asociar cada lectura con su sensor y reportar la salud de los componentes.
 
-**URL base:** `https://backend-safecore.onrender.com`
+**Aprendizajes del sprint**
 
-| Método HTTP | Endpoint / módulo | Descripción | Parámetros / cuerpo de solicitud | Respuesta esperada |
-|---|---|---|---|---|
-| POST | `/api/iam/auth/login` | Autentica al usuario. | Credenciales. | Token JWT; la web documenta vigencia de 15 min. |
-| CRUD | `/api/users` | Gestiona usuarios, roles y asignaciones. | Datos de usuario/rol/asignaciones. | Recursos y validaciones de autorización. |
-| CRUD | `/api/properties`, `/api/zones` | Gestiona inmuebles y zonas. | Datos de ubicación. | Recursos de ubicación. |
-| CRUD | `/api/devices` | Gestiona nodos y componentes. | Serie, componentes, zona, secreto y pruebas. | Recursos de dispositivo. |
-| GET/POST | `/api/SensorReadings` | Consulta/registra lecturas. | Datos de telemetría. | Lectura registrada o colección. |
-| CRUD | `/api/RiskSituations` | Gestiona alertas/riesgos. | Datos de situación de riesgo. | Situación de riesgo. |
-| GET | `/api/analytics/summary`, `/trends`, `/reports` | Expone analítica. | Periodo/filtros, según contrato. | Resúmenes, tendencias y reportes. |
-| CRUD | `/api/settings`, `/api/settings/thresholds` | Consulta configuración y umbrales. | Configuración. | Configuración vigente. |
-| GET | `/health/live`, `/health/ready` | Comprueba disponibilidad pública. | — | Estado de salud. |
-
-**Autenticación y validaciones:** JWT y permisos por roles; la documentación de clientes declara roles `Administrator`, `Operator`, `Responder` y `Resident`. El contrato completo con ejemplos está en [SafeCore/README.md](https://github.com/PrimeCoreGroup/SafeCore-backend/tree/main/SafeCore).
-
-**Evidencias:** [repositorio backend](https://github.com/PrimeCoreGroup/SafeCore-backend), commit `59394a8`.
-
-### Servicio o API: SafeCore Edge Service
-
-**Propósito:** API local que recibe telemetría del ESP32, la valida, la guarda en SQLite y la sincroniza con el backend.
-
-**URL base:** `http://<IP-del-gateway>:5000` *(configurable; IP usada en pruebas: )*
-
-| Método HTTP | Endpoint | Descripción | Parámetros / cuerpo de solicitud | Respuesta esperada |
-|---|---|---|---|---|
-| POST | `/api/v1/iam/authentications` | Verifica el dispositivo local. | `device_id` + cabecera `X-API-Key`. | `200` válido; `401` no autorizado. |
-| POST | `/api/v1/sensor-readings` | Guarda una lectura local. | `device_id`, `event_id`, `sensor_type`, valores de medición y `X-API-Key`. | `201` nuevo; `200` reintento idéntico; `400`, `401` o `409` ante error. |
-| GET | `/api/v1/status?device_id=UUID` | Consulta la cola local. | `device_id` y `X-API-Key`. | Conteos `pending`, `delivered`, `rejected`. |
-
-**Autenticación y validaciones:** todas las rutas exigen `X-API-Key`; `event_id` asegura idempotencia local. Temperatura admite −127 a 125, gas 0 a 4095 y aceleración enteros de 16 bits.
-
-**Evidencias:** [SafeCore-edge](https://github.com/PrimeCoreGroup/SafeCore-edge) y su [README](https://github.com/PrimeCoreGroup/SafeCore-edge/blob/main/README.md).
-
-## 6.2.2.8. Software Deployment Evidence for Sprint Review
-
-| Aplicación o servicio desplegado | Plataforma de despliegue | URL de acceso | Versión desplegada / commit | Verificación posterior | Evidencia / faltante |
-|---|---|---|---|---|---|
-| Backend SafeCore | Render; MySQL en Aiven | `https://backend-safecore.onrender.com` | `59394a8` integra requisitos web; hash desplegado:  |  | README del backend y de la app móvil; faltan logs/capturas de Render. |
-| Web administrativa | Vercel configurado |  | `42b8a72` |  | `vercel.json` y README; falta URL pública y evidencia de despliegue. |
-| SafeCore Mobile 2.0 | GitHub Releases (APK) | [APK más reciente](https://github.com/PrimeCoreGroup/SafeCore-AppMovil/releases/latest/download/App-SafeCore.apk) | Tag `v2.0.0`; commit de integración `848962c` |  | README; faltan resultado de instalación/capturas. |
-| Landing SafeCore | GitHub Pages declarado | [Demo declarada](https://jeanxp404x.github.io/SafeCore/) | `26277d2` (08/10/2026) |  | README; despliegue no corresponde al rango inferido del Sprint 2. |
-| Gateway Edge | Equipo local en red privada |  | `d42052e` |  | README; falta IP, evidencia de hardware y logs. |
-
-### Procedimiento de despliegue
-
-- Backend: el repositorio contiene `Dockerfile`, `render.yaml` y `compose.yaml`; los secretos no se documentan en este informe.
-- Web: `vercel.json` reenvía `/api/*` al backend y redirige rutas SPA a `index.html`.
-- Móvil: compilar con `flutter build apk --release` o descargar el APK publicado.
-- Edge: instalar dependencias, configurar `.env`, iniciar el gateway y cargar el firmware del ESP32 con `config.h` local.
-- Landing: publicar el contenido estático en GitHub Pages, Netlify o Vercel.
-
-### Problemas de despliegue y solución
-
-| Problema y solución verificables | Evidencia |
-|---|---|
-| Se corrigieron rutas del Dockerfile de Render y se añadió el Dockerfile. | Commits `09c899f` y `eb51914` del backend, 08/10/2026. |
-| Se preparó Vercel para la SPA y se eliminó una incompatibilidad de *overrides* de pnpm. | Commits `bac4ea0` y `c3f9f0a` de la web, 08/10/2026. |
-| Otros incidentes y verificación postdespliegue. |  |
-
-## 6.2.2.9. Team Collaboration Insights during Sprint
-
-**Organización y comunicación:**  
-La integración entre repositorios revela una secuencia técnica de dependencias: backend como API central; web y móvil como clientes; y Edge como productor/sincronizador de telemetría. No se encontró evidencia verificable de herramientas de comunicación, tablero, frecuencia de seguimiento o ceremonias durante el Sprint 2; estos elementos deben registrarse en el siguiente sprint.
-
-
-**Colaboración entre integrantes:**  
-La colaboración técnica observable consiste en que los cambios de backend de Raul habilitan los módulos integrados por DamianIH en la web, Charlie404 en móvil y Carlos Gonzalez en Edge. No se encontraron pull requests, comentarios de revisión ni asignaciones de tareas en la evidencia revisada.
-
-
-**Gestión de cambios o bloqueos:**  
-El cambio del envío directo del ESP32 hacia un gateway persistente es el principal ajuste verificable. La evidencia técnica muestra el cambio, pero no se encontró un acta que documente su motivación, la decisión del equipo ni el registro de bloqueos.
-
-**Aprendizajes del sprint:**  
-- La separación backend–clientes–gateway permite integrar responsabilidades distintas por componente.
-- La cola local del gateway reduce el riesgo de pérdida de telemetría durante fallas de Internet, aunque requiere validación con hardware y contempla límites explícitos.
-- Para el siguiente sprint se requiere centralizar evidencia ejecutada: resultados de pruebas, capturas, logs de despliegue, URL de la web y actas de coordinación.
-
-
-**Evidencias de colaboración:**  
-Los commits de los repositorios constituyen evidencia técnica de colaboración entre componentes. Para una trazabilidad completa, el equipo debe añadir enlaces a issues, tablero de tareas, pull requests, revisiones de código y actas de coordinación cuando estén disponibles.
+- Separar el backend, los clientes y el gateway permitió que cada integrante avanzara en su componente de forma paralela.
+- Definir primero el contrato de la API simplificó la conexión de la web, la aplicación móvil y el Edge.
+- Los umbrales de detección permanecen en el firmware del ESP32, por lo que la Aplicación Web dejó de administrarlos.
 
 ---
 
@@ -4362,13 +4313,17 @@ El equipo aprendió que la funcionalidad técnica debe acompañarse de evidencia
 # Anexos
 # Landing Page
 
-[![Landing Page](https://img.shields.io/badge/Visit-Landing%20Page-blue?style=for-the-badge&logo=githubpages&logoColor=white)](https://primecoregroup.github.io/Landing_SafeCore/)
+https://primecoregroup.github.io/Landing_SafeCore/
+
+# Aplicación Web
+
+https://web-app-safe-core-ju3w.vercel.app/
 
 ## Anexo A: 
 # Video Exposición AV1 
-[![Video exposicion](https://img.shields.io/badge/video-About%20the%20Team-red?style=for-the-badge&logo=youtube&logoColor=white)](https://upcedupe-my.sharepoint.com/personal/u20201e781_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20201e781%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0572%2D8725%2DSafeCore%2Dexpo%2Dav1%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ebe8633e2%2D2e18%2D414e%2D95b7%2D83edb487f886)
+https://upcedupe-my.sharepoint.com/personal/u20201e781_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20201e781%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0572%2D8725%2DSafeCore%2Dexpo%2Dav1%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ebe8633e2%2D2e18%2D414e%2D95b7%2D83edb487f886
 
 ### Video de exposición TB1
 
-[![Video de exposición TB1](https://img.shields.io/badge/Video-Exposición%20TB1-red?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/giiYaDpfPjQ)
+https://youtu.be/giiYaDpfPjQ
 
