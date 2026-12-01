@@ -203,6 +203,16 @@ La siguiente captura muestra las contribuciones por integrante registradas en Gi
       - [6.2.2.7. Services Documentation Evidence for Sprint Review](#6227-services-documentation-evidence-for-sprint-review)
       - [6.2.2.8. Software Deployment Evidence for Sprint Review](#6228-software-deployment-evidence-for-sprint-review)
       - [6.2.2.9. Team Collaboration Insights during Sprint](#6229-team-collaboration-insights-during-sprint)
+    - [6.2.3. Sprint 3](#623-sprint-3)
+      - [6.2.3.1. Sprint Planning 3](#6231-sprint-planning-3)
+      - [6.2.3.2. Aspect Leaders and Collaborators](#6232-aspect-leaders-and-collaborators)
+      - [6.2.3.3. Sprint Backlog 3](#6233-sprint-backlog-3)
+      - [6.2.3.4. Development Evidence for Sprint Review](#6234-development-evidence-for-sprint-review)
+      - [6.2.3.5. Testing Suite Evidence for Sprint Review](#6235-testing-suite-evidence-for-sprint-review)
+      - [6.2.3.6. Execution Evidence for Sprint Review](#6236-execution-evidence-for-sprint-review)
+      - [6.2.3.7. Services Documentation Evidence for Sprint Review](#6237-services-documentation-evidence-for-sprint-review)
+      - [6.2.3.8. Software Deployment Evidence for Sprint Review](#6238-software-deployment-evidence-for-sprint-review)
+      - [6.2.3.9. Team Collaboration Insights during Sprint](#6239-team-collaboration-insights-during-sprint)
   - [6.3. Validation Interviews](#63-validation-interviews)
     - [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
     - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
@@ -3852,6 +3862,8 @@ El objetivo del sprint planning fue definir cómo integrar los productos constru
 | **Sprint n – 1 Retrospective Summary** | Las historias que el Sprint 1 dejó para los siguientes sprints (autenticación, perfiles de inmueble y funcionamiento Edge) se incorporaron en este sprint. |
 | **Sprint Goal & User Stories** | |
 | Sprint n Goal | Integrar la solución SafeCore: Backend con gestión de usuarios, ubicaciones, nodos y configuración; Aplicación Web conectada a la API real; aplicación móvil por roles; y gateway Edge para enviar la telemetría del ESP32 al backend. |
+| Sprint n Velocity | 32 |
+| Sum of Story Points | 32 |
 
 ##### 6.2.2.2. Aspect Leaders and Collaborators
 
@@ -3883,6 +3895,8 @@ Durante este sprint se desarrollaron las funcionalidades de integración entre e
 | US12 | Funcionamiento offline | T19 | Implementar el gateway Edge con autenticación local, cola persistente en SQLite, reintentos y sincronización HTTPS | Gonzalez Custodio, Carlos Alberto | Done |
 | US11 | Alerta de falla del sistema | T20 | Reportar desde el Edge la salud de los componentes del nodo y asociar cada lectura con su sensor | Gonzalez Custodio, Carlos Alberto | Done |
 
+Las historias US3 y US9 continúan del Sprint 1 y sus puntos ya se contabilizaron en ese sprint; la velocidad de este sprint corresponde a las historias US17, US1, US2, US14, US10, US12 y US11 (5 + 5 + 3 + 3 + 5 + 8 + 3).
+
 ##### 6.2.2.4. Development Evidence for Sprint Review
 
 La siguiente tabla resume los commits más representativos del sprint en cada repositorio del equipo.
@@ -3893,6 +3907,7 @@ La siguiente tabla resume los commits más representativos del sprint en cada re
 | PrimeCoreGroup/SafeCore-backend | main | 59394a8 | Implement SafeCore web backend requirements | 7 de noviembre de 2026 |
 | PrimeCoreGroup/webApp-SafeCore | main | 4a13801 | feat: add real login, users with roles and nodes module | 7 de noviembre de 2026 |
 | PrimeCoreGroup/webApp-SafeCore | main | 42b8a72 | feat: connect locations, settings, analytics and node components to backend | 8 de noviembre de 2026 |
+| PrimeCoreGroup/SafeCore-AppMovil | main | 848962c | SafeCore Mobile : integración con backend real, roles y rediseño | 6 de noviembre de 2026 |
 | PrimeCoreGroup/SafeCore-edge | main | 2d1fcd1 | feat: add ESP32 edge firmware | 9 de noviembre de 2026 |
 | PrimeCoreGroup/SafeCore-edge | main | 096e000 | feat: verify backend HTTPS certificate | 9 de noviembre de 2026 |
 | PrimeCoreGroup/SafeCore-edge | main | d42052e | feat: replace direct ESP32 edge with template-based gateway | 11 de noviembre de 2026 |
@@ -4051,6 +4066,143 @@ El principal ajuste del sprint fue reemplazar el envío directo del ESP32 hacia 
 - Separar el backend, los clientes y el gateway permitió que cada integrante avanzara en su componente de forma paralela.
 - Definir primero el contrato de la API simplificó la conexión de la web, la aplicación móvil y el Edge.
 - Los umbrales de detección permanecen en el firmware del ESP32, por lo que la Aplicación Web dejó de administrarlos.
+
+#### 6.2.3. Sprint 3
+
+Durante el tercer sprint, el equipo completó las versiones finales de la Aplicación Web, la aplicación móvil, el gateway Edge y la aplicación embebida del ESP32, y conectó el Edge con la Aplicación Web. Además, se armó una maqueta que simula una casa de un piso, con el ESP32 al costado y los sensores dentro, para probar la solución como un sistema completo.
+
+##### 6.2.3.1. Sprint Planning 3
+
+El objetivo del sprint planning fue definir el trabajo restante para cerrar la solución. Como lo pendiente era poco, el equipo realizó una sola reunión de planificación y distribuyó las tareas por componente.
+
+| Campo | Detalle |
+| ----- | ------- |
+| **Sprint #** | Sprint 3 |
+| **Sprint Planning Background** | |
+| Date | 23/11/2026 |
+| Time | 8:00 PM |
+| Location | Discord (reunión virtual) |
+| Prepared By | Taquiri Calderón, Jhunior Giussepe |
+| Attendees (to planning meeting) | Taquiri Calderón Jhunior Giussepe, Lagos Rivera Kael Valentino, Gonzalez Custodio Carlos Alberto, Tasayco Almonacid Rafael Augusto, Tasayco Osorio Raúl Hiroshi, Inga Hernandez Ayrton Damian, Huaman De La Cruz Jean Pool |
+| **Sprint n – 1 Review Summary** | En el Sprint 2 se integraron el Backend, la Aplicación Web, la aplicación móvil y el gateway Edge, con entrega el 19/11/2026. |
+| **Sprint n – 1 Retrospective Summary** | Los pendientes del Sprint 2 (versiones completas de cada componente y conexión del Edge con la Aplicación Web) se trabajaron en este sprint. |
+| **Sprint Goal & User Stories** | |
+| Sprint n Goal | Completar las versiones finales de la Aplicación Web, la aplicación móvil, el gateway Edge y la aplicación embebida, conectar el Edge con la Aplicación Web y probar la solución en una maqueta. |
+| Sprint n Velocity | 21 |
+| Sum of Story Points | 21 |
+
+##### 6.2.3.2. Aspect Leaders and Collaborators
+
+| Aspecto | Líder | Colaboradores |
+| ------- | ----- | ------------- |
+| Aplicación Web | Inga Hernandez, Ayrton Damian | — |
+| Aplicación Móvil | Huaman De La Cruz, Jean Pool | — |
+| Gateway Edge | Gonzalez Custodio, Carlos Alberto | — |
+| Aplicación Embebida (ESP32) | Tasayco Osorio, Raúl Hiroshi | Gonzalez Custodio, Carlos Alberto |
+| Backend Services | Tasayco Osorio, Raúl Hiroshi | — |
+| Maqueta y conexiones del ESP32 | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino; Tasayco Almonacid, Rafael Augusto |
+| Documentación del informe | Taquiri Calderón, Jhunior Giussepe | Lagos Rivera, Kael Valentino |
+
+##### 6.2.3.3. Sprint Backlog 3
+
+Durante este sprint se completaron las versiones finales de los componentes de SafeCore y su conexión.
+
+| User Story Id | User Story Title | Task Id | Task Title | Assigned To | Status |
+| ------------- | ---------------- | ------- | ---------- | ----------- | ------ |
+| US9 | Dashboard de monitoreo | T21 | Completar la versión final de la Aplicación Web (ajustes de configuración, campos de contraseña con opción de mostrar u ocultar y soporte de uno o dos servomotores por nodo) | Inga Hernandez, Ayrton Damian | Done |
+| US3 | Visualización de estado de sensores | T22 | Conectar el Edge con la Aplicación Web para mostrar el estado y las lecturas de los componentes de cada nodo | Inga Hernandez, Ayrton Damian; Gonzalez Custodio, Carlos Alberto | Done |
+| US10 | Alerta push de emergencia | T23 | Completar la versión final de la aplicación móvil | Huaman De La Cruz, Jean Pool | Done |
+| US12 | Funcionamiento offline | T24 | Completar la versión final del gateway Edge | Gonzalez Custodio, Carlos Alberto | Done |
+| US4 | Detección automática de sismo | T25 | Completar en el ESP32 la detección de impactos y movimiento con el acelerómetro | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US6 | Corte eléctrico de emergencia | T26 | Completar en el ESP32 la activación del relé ante una emergencia | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US7 | Activación de iluminación auxiliar | T27 | Completar en el ESP32 la activación de los LED y el buzzer ante una emergencia | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US5 | Liberación automática de accesos | T28 | Incorporar en el ESP32 los servomotores para abrir las puertas, uno o dos por nodo | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US17 | API de autenticación | T29 | Ajustar el Backend para la conexión con el Edge y los clientes | Tasayco Osorio, Raúl Hiroshi | Done |
+| — | Soporte del sprint | T30 | Armar la maqueta de una casa de un piso y realizar las conexiones del ESP32 con los sensores y actuadores | Taquiri Calderón, Jhunior Giussepe; Lagos Rivera, Kael Valentino; Tasayco Almonacid, Rafael Augusto | Done |
+
+Las historias US3, US9, US10, US12 y US17 continúan del Sprint 2 y sus puntos ya se contabilizaron en ese sprint; la velocidad de este sprint corresponde a las historias US4, US5, US6 y US7 (8 + 5 + 5 + 3).
+
+##### 6.2.3.4. Development Evidence for Sprint Review
+
+La siguiente tabla resume los commits más representativos del sprint en el repositorio de la Aplicación Web.
+
+| Repository | Branch | Commit Id | Commit Message | Commited on (Date) |
+| ---------- | ------ | --------- | -------------- | ------------------ |
+| PrimeCoreGroup/webApp-SafeCore | main | 443d066 | feat: add show/hide toggle to password fields | 25 de noviembre de 2026 |
+| PrimeCoreGroup/webApp-SafeCore | main | 09105c2 | feat: remove safety thresholds from settings view | 30 de noviembre de 2026 |
+
+**Repositorios del proyecto:**
+
+- Landing Page: https://github.com/PrimeCoreGroup/Landing_SafeCore
+- Aplicación Web: https://github.com/PrimeCoreGroup/webApp-SafeCore
+- Backend Services: https://github.com/PrimeCoreGroup/SafeCore-backend
+- Aplicación Móvil: https://github.com/PrimeCoreGroup/SafeCore-AppMovil
+- Gateway Edge y firmware: https://github.com/PrimeCoreGroup/SafeCore-edge
+
+##### 6.2.3.5. Testing Suite Evidence for Sprint Review
+
+Durante este sprint se incorporó la maqueta, que permite reproducir el recorrido completo de la solución: los sensores y actuadores conectados al ESP32, el envío de lecturas al gateway Edge, su sincronización con el backend y su visualización en la Aplicación Web.
+
+| Componente | Prueba | Descripción |
+| ---------- | ------ | ----------- |
+| Gateway Edge | `python -m unittest discover -s tests -v` | Autenticación con `X-API-Key`, validación de lecturas, idempotencia por `event_id` y sincronización con el backend |
+| Aplicación móvil | `flutter analyze`, `flutter test` y `flutter test integration_test` | Contratos de la API, permisos por rol, reglas de detección, navegación y modo sin conexión |
+| Aplicación Web | `pnpm build` y navegación manual | Tipos con `vue-tsc` y flujos de inicio de sesión, usuarios, ubicaciones, nodos, alertas, analítica y configuración |
+| Maqueta | Recorrido completo sobre la maqueta de la casa | ESP32 con sus sensores y actuadores, Edge, backend y Aplicación Web |
+
+##### 6.2.3.6. Execution Evidence for Sprint Review
+
+Durante este sprint se alcanzaron las versiones completas de la Aplicación Web, la aplicación móvil, el gateway Edge y la aplicación embebida, y se conectó el Edge con la Aplicación Web, cumpliendo con los objetivos planteados en el alcance del sprint.
+
+La Aplicación Web recibe, a través del backend, los datos que envía el Edge: en el detalle de cada nodo se muestra el estado de cada componente, su última señal y la última lectura de cada sensor. Cada nodo admite uno o dos servomotores de puerta, y los campos de contraseña incluyen un botón para mostrar u ocultar el texto. La sección de Configuración conserva los datos generales del sistema y los protocolos de emergencia, ya que los umbrales de detección se definen en el firmware del ESP32.
+
+El gateway Edge recibe las lecturas del ESP32, las guarda localmente y las sincroniza con el backend, asociando cada lectura con su sensor y reportando la salud de los componentes. La aplicación embebida conserva las alarmas locales del ESP32 (LED, buzzer y relé), que funcionan de forma independiente del gateway.
+
+Para probar la solución completa se armó una maqueta que simula una casa de un piso. El ESP32 está ubicado al costado de la maqueta y los sensores se encuentran dentro de ella.
+
+A continuación se muestran los principales resultados obtenidos:
+
+**Maqueta**
+
+![maqueta-1](assets/Sprint-3/maqueta-1.png)
+
+**Maqueta: casa de un piso con el ESP32 al costado y los sensores en su interior.**
+
+![maqueta-2](assets/Sprint-3/maqueta-2.png)
+
+**Maqueta: vista de la casa de un piso.**
+
+##### 6.2.3.7. Services Documentation Evidence for Sprint Review
+
+Durante este sprint se mantuvieron los Web Services del backend y el servicio local del gateway Edge documentados en el Sprint 2. La Aplicación Web consume del backend los endpoints de dispositivos y de componentes de cada nodo para mostrar la información enviada por el Edge.
+
+| Método HTTP | Endpoint | Descripción |
+| ----------- | -------- | ----------- |
+| GET | /api/devices | Listado de nodos y su estado de conexión |
+| GET | /api/devices/{id}/components | Componentes del nodo con su estado y última señal |
+| GET | /api/SensorReadings | Lecturas enviadas por el Edge |
+| GET, PUT | /api/settings | Configuración del sistema |
+
+##### 6.2.3.8. Software Deployment Evidence for Sprint Review
+
+Durante este sprint se mantuvieron los despliegues del Sprint 2.
+
+| Aplicación o servicio | Plataforma | Acceso |
+| --------------------- | ---------- | ------ |
+| Backend | Render, con MySQL en Aiven | https://backend-safecore.onrender.com |
+| Aplicación Web | Vercel | https://web-app-safe-core-ju3w.vercel.app/ |
+| Aplicación móvil | GitHub Releases (APK) | https://github.com/PrimeCoreGroup/SafeCore-AppMovil/releases/latest/download/App-SafeCore.apk |
+| Gateway Edge | Equipo local en la misma red que el ESP32 | `http://<IP-del-gateway>:5000` |
+
+La Aplicación Web se actualiza en Vercel en cada push a `main` del repositorio `webApp-SafeCore`.
+
+##### 6.2.3.9. Team Collaboration Insights during Sprint
+
+Durante este sprint, el equipo trabajó de forma colaborativa en el cierre de la solución: la Aplicación Web, la aplicación móvil, el gateway Edge, la aplicación embebida y la maqueta. Nos reunimos por Discord para planificar el sprint y, a lo largo del proceso, mantuvimos comunicación constante a través de GitHub y los canales del equipo, repartiendo las tareas por componente. Con el trabajo conjunto entre el Edge, el backend y la Aplicación Web logramos que las lecturas y el estado de los componentes del ESP32 se muestren en la web, y con la maqueta pudimos probar la solución completa.
+
+![colaboracion-sprint3](assets/Sprint-3/colaboracion.png)
+
+**Evidencia de colaboración del equipo durante el Sprint 3.**
 
 ---
 
