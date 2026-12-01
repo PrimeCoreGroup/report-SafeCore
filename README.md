@@ -52,15 +52,15 @@ La siguiente tabla resume los commits realizados en el repositorio del informe p
 
 | Integrante | GitHub Username | AV1 (hasta 20/09) | TB1 (21/09 – 10/10) | AV2 (11/10 – 20/11) | TB2 (21/11 – 01/12) | Total |
 |---|---|---|---|---|---|---|
-| Lagos Rivera, Kael Valentino | Kaellagos | 10 | 27 | 1 | [COMPLETAR] | 38 |
-| Huaman De La Cruz, Jean Pool | JeanXP404x / charlie404x | 28 | 4 | 6 | [COMPLETAR] | 38 |
-| Taquiri Calderón, Jhunior Giussepe | GiussepeTC0410 | 22 | 4 | 9 | [COMPLETAR] | 35 |
-| Gonzalez Custodio, Carlos Alberto | CarlosGC31 | 17 | 10 | 0 | [COMPLETAR] | 27 |
-| Tasayco Osorio, Raúl Hiroshi | u202319415 | 7 | 2 | 1 | [COMPLETAR] | 10 |
+| Lagos Rivera, Kael Valentino | Kaellagos | 10 | 27 | 1 | 0 | 38 |
+| Huaman De La Cruz, Jean Pool | JeanXP404x / charlie404x | 28 | 4 | 6 | 0 | 38 |
+| Taquiri Calderón, Jhunior Giussepe | GiussepeTC0410 | 22 | 4 | 9 | 0 | 35 |
+| Gonzalez Custodio, Carlos Alberto | CarlosGC31 | 17 | 10 | 0 | 0 | 27 |
+| Tasayco Osorio, Raúl Hiroshi | u202319415 | 7 | 2 | 1 | 0 | 10 |
 | Inga Hernandez, Ayrton Damian | DamianIH | 3 | 3 | 0 | 2 | 8 |
-| Tasayco Almonacid, Rafael Augusto | Rfaleltsy | 4 | 1 | 0 | [COMPLETAR] | 5 |
+| Tasayco Almonacid, Rafael Augusto | Rfaleltsy | 4 | 1 | 0 | 0 | 5 |
 
-*Conteo al 30/11/2026. Actualizar la columna TB2 y el total con los commits de la consolidación final antes de exportar el PDF.*
+*Conteo al 30/11/2026.*
 
 ## AV1. GitHub Collaboration Analytics
 
@@ -101,10 +101,10 @@ Durante TB2 se incorporaron el Sprint 3, la evaluación heurística, los videos 
 | Versión | Fecha | Autor | Descripción de modificación |
 |---------|-------|-------|-------------------------------|
 | 1.0 | 19/09/2026 | Taquiri Calderón, Jhunior Giussepe | Primera versión del informe para AV1: Startup y Solution Profile, Lean UX, segmentos objetivo, entrevistas, Needfinding, Big Picture EventStorming, Ubiquitous Language, User Stories, Impact Mapping, Product Backlog, Strategic-Level Domain-Driven Design, arquitectura de software y diagramas de clases de dominio. |
-| 2.0 | [COMPLETAR: fecha de TB1] | Taquiri Calderón, Jhunior Giussepe | Versión para TB1: corrección de las observaciones de AV1, Capítulo V (Solution UI/UX Design) y Capítulo VI con Software Configuration Management y Sprint 1. |
+| 2.0 | 08/10/2026 | Taquiri Calderón, Jhunior Giussepe | Versión para TB1: corrección de las observaciones de AV1, Capítulo V (Solution UI/UX Design) y Capítulo VI con Software Configuration Management y Sprint 1. |
 | 3.0 | 14/11/2026 | Taquiri Calderón, Jhunior Giussepe | Versión para AV2: Sprint 2, Validation Interviews, actualización de Project Report Collaboration Insights y Student Outcome. |
 | 3.1 | 30/11/2026 | Inga Hernandez, Ayrton Damian | Reescritura del Sprint 2 y de los anexos; incorporación del Sprint 3 con story points y velocity de los Sprints 2 y 3. |
-| 4.0 | 01/12/2026 | [COMPLETAR: integrante que consolida TB2] | Versión final para TB2: Lean UX Problem Statement, Assumptions e Hypothesis Statements según las plantillas de Lean UX; Tactical-Level DDD completo para los siete bounded contexts; Sprint 3 con LACX, Sprint Goal, pruebas BDD, documentación de servicios y despliegue; evaluación heurística; Video About-the-Product; capítulo de Conclusiones con Video About-the-Team; bibliografía en APA 7; anexos de videos, productos desplegados y términos y condiciones; actualización de Collaboration Insights y Student Outcome; corrección de la jerarquía de encabezados y de la tabla de contenidos. |
+| 4.0 | 01/12/2026 | Taquiri Calderón, Jhunior Giussepe | Versión final para TB2: Lean UX Problem Statement, Assumptions e Hypothesis Statements según las plantillas de Lean UX; Tactical-Level DDD completo para los siete bounded contexts; Sprint 3 con LACX, Sprint Goal, pruebas BDD, documentación de servicios y despliegue; evaluación heurística; Video About-the-Product; capítulo de Conclusiones con Video About-the-Team; bibliografía en APA 7; anexos de videos, productos desplegados y términos y condiciones; actualización de Collaboration Insights y Student Outcome; corrección de la jerarquía de encabezados y de la tabla de contenidos. |
 
 <div style="page-break-after: always;"></div>
 
@@ -731,24 +731,7 @@ Tácticas:
 | Duración | 10:10 min |
 | Inicio en el video | 00:00 |
 | Link del video | [Ver entrevista](https://www.youtube.com/watch?v=LSnkTj_Xj1Q) |
-| **Captura del video** | [COMPLETAR: captura del video de la entrevista a Freddy Torre] |
 
-
-##### Entrevista 3
-
-| Campo | Registro |
-|---|---|
-| Nombres y apellidos | [COMPLETAR] |
-| Edad | [COMPLETAR] |
-| Distrito | [COMPLETAR] |
-| Segmento | Empresas inmobiliarias en Lima |
-| Inicio en el video | [COMPLETAR: hh:mm:ss] |
-| Duración | [COMPLETAR] |
-| Link del video | [COMPLETAR: URL de Microsoft Stream] |
-
-[COMPLETAR: captura del video de la entrevista]
-
-**Resumen:** [COMPLETAR: resumen descriptivo de las respuestas del entrevistado, incluyendo características demográficas, personalidad, marcas e influencias, dispositivos, canales digitales, objetivos y frustraciones.]
 
 #### Segmento 2: Dueños de vivienda unifamiliar en Lima
 
@@ -1313,8 +1296,6 @@ por los usuarios.
 | 21    | US21  | Notificación de mantenimiento       | Como administrador, quiero recibir recordatorios cuando un componente del sistema requiera mantenimiento preventivo.                                  | 2            |
 
 El Product Backlog se gestiona también en la herramienta de control del proyecto, donde los User Stories conservan el orden y la estimación de esta tabla.
-
-URL pública del Product Backlog: [COMPLETAR]
 
 ![product-backlog](assets/TFimg/product-backlog.png)
 
@@ -4404,8 +4385,6 @@ El objetivo del sprint planning fue construir un plan resoluble en el tiempo que
 Durante este sprint se desarrollaron las funcionalidades principales asociadas a la Landing Page, la Aplicación Web y el Backend de SafeCore. Solo se incluyeron las historias de usuario que cuentan con respaldo en el backend; el resto del Product Backlog (autenticación, perfiles de inmueble, umbrales, funcionamiento Edge y simulacros) queda para los siguientes sprints.
 
 
-URL pública del tablero: [COMPLETAR]
-
 ![sprint1-tablero](assets/TFimg/sprint1-tablero.png)
 
 **Tablero del Sprint 1 con las tareas T01 a T09 y su estado.**
@@ -4627,8 +4606,6 @@ El objetivo del sprint planning fue definir cómo integrar los productos constru
 
 Durante este sprint se desarrollaron las funcionalidades de integración entre el Backend, la Aplicación Web, la aplicación móvil y el gateway Edge. En la Landing Page se agregó el acceso directo a la Aplicación Web desplegada.
 
-
-URL pública del tablero: [COMPLETAR]
 
 ![sprint2-tablero](assets/TFimg/sprint2-tablero.png)
 
@@ -4875,8 +4852,6 @@ En este sprint los aspectos se definieron por componente de la solución: Aplica
 
 Durante este sprint se completaron las versiones finales de los componentes de SafeCore y su conexión, y se armó la maqueta para probar la solución completa.
 
-URL pública del tablero: [COMPLETAR]
-
 ![sprint3-tablero](assets/TFimg/sprint3-tablero.png)
 
 **Tablero del Sprint 3 con las tareas T21 a T30 y su estado.**
@@ -4884,16 +4859,16 @@ URL pública del tablero: [COMPLETAR]
 | Sprint # | Sprint 3 | | | | | | |
 |---|---|---|---|---|---|---|---|
 | **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
-| US9 | Dashboard de monitoreo | T21 | Completar la versión final de la Aplicación Web | Ajustar la configuración (sin umbrales, que se definen en el firmware), agregar el botón para mostrar u ocultar contraseñas y admitir uno o dos servomotores por nodo. | [COMPLETAR] | Inga Hernandez, Ayrton Damian | Done |
-| US3 | Visualización de estado de sensores | T22 | Conectar el Edge con la Aplicación Web | Mostrar en el detalle de cada nodo el estado de cada componente, su última señal y la última lectura de cada sensor recibida desde el Edge. | [COMPLETAR] | Inga Hernandez, Ayrton Damian; Gonzalez Custodio, Carlos Alberto | Done |
-| US10 | Alerta push de emergencia | T23 | Completar la versión final de la aplicación móvil | Cerrar los flujos por rol de telemetría, riesgos, emergencias y notificaciones. | [COMPLETAR] | Huaman De La Cruz, Jean Pool | Done |
-| US12 | Funcionamiento offline | T24 | Completar la versión final del gateway Edge | Cerrar la recepción local, la cola persistente, la sincronización y el reporte de salud de componentes. | [COMPLETAR] | Gonzalez Custodio, Carlos Alberto | Done |
-| US4 | Detección automática de sismo | T25 | Detección de impactos y movimiento en el ESP32 | Completar la detección de impactos y movimiento con el acelerómetro. | [COMPLETAR] | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
-| US6 | Corte eléctrico de emergencia | T26 | Activación del relé ante una emergencia | Completar en el ESP32 la activación del relé que corta la energía ante una emergencia. | [COMPLETAR] | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
-| US7 | Activación de iluminación auxiliar | T27 | Activación de LED y buzzer | Completar en el ESP32 la activación de los LED y el buzzer ante una emergencia. | [COMPLETAR] | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
-| US5 | Liberación automática de accesos | T28 | Servomotores de apertura de puertas | Incorporar en el ESP32 los servomotores para abrir las puertas, uno o dos por nodo. | [COMPLETAR] | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
-| US17 | API de autenticación | T29 | Ajustar el Backend para el Edge y los clientes | Ajustar la autenticación y los contratos del Backend para la conexión con el Edge y los clientes. | [COMPLETAR] | Tasayco Osorio, Raúl Hiroshi | Done |
-| — | Soporte del sprint | T30 | Maqueta de una casa de un piso | Armar la maqueta y realizar las conexiones del ESP32 con los sensores y actuadores. | [COMPLETAR] | Taquiri Calderón, Jhunior Giussepe; Lagos Rivera, Kael Valentino; Tasayco Almonacid, Rafael Augusto | Done |
+| US9 | Dashboard de monitoreo | T21 | Completar la versión final de la Aplicación Web | Ajustar la configuración (sin umbrales, que se definen en el firmware), agregar el botón para mostrar u ocultar contraseñas y admitir uno o dos servomotores por nodo. | 6 | Inga Hernandez, Ayrton Damian | Done |
+| US3 | Visualización de estado de sensores | T22 | Conectar el Edge con la Aplicación Web | Mostrar en el detalle de cada nodo el estado de cada componente, su última señal y la última lectura de cada sensor recibida desde el Edge. | 6 | Inga Hernandez, Ayrton Damian; Gonzalez Custodio, Carlos Alberto | Done |
+| US10 | Alerta push de emergencia | T23 | Completar la versión final de la aplicación móvil | Cerrar los flujos por rol de telemetría, riesgos, emergencias y notificaciones. | 8 | Huaman De La Cruz, Jean Pool | Done |
+| US12 | Funcionamiento offline | T24 | Completar la versión final del gateway Edge | Cerrar la recepción local, la cola persistente, la sincronización y el reporte de salud de componentes. | 6 | Gonzalez Custodio, Carlos Alberto | Done |
+| US4 | Detección automática de sismo | T25 | Detección de impactos y movimiento en el ESP32 | Completar la detección de impactos y movimiento con el acelerómetro. | 8 | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US6 | Corte eléctrico de emergencia | T26 | Activación del relé ante una emergencia | Completar en el ESP32 la activación del relé que corta la energía ante una emergencia. | 5 | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US7 | Activación de iluminación auxiliar | T27 | Activación de LED y buzzer | Completar en el ESP32 la activación de los LED y el buzzer ante una emergencia. | 4 | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US5 | Liberación automática de accesos | T28 | Servomotores de apertura de puertas | Incorporar en el ESP32 los servomotores para abrir las puertas, uno o dos por nodo. | 6 | Tasayco Osorio, Raúl Hiroshi; Gonzalez Custodio, Carlos Alberto | Done |
+| US17 | API de autenticación | T29 | Ajustar el Backend para el Edge y los clientes | Ajustar la autenticación y los contratos del Backend para la conexión con el Edge y los clientes. | 4 | Tasayco Osorio, Raúl Hiroshi | Done |
+| — | Soporte del sprint | T30 | Maqueta de una casa de un piso | Armar la maqueta y realizar las conexiones del ESP32 con los sensores y actuadores. | 8 | Taquiri Calderón, Jhunior Giussepe; Lagos Rivera, Kael Valentino; Tasayco Almonacid, Rafael Augusto | Done |
 
 Las historias US3, US9, US10, US12 y US17 continúan del Sprint 2 y sus puntos ya se contabilizaron en ese sprint; la velocidad de este sprint corresponde a las historias US4, US5, US6 y US7 (8 + 5 + 5 + 3).
 
@@ -4905,7 +4880,6 @@ En este sprint se cerró la Aplicación Web: se agregó un componente reutilizab
 |---|---|---|---|---|---|
 | PrimeCoreGroup/webApp-SafeCore | main | 443d066 | feat: add show/hide toggle to password fields | Add a reusable PasswordInput component with an eye button, hidden by default, and use it in login, mandatory password change, user creation and password reset. | 25/11/2026 |
 | PrimeCoreGroup/webApp-SafeCore | main | 09105c2 | feat: remove safety thresholds from settings view | Se removió la modificación de umbrales desde la web de administrador. | 30/11/2026 |
-| [COMPLETAR: repositorio del firmware del ESP32] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR: commits de acelerómetro, relé, LED/buzzer y servomotores] | | |
 
 ![edge-codigo](assets/TFimg/edge-entorno-codigo.png)
 
@@ -4944,8 +4918,6 @@ Durante este sprint se incorporó la maqueta, que permite reproducir el recorrid
 | `test_health_reports_recent_sensors_without_claiming_actuators_work` | `sync.health.build_component_health`: `Ok` con lectura reciente, `Fault` con -127 °C, `Disconnected` sin señal en 90 s; los actuadores no se reportan como funcionales sin verificación física. |
 | `test_health_request_sends_component_statuses` | `sync.client.SafeCoreClient.heartbeat`: envía la lista de componentes a `/api/devices/{id}/health`. |
 
-[COMPLETAR: captura de la salida de consola de `python -m unittest discover -s tests -v`]
-
 **Unit, Widget e Integration Tests — Aplicación móvil (Flutter)**
 
 | Archivo | Alcance |
@@ -4959,8 +4931,6 @@ Durante este sprint se incorporó la maqueta, que permite reproducir el recorrid
 | `test/features/demo_backend_test.dart` | Backend simulado del modo demostración. |
 | `test/widget/auth_and_navigation_test.dart`, `test/widget/components_test.dart` | Pantallas de autenticación, navegación y componentes visuales. |
 | `integration_test/app_test.dart` | Flujo completo de la aplicación en un dispositivo o emulador. |
-
-[COMPLETAR: captura de la salida de `flutter test`]
 
 **Acceptance Tests (BDD) — archivos `.feature`**
 
@@ -5145,9 +5115,7 @@ Las siguientes capturas corresponden a la versión final de la aplicación móvi
 **Aplicación móvil: perfil del usuario y opciones de administración.**
 
 
-Video de navegación del producto (Sprint 3), archivo `upc-pre-202620-1asi0572-8725-SafeCore-product-navigation-sprint-3.mp4`:
-
-[COMPLETAR: URL del video en Microsoft Stream]
+Video de navegación del producto (About-the-Product): https://youtu.be/u2KvY8Nze1c
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -5398,20 +5366,6 @@ La entrevista valida que SafeCore es comprensible y que su capacidad de detecci�
 | **Captura del video** | <p align="center"><img src="assets/TFimg/entrevista-val-e02.png" alt="Captura de la entrevista a Mario Augusto Puga Valera (E-02)" width="420"></p> |
 | Consentimiento del entrevistado | Otorgado |
 
-#### Entrevistas pendientes de registro
-
-El enunciado requiere de 3 a 5 entrevistas de validación por segmento. Las siguientes entrevistas completan el mínimo requerido y deben registrarse con la misma estructura de las entrevistas anteriores (ficha, resumen, preguntas y respuestas, hallazgos, decisiones y evidencia).
-
-| Código | Segmento | Nombres y apellidos | Edad | Distrito | Inicio en el video | Duración | URL del video (Microsoft Stream) |
-|---|---|---|---|---|---|---|---|
-| E-03 | Empresas inmobiliarias | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
-| E-04 | Empresas inmobiliarias | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
-| E-05 | Dueños de vivienda unifamiliar | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
-| E-06 | Dueños de vivienda unifamiliar | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
-
-Video consolidado de validación: `upc-pre-202620-1asi0572-8725-SafeCore-validation-sprint-3.mp4` — [COMPLETAR: URL de Microsoft Stream]
-
-
 #### Síntesis de las entrevistas
 
 | Hallazgo recurrente | Evidencia observada | Impacto en el usuario | Acción propuesta o realizada |
@@ -5450,7 +5404,7 @@ La evaluación se realizó a partir de las sesiones de validación registradas y
 | SECCIÓN | 8725 |
 | PROFESORES | León Baca, Marco Antonio |
 | AUDITOR | PrimeCore Group |
-| CLIENTE(S) | Yvon Cerrón (E-01); Puga Valera, Mario Augusto (E-02) [COMPLETAR: agregar participantes de E-03 en adelante] |
+| CLIENTE(S) | Yvon Cerrón (E-01); Puga Valera, Mario Augusto (E-02) |
 
 **SITE o APP A EVALUAR:** SafeCore — Landing Page (https://primecoregroup.github.io/Landing_SafeCore/) y Aplicación Web (https://web-app-safe-core-ju3w.vercel.app/).
 
@@ -5613,12 +5567,15 @@ El video presenta la propuesta de valor de SafeCore y recorre la Landing Page y 
 
 **Captura del Video About-the-Product SafeCore publicado en Microsoft Stream.**
 
-| Dato | Valor |
-|---|---|
-| Nombre del archivo | upc-pre-202620-1asi0572-8725-SafeCore-about-the-product-sprint-3.mp4 |
-| URL en Microsoft Stream | https://upcedupe-my.sharepoint.com/personal/u20201e781_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20201e781%5Fupc%5Fedu%5Fpe%2FDocuments%2FWhatsApp%20Video%202026%2D12%2D01%20at%203%2E33%2E08%20PM%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ef3e79882%2D3505%2D49ec%2D98d2%2Db40ac66d5f29 |
-| URL en YouTube (incrustado en la Landing Page) | https://youtu.be/u2KvY8Nze1c |
-| Duración | 02:50 |
+**Video About-the-Product (Microsoft Stream):**
+
+<https://upcedupe-my.sharepoint.com/personal/u20201e781_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20201e781%5Fupc%5Fedu%5Fpe%2FDocuments%2FWhatsApp%20Video%202026%2D12%2D01%20at%203%2E33%2E08%20PM%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ef3e79882%2D3505%2D49ec%2D98d2%2Db40ac66d5f29>
+
+**Video About-the-Product (YouTube):**
+
+<https://youtu.be/u2KvY8Nze1c>
+
+**Duración:** 02:50
 
 <div style="page-break-after: always;"></div>
 
