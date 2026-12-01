@@ -23,14 +23,14 @@ Proyecto<br>
 
 <div align="left">
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<strong>Código</strong>&emsp;&emsp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;<strong>Apellidos y Nombres</strong><br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202020230&emsp;&emsp;Gonzalez Custodio, Carlos Alberto<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20201E781&emsp;&emsp;Huaman De La Cruz, Jean Pool<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U201924756&emsp;&emsp;Inga Hernandez, Ayrton Damian<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202210104&emsp;&emsp;Lagos Rivera, Kael Valentino<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20221C576&emsp;&emsp;Taquiri Calderón, Jhunior Giussepe<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20231F226&emsp;&emsp;Tasayco Almonacid, Rafael Augusto<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202319415&emsp;&emsp;Tasayco Osorio, Raúl Hiroshi<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<strong>Código</strong>&emsp;&emsp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;<strong>Apellidos y Nombres</strong><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202020230&emsp;&emsp;Gonzalez Custodio, Carlos Alberto<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20201E781&emsp;&emsp;Huaman De La Cruz, Jean Pool<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U201924756&emsp;&emsp;Inga Hernandez, Ayrton Damian<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202210104&emsp;&emsp;Lagos Rivera, Kael Valentino<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20221C576&emsp;&emsp;Taquiri Calderón, Jhunior Giussepe<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20231F226&emsp;&emsp;Tasayco Almonacid, Rafael Augusto<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202319415&emsp;&emsp;Tasayco Osorio, Raúl Hiroshi<br>
 
 </div>
 
@@ -5671,7 +5671,7 @@ El video presenta la propuesta de valor de SafeCore y recorre la Landing Page y 
 
 **Video About-the-Product (Microsoft Stream):**
 
-<https://upcedupe-my.sharepoint.com/personal/u20201e781_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20201e781%5Fupc%5Fedu%5Fpe%2FDocuments%2FWhatsApp%20Video%202026%2D12%2D01%20at%203%2E33%2E08%20PM%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ef3e79882%2D3505%2D49ec%2D98d2%2Db40ac66d5f29>
+<https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201e781_upc_edu_pe/IQBZChhnZp8kR7RwLuCKueqLAa9qF9mg7-wdTlaUi7yD4vQ?e=r8muxt&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>
 
 **Video About-the-Product (YouTube):**
 
@@ -5725,6 +5725,8 @@ El video presenta la propuesta de valor de SafeCore y recorre la Landing Page y 
 
 <https://youtu.be/oeviDBGHwY0>
 
+<https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201e781_upc_edu_pe/IQDIQBhmXNWVTq2zfLO0UU6VAdj3QGADUd8KC5ZhsDO-p8U?e=RLLHvn&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>
+
 <div style="page-break-after: always;"></div>
 
 # Bibliografía
@@ -5776,6 +5778,10 @@ El video presenta la propuesta de valor de SafeCore y recorre la Landing Page y 
 <div style="page-break-after: always;"></div>
 
 ## Anexo B: Productos desplegados y repositorios
+
+#### Esta es la cuenta de administrador del sistema:
+- Correo electrónico: dexter123@gmail.com
+- Contraseña: Dexter.1234$
 
 **Landing Page:**
 
