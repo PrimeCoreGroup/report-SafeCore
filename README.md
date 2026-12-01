@@ -4147,7 +4147,11 @@ En esta sección se presentan los diagramas de flujo de usuario (User Flow Diagr
 
 ## 5.5. Applications Prototyping
 
+Los prototipos de SafeCore se elaboraron en Figma a partir de los mock-ups y siguen los paths definidos en los User Flow Diagrams. Las decisiones de interacción responden al sistema de navegación definido en la arquitectura de información: una barra lateral fija con los módulos principales (Panel principal, Ubicaciones, Alertas, Analítica, Usuarios, Configuración y Nodos) en la versión desktop, y una barra de navegación inferior en la versión móvil, de modo que el usuario llegue a cualquier módulo en un solo paso. Las alertas se priorizan visualmente y se accede a su detalle desde el panel o desde el listado, siguiendo el flujo "monitorear → atender una alerta → resolverla".
+
 ### Web Applications Prototyping
+
+Los prototipos web simulan la navegación de los flujos de monitoreo del sistema, atención de alertas, consulta de analítica y gestión de sensores.
 
 ![Prototyping_1](assets/Chapter-5/Web_Prototyping_1.png)
 
@@ -4155,10 +4159,89 @@ En esta sección se presentan los diagramas de flujo de usuario (User Flow Diagr
 
 ![Prototyping_3](assets/Chapter-5/Web_Prototyping_3.png)
 
+### Mobile Applications Prototyping
+
+La aplicación móvil reproduce los mismos flujos con navegación inferior por pestañas (Inicio, Dispositivos, Riesgos, Emergencias y Perfil), adaptados al rol del usuario.
+
+![proto-movil-login](assets/TFimg/movil-login.jpg)
+
+**Flujo móvil: inicio de sesión.**
+
+![proto-movil-inicio](assets/TFimg/movil-inicio-administrador.jpg)
+
+**Flujo móvil: inicio con el estado general del sistema.**
+
+![proto-movil-riesgos](assets/TFimg/movil-riesgos.jpg)
+
+**Flujo móvil: riesgos activos y resueltos.**
+
+![proto-movil-detalle](assets/TFimg/movil-detalle-riesgo.jpg)
+
+**Flujo móvil: detalle de un riesgo.**
+
+### Video de navegación
+
+El siguiente video demuestra y explica la navegación de la Landing Page y de la Aplicación Web, cubriendo los principales flujos de interacción.
+
+![video-navegacion](assets/TFimg/video-about-the-product.png)
+
+**Captura del video de navegación de la Landing Page y la Aplicación Web.**
+
+**Enlace del video (Microsoft Stream):**
+
+<https://upcedupe-my.sharepoint.com/personal/u20201e781_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20201e781%5Fupc%5Fedu%5Fpe%2FDocuments%2FWhatsApp%20Video%202026%2D12%2D01%20at%203%2E33%2E08%20PM%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ef3e79882%2D3505%2D49ec%2D98d2%2Db40ac66d5f29>
+
+**Enlace del video (YouTube):**
+
+<https://youtu.be/u2KvY8Nze1c>
 
 ## 5.6. IoT Device Design
-<img width="882" height="580" alt="Image" src="https://github.com/user-attachments/assets/f2b6222f-dac0-4a2a-9fa3-98ef9256e16c" />
-Link del Wokwi: https://wokwi.com/projects/477339954756526081
+
+El dispositivo IoT de SafeCore es un nodo basado en un ESP32 que concentra los sensores de detección y los actuadores de respuesta de una zona del inmueble. Los criterios de diseño fueron: (1) **autonomía local**, de modo que la detección y la respuesta ocurran en el propio ESP32 sin depender de Internet ni del gateway; (2) **respuesta inmediata y multisensorial**, combinando señales visuales (LED), sonoras (buzzer) y físicas (relé y servomotor de puerta); (3) **bajo costo y componentes disponibles en el mercado local**; y (4) **integración con la plataforma**, enviando cada lectura al gateway Edge para su sincronización con el backend.
+
+La interfaz física sigue la guía de estilos para IoT: el LED verde indica sistema listo, el LED rojo y el buzzer continuo indican peligro, y la alarma se mantiene mientras persista la condición de riesgo, lo que hace el estado del sistema comprensible para cualquier persona sin necesidad de una pantalla.
+
+### Diagrama de bloques del dispositivo
+
+![iot-device-design](assets/TFimg/iot-device-design.png)
+
+**Diseño del nodo IoT: sensores, actuadores, pines del ESP32 y flujo de telemetría hacia la plataforma.**
+
+| Componente | Tipo | Conexión al ESP32 | Función |
+|---|---|---|---|
+| MPU-6050 | Sensor | I2C, dirección 0x68 | Detecta sismos e impactos por la variación de la aceleración (umbral de 200 unidades). |
+| MQ-2 | Sensor | GPIO 32 (digital) y GPIO 34 (analógico) | Detecta gas y humo por alarma digital o por un incremento brusco de la lectura analógica. |
+| DS18B20 | Sensor | GPIO 4 (OneWire) | Mide la temperatura; considera calor excesivo desde 40 °C. |
+| Relé | Actuador | GPIO 19 | Corta la energía del circuito protegido o cierra la válvula ante un peligro. |
+| LED verde / LED rojo | Actuador | GPIO 23 / GPIO 27 | Indican sistema listo y alerta. |
+| Buzzer | Actuador | GPIO 18 | Alarma sonora continua mientras persista el peligro. |
+| Servomotor | Actuador | Señal PWM | Abre la puerta de evacuación (uno o dos por nodo). |
+
+### Diagrama de circuito (Wokwi)
+
+El circuito se diseñó y simuló en Wokwi antes de armar el prototipo físico.
+
+<p align="center"><img width="882" height="580" alt="Image" src="https://github.com/user-attachments/assets/f2b6222f-dac0-4a2a-9fa3-98ef9256e16c" /></p>
+
+**Simulación del circuito del nodo SafeCore en Wokwi.**
+
+Enlace del proyecto en Wokwi: https://wokwi.com/projects/477339954756526081
+
+### Flujo de interacción del dispositivo
+
+1. Al encender, el ESP32 calibra las lecturas iniciales, enciende el LED verde y emite un tono de inicio.
+2. En cada ciclo lee el acelerómetro, el sensor de gas y la temperatura.
+3. Si detecta gas, un impacto o calor excesivo, apaga el LED verde, enciende el LED rojo, activa el buzzer, acciona el relé y abre la puerta con el servomotor.
+4. Cuando la condición de peligro desaparece, el nodo vuelve al estado normal.
+5. En paralelo, cada lectura se envía por Wi-Fi al gateway Edge, que la guarda localmente y la sincroniza con el backend; si no hay conexión, el ESP32 conserva temporalmente hasta 192 lecturas.
+
+### Prototipo físico
+
+![proto-fisico](assets/TFimg/maqueta-prototipo-conexiones.png)
+
+**Prototipo físico del nodo instalado en la maqueta de la vivienda.**
+
+<div style="page-break-after: always;"></div>
 
 # Capítulo VI: Product Implementation, Validation & Deployment
 
@@ -4343,6 +4426,25 @@ El backend expone los endpoints REST bajo el prefijo `/api/*` y publica la docum
 
 - Repositorio: https://github.com/PrimeCoreGroup/backend-SafeCore
 - Swagger UI: https://backend-safecore.onrender.com/swagger/index.html
+
+**Gateway Edge**
+
+El gateway se instala en un equipo de la red local de la propiedad: se crea un entorno virtual de Python, se instalan las dependencias de `requirements.txt`, se configura el archivo `.env` con el identificador y el secreto del nodo, la clave local y los identificadores de los componentes, y se ejecuta `app.py`. El ESP32 se programa con el firmware de `firmware/SafeCoreEdgeGateway/` desde Arduino IDE.
+
+- Repositorio: https://github.com/PrimeCoreGroup/SafeCore-edge
+
+**Aplicación Móvil**
+
+La aplicación Flutter se compila como APK y se publica en GitHub Releases para su instalación en dispositivos Android.
+
+- Repositorio: https://github.com/PrimeCoreGroup/SafeCore-AppMovil
+- Descarga: https://github.com/PrimeCoreGroup/SafeCore-AppMovil/releases/latest
+
+**Deployment Diagram (C4 Model)**
+
+![Diagrama Deployment de SafeCore](assets/Chapter-4/SoftwareArchitecture/Deployment.png)
+
+**Diagrama de despliegue (C4 Model) de SafeCore.**
 
 ## 6.2. Landing Page, Services & Applications Implementation
 
