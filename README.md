@@ -4225,7 +4225,7 @@ El circuito se diseñó y simuló en Wokwi antes de armar el prototipo físico.
 
 **Simulación del circuito del nodo SafeCore en Wokwi.**
 
-Enlace del proyecto en Wokwi: https://wokwi.com/projects/477339954756526081
+Enlace del proyecto en Wokwi: <https://wokwi.com/projects/482176212475114497>
 
 ### Flujo de interacción del dispositivo
 
@@ -5771,7 +5771,7 @@ El video presenta la propuesta de valor de SafeCore y recorre la Landing Page y 
 
 **Video de exposición TB2:**
 
-[COMPLETAR: URL del video de exposición TB2]
+<https://youtu.be/_k3X0tdv1eM>
 
 <div style="page-break-after: always;"></div>
 
@@ -5807,7 +5807,7 @@ El video presenta la propuesta de valor de SafeCore y recorre la Landing Page y 
 
 **Simulación del dispositivo IoT (Wokwi):**
 
-<https://wokwi.com/projects/477339954756526081>
+<https://wokwi.com/projects/482176212475114497>
 
 <div style="page-break-after: always;"></div>
 
