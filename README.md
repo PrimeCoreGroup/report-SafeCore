@@ -105,6 +105,7 @@ Durante TB2 se incorporaron el Sprint 3, la evaluación heurística, los videos 
 | 3.0 | 14/11/2026 | Taquiri Calderón, Jhunior Giussepe | Versión para AV2: Sprint 2, Validation Interviews, actualización de Project Report Collaboration Insights y Student Outcome. |
 | 3.1 | 30/11/2026 | Inga Hernandez, Ayrton Damian | Reescritura del Sprint 2 y de los anexos; incorporación del Sprint 3 con story points y velocity de los Sprints 2 y 3. |
 | 4.0 | 01/12/2026 | Taquiri Calderón, Jhunior Giussepe | Versión final para TB2: Lean UX Problem Statement, Assumptions e Hypothesis Statements según las plantillas de Lean UX; Tactical-Level DDD completo para los siete bounded contexts; Sprint 3 con LACX, Sprint Goal, pruebas BDD, documentación de servicios y despliegue; evaluación heurística; Video About-the-Product; capítulo de Conclusiones con Video About-the-Team; bibliografía en APA 7; anexos de videos, productos desplegados y términos y condiciones; actualización de Collaboration Insights y Student Outcome; corrección de la jerarquía de encabezados y de la tabla de contenidos. |
+| 4.1 | 01/12/2026 | Taquiri Calderón, Jhunior Giussepe | Video About-the-Team: resumen, pauta de secuencias de contenido con tiempos, enlaces de Microsoft Stream y YouTube y duración; corrección de los datos de la Entrevista 2 del Segmento 1 en el registro de entrevistas. |
 
 <div style="page-break-after: always;"></div>
 
@@ -723,10 +724,10 @@ Tácticas:
 | Campo | Información |
 |---|---|
 | **Fotografía** | <p align="center"><img src="assets/Entrevistas/entrevista2.png" alt="Foto de Freddy Jesús Torre" width="280"></p> |
-| Entrevistado | [Freddy Torre] |
-| Edad | [30] |
-| Distrito | [Surco] |
-| Ocupación / Cargo | [Médico] |
+| Entrevistado | Freddy Torre |
+| Edad | 30 |
+| Distrito | Surco |
+| Ocupación / Cargo | Médico |
 | Fecha | 17/09/2026 |
 | Duración | 10:10 min |
 | Inicio en el video | 00:00 |
@@ -5721,11 +5722,29 @@ El video presenta la propuesta de valor de SafeCore y recorre la Landing Page y 
 
 ## Video About-the-Team
 
-**Enlace del video About-the-Team:**
+El Video About-the-Team presenta el testimonio de los siete integrantes de PrimeCore Group sobre su participación en el desarrollo de SafeCore. Cada integrante describe las actividades que realizó, los productos en los que trabajó y las competencias que desarrolló: la organización de la documentación y el diseño estratégico de la solución; la aplicación móvil en Flutter y los diagramas C4; el backend en ASP.NET Core desplegado en Render con su base de datos MySQL en Aiven; la Aplicación Web en Vue y TypeScript desplegada en Vercel; el gateway Edge que conserva y sincroniza las lecturas del ESP32; y la planificación de los sprints y de la maqueta del prototipo físico. Los testimonios coinciden en que la coordinación constante entre los integrantes fue clave para integrar el hardware, el backend y las aplicaciones en una solución funcional.
+
+**Pauta de secuencias de contenido**
+
+| Inicio (hh:mm:ss) | Sección |
+|---|---|
+| 00:00:00 | Testimonio: Taquiri Calderón, Jhunior Giussepe — documentación, diseño estratégico, prototipos en Figma y coordinación del equipo |
+| 00:01:01 | Testimonio: Huaman De La Cruz, Jean Pool — aplicación móvil en Flutter y diagramas C4 |
+| 00:02:07 | Testimonio: Tasayco Almonacid, Rafael Augusto — trabajo en equipo y toma de decisiones |
+| 00:02:59 | Testimonio: Tasayco Osorio, Raúl Hiroshi — backend, base de datos, despliegue y conexiones del ESP32 |
+| 00:04:02 | Testimonio: Inga Hernandez, Ayrton Damian — Aplicación Web en Vue y TypeScript |
+| 00:05:32 | Testimonio: Gonzalez Custodio, Carlos Alberto — gateway Edge y lectura del ESP32 |
+| 00:05:56 | Testimonio: Lagos Rivera, Kael Valentino — organización de los sprints y planificación de la maqueta |
+
+**Video About-the-Team (Microsoft Stream):**
+
+<https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221c576_upc_edu_pe/IQB05edURqSUTLaEUlJfwDbhAcUtmNxVzc9990iXfLCraxA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4lzy1H>
+
+**Video About-the-Team (YouTube):**
 
 <https://youtu.be/oeviDBGHwY0>
 
-<https://upcedupe-my.sharepoint.com/:v:/g/personal/u20201e781_upc_edu_pe/IQDIQBhmXNWVTq2zfLO0UU6VAdj3QGADUd8KC5ZhsDO-p8U?e=RLLHvn&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D>
+**Duración:** 06:37
 
 <div style="page-break-after: always;"></div>
 
