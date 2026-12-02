@@ -21,18 +21,16 @@ Proyecto<br>
 
 <strong>Integrantes</strong><br><br>
 
-<div align="left">
-
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<strong>Código</strong>&emsp;&emsp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;<strong>Apellidos y Nombres</strong><br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202020230&emsp;&emsp;Gonzalez Custodio, Carlos Alberto<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20201E781&emsp;&emsp;Huaman De La Cruz, Jean Pool<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U201924756&emsp;&emsp;Inga Hernandez, Ayrton Damian<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202210104&emsp;&emsp;Lagos Rivera, Kael Valentino<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20221C576&emsp;&emsp;Taquiri Calderón, Jhunior Giussepe<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20231F226&emsp;&emsp;Tasayco Almonacid, Rafael Augusto<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202319415&emsp;&emsp;Tasayco Osorio, Raúl Hiroshi<br>
-
-</div>
+<samp>
+<strong>Código</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Apellidos y Nombres</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+U202020230&nbsp;&nbsp;&nbsp;Gonzalez Custodio, Carlos Alberto&nbsp;<br>
+U20201E781&nbsp;&nbsp;&nbsp;Huaman De La Cruz, Jean Pool&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+U201924756&nbsp;&nbsp;&nbsp;Inga Hernandez, Ayrton Damian&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+U202210104&nbsp;&nbsp;&nbsp;Lagos Rivera, Kael Valentino&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+U20221C576&nbsp;&nbsp;&nbsp;Taquiri Calderón, Jhunior Giussepe<br>
+U20231F226&nbsp;&nbsp;&nbsp;Tasayco Almonacid, Rafael Augusto&nbsp;<br>
+U202319415&nbsp;&nbsp;&nbsp;Tasayco Osorio, Raúl Hiroshi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+</samp>
 
 <br><br>
 <strong>Período 202620</strong><br>
