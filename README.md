@@ -21,14 +21,18 @@ Proyecto<br>
 
 <strong>Integrantes</strong><br><br>
 
-<strong>Código</strong>&emsp;&emsp;&emsp;&emsp;<strong>Apellidos y Nombres</strong><br>
-U202020230&emsp;&emsp;Gonzalez Custodio, Carlos Alberto<br>
-U20201E781&emsp;&emsp;Huaman De La Cruz, Jean Pool<br>
-U201924756&emsp;&emsp;Inga Hernandez, Ayrton Damian<br>
-U202210104&emsp;&emsp;Lagos Rivera, Kael Valentino<br>
-U20221C576&emsp;&emsp;Taquiri Calderón, Jhunior Giussepe<br>
-U20231F226&emsp;&emsp;Tasayco Almonacid, Rafael Augusto<br>
-U202319415&emsp;&emsp;Tasayco Osorio, Raúl Hiroshi<br>
+<div align="left">
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<strong>Código</strong>&emsp;&emsp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;<strong>Apellidos y Nombres</strong><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202020230&emsp;&emsp;Gonzalez Custodio, Carlos Alberto<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20201E781&emsp;&emsp;Huaman De La Cruz, Jean Pool<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U201924756&emsp;&emsp;Inga Hernandez, Ayrton Damian<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202210104&emsp;&emsp;Lagos Rivera, Kael Valentino<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20221C576&emsp;&emsp;Taquiri Calderón, Jhunior Giussepe<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U20231F226&emsp;&emsp;Tasayco Almonacid, Rafael Augusto<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;U202319415&emsp;&emsp;Tasayco Osorio, Raúl Hiroshi<br>
+
+</div>
 
 <br><br>
 <strong>Período 202620</strong><br>
