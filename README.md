@@ -34,7 +34,7 @@ U202319415&nbsp;&nbsp;&nbsp;Tasayco Osorio, Raúl Hiroshi&nbsp;&nbsp;&nbsp;&nbsp
 
 <br><br>
 <strong>Período 202620</strong><br>
-Diciembre de 2026<br>
+<br>
 
 </div>
 
